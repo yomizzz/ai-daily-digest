@@ -1,6 +1,162 @@
 {
   "articles": [
     {
+      "title": "How to easily measure temperature with a Raspberry Pi",
+      "url": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/",
+      "summary": "For a long time I wanted to do something simple - measure room temperature affordably using a Raspberry Pi or something like that. But for some reason, I could never find the right solution. I&rsquo;m not an electronics person, and I&rsquo;ve long made a policy decision that I&rsquo;m not going to solder anything. However, I could apparently not reasonably spend myself out of this problem by buying some kind of USB thermometer.",
+      "source": "berthub.eu",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "文章介绍如何用树莓派及简单的温度传感器低成本测量室内温度，面向缺乏电子制作经验的读者。作者分享了所需硬件、接线方法与程序实现，使温度测量变得简单且易于复现。",
+      "why_matters": "适合想利用树莓派进行环境监测或物联网实践初学者参考。",
+      "tags": "树莓派,温度测量,物联网",
+      "id": 2605,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "What a booter PC game is",
+      "url": "https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss&utm_medium=rss&utm_campaign=what-a-booter-pc-game-is",
+      "summary": "You will sometimes hear the term booter in reference to early PC games. In this blog post, I will explain what a booter is, why they existed, and why they can present a challenge today, in addition to providing some\nThe post What a booter PC game is appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "文章解释“booter（引导型游戏）”这一早期 PC 游戏概念，说明其诞生背景、历史作用，以及这类游戏在今天可能带来的安全挑战。内容有助于读者了解复古游戏文化与潜在风险之间的联系。",
+      "why_matters": "适合对早期 PC 游戏历史及网络安全感兴趣的读者，能帮助你理解“booter”为何重新受到关注。",
+      "tags": "PC游戏, 复古计算, 网络安全",
+      "id": 2603,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "Reading List 11/28/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-11282026",
+      "summary": "Prefab startup Boxabl&#8217;s struggles, Asian electricity demand, SpaceX&#8217;s &#8220;Starmind&#8221; satellite constellation, Anthropic&#8217;s internal compute use, and more.",
+      "source": "construction-physics.com",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "本文是一份阅读清单，聚焦预制建筑初创公司 Boxabl 的经营困境、亚洲地区不断增长的电力需求，以及 SpaceX“Starmind”卫星星座等项目。文章还关注 Anthropic 的内部算力使用，展现科技、能源与商业领域的最新动态。",
+      "why_matters": "适合快速了解预制建筑、太空通信、人工智能算力及亚洲能源趋势等前沿议题。",
+      "tags": "科技动态,建筑行业,能源与太空",
+      "id": 2601,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "This Week in Package Management: 28 November 2026",
+      "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
+      "summary": "Releases, advisories, and articles from across the package management world",
+      "source": "nesbitt.io",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "本文汇总了 2026 年 11 月 28 日当周软件包管理领域的最新动态，涵盖相关版本发布、安全公告及行业文章。文章旨在提供一站式周报，帮助读者快速掌握包管理工具与生态的重要更新。",
+      "why_matters": "适合关注软件供应链、安全更新及包管理趋势的开发者与技术管理者快速浏览。",
+      "tags": "软件包管理,版本发布,安全公告",
+      "id": 2599,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "The Shaving of Yaks is a difficult matter",
+      "url": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "summary": "If you read many blogs, you'll have seen the pattern before.  The author proudly\nposts about some milestone, promises new posts soon, and then goes quiet for a year\nor two.\n\nI posted just over two weeks ago celebrating 20 years of writing here, and I\nwanted to reassure those who are eagerly awaiting the next article that\nI ATEN'T DEAD --\nI'm simply deep in yak-shaving.\n\nWhat happened was that I started poking into the logit lens,\nan LLM interpretability technique.  It was clear to me that to mak",
+      "source": "gilesthomas.com",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "作者在纪念个人写作博客20周年后，承认许多博客常在发布里程碑文章后沉寂一两年，并希望向一直等待更新的读者作出说明。文章以“给牦牛剃毛”这一麻烦任务作喻，讨论持续创作、克服拖延与维持更新承诺的困难。",
+      "why_matters": "借博客写作中的普遍现象展开自省，既轻松幽默，也能引发长期内容创作者对坚持更新的共鸣。",
+      "tags": "博客写作,创作坚持,自省",
+      "id": 2597,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "Sets of equiangular lines",
+      "url": "https://www.johndcook.com/blog/2026/11/28/equiangular-lines/",
+      "summary": "How large can a set of lines through the origin in ℝn be if the angle between any pair of distinct lines is the same? Clearly the answer is at least n. The coordinate axes are mutually perpendicular, so they&#8217;re equiangular with angle 90°. In the plane, you can have three lines through the origin that intersect [&#8230;]\nThe post Sets of equiangular lines first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "文章探讨在实 \\(n\\) 维空间中，最多能排列多少条两两等角的过原点直线。内容涵盖等角线集的基本构造、直线数量与维数的关系及相关上界问题。",
+      "why_matters": "文章以清晰直观的方式梳理了等角线这一经典几何问题及其已知结论，适合了解有限几何与组合数学的联系。",
+      "tags": "等角线集,几何,组合数学",
+      "id": 2595,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "Measures of graph robustness",
+      "url": "https://www.johndcook.com/blog/2026/11/28/graph-robustness/",
+      "summary": "There are multiple ways to quantify how badly a network fragments after a targeted attack on its nodes. They&#8217;re all defined using a small set of concepts. Basic definitions Given a graph G, let S denote a subset of the nodes of G. G − S denotes the new graph formed by removing the nodes in S and all [&#8230;]\nThe post Measures of graph robustness first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "文章探讨如何量化网络在遭受针对性节点攻击后的 fragmentation（分裂）程度，并指出多种鲁棒性指标都建立在一组基本图论概念之上。文章从删除节点集合 \\(S\\) 得到图 \\(G-S\\) 出发，系统介绍不同网络韧性度量方法及其适用场景。",
+      "why_matters": "为理解和比较复杂网络在定向攻击下的脆弱性提供了统一而清晰的理论框架。",
+      "tags": "图论,网络鲁棒性,节点攻击",
+      "id": 2593,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "Cryptography in the Age of AI",
+      "url": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/",
+      "summary": "There is speculation that AI labs are sitting on cryptography results that are too dangerous to publish. One bit of evidence for this suspicion is that cryptography is conspicuously missing from the list of areas of math that have published AI-assisted proofs recently. But supporting evidence is not proof. It is well known that public [&#8230;]\nThe post Cryptography in the Age of AI first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "文章探讨了 AI 实验室是否掌握因安全风险而无法公开发表的密码学成果。作者指出，近期公开的 AI 辅助数学证明中，密码学领域异常缺席，这或许是一条间接线索，但现有证据仍不充分。",
+      "why_matters": "文章揭示了 AI 与密码学交叉研究中值得关注的安全与科研透明度问题。",
+      "tags": "人工智能,密码学,AI辅助证明",
+      "id": 2591,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "An elementary refutation of ETH",
+      "url": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/",
+      "summary": "One month ago both Anthropic and OpenAI posted proofs that the exponential time hypothesis (ETH) is false. I wrote about these proofs here. Noam Mazor and Rafael Pass have posted a new proof. Their 18-page paper begins &#8220;We here provide an alternative elementary and self-contained proof for the refutation of ETH.&#8221; The paper concludes with [&#8230;]\nThe post An elementary refutation of ETH first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "Anthropic 与 OpenAI 此前分别发布了推翻指数时间假设（ETH）的证明，本文介绍 Noam Mazor 和 Rafael Pass 提出的另一种替代性证明。该证明篇幅为18页，特点是初等且自包含，为理解 ETH 的反例提供了独立视角。",
+      "why_matters": "文章介绍了一种更易理解、无需依赖复杂前置知识的 ETH 反证方法，适合关注复杂性理论与 AI 算力问题的读者。",
+      "tags": "ETH,复杂性理论,计算效率",
+      "id": 2589,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "Theatre Review: Angels in America Part Two - Perestroika ★★★★★",
+      "url": "https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/",
+      "summary": "The two-part epic \"Angels in America\" is an ambitious play for an amateur production to pull off. The director, David Gregory, has assembled a strong cast and pushed them to their limits. The three-and-a-half hour production flew by - every moment was filled with something interesting. The sound design is inventive and makes excellent use of the space, pinging angelic choruses around the…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "评论高度评价业余剧团对《天使在美国》第二部《重建》的雄心勃勃呈现。导演大卫·格里高利集结了一批出色的演员，将长达三个半小时的演出打磨得节奏紧凑、处处充满看点，充分展现了复杂群像戏的戏剧张力。",
+      "why_matters": "即使是非职业制作，强大的演员阵容与扎实调度仍让这场宏大而密集的演出充满吸引力。",
+      "tags": "舞台剧评论,《天使在美国》,戏剧演出",
+      "id": 2587,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+      "url": "https://pluralistic.net/2026/11/28/power-player/",
+      "summary": "Today's links Stop hitting yourself: Sadism dressed up as the worship of liberty. Hey look at this: Delights to delectate. Object permanence: \"Ghost Map\"; Political material banned from Parliament; Alan Moore on Guy Fawkes masks; Ransomware hijacks Muni; NYT on Trump's conflicts of interest; Cops target reporters at Standing Rock; Normie diffusion and technophilia. Upcoming appearances: Virtual, Oxford, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' ",
+      "source": "pluralistic.net",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "文章以“停止自残”为切入点，批评将压抑、残忍包装成对自由的崇拜，并汇总了英国政治禁令、盖伊·福克斯面具文化、公共交通勒索软件及特朗普利益冲突等新闻链接。文章整体是一篇评论与每日资讯导航，兼具时事观察和文化讨论。",
+      "why_matters": "适合快速了解本期 Pluralistic 的核心观点及多个值得关注的时事议题。",
+      "tags": "时事评论，政治，资讯汇总",
+      "id": 2585,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them withou",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-11-28",
+      "summary_zh": "文章认为，2026年下半年发布的前沿大语言模型在视觉推理与创意设计方面显著提升，通过生成代码绘制2D图像或构建3D模型，往往比专用图像模型产出更实用的结果。代码驱动插画更便于修改、复用和融入开发流程，尤其适合需要精确控制与自动化的视觉任务。",
+      "why_matters": "值得关注前沿模型正如何从“生成图片”转向“用代码设计视觉内容”，以及这对设计工具和开发生态的影响。",
+      "tags": "大语言模型,代码生成插画,视觉设计",
+      "id": 2583,
+      "added_at": "2026-11-29 07:11:34"
+    },
+    {
       "title": "Hermes Agent v0.23.5",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
       "source": "hermes-agent",
@@ -33290,5 +33446,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-11-28 17:59:21"
+  "last_updated": "2026-11-29 07:11:34"
 }
