@@ -1,6 +1,97 @@
 {
   "articles": [
     {
+      "title": "Piracy on the Amiga: a memoir",
+      "url": "https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss&utm_medium=rss&utm_campaign=piracy-on-the-amiga-a-memoir",
+      "summary": "Piracy wasn&#8217;t limited to the C-64. One response I received on my memoir about C-64 piracy was that they think it was even more widespread on the Amiga. In this blog post, I&#8217;ll cover Amiga piracy and the impact it\nThe post Piracy on the Amiga: a memoir appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-11-29",
+      "summary_zh": "作者结合个人回忆，梳理 Amiga 电脑时代的软件盗版现象，并讨论其广泛程度及对相关社群产生的影响。文章也回应了读者关于 Amiga 盗版行为比 C-64 时代更为普遍的反馈。",
+      "why_matters": "以第一人称回忆串联 Amiga 盗版史，提供了关于早期计算机文化与盗版现象的独特视角。",
+      "tags": "Amiga，盗版历史，计算机文化，回忆录",
+      "id": 2609,
+      "added_at": "2026-11-30 07:34:48"
+    },
+    {
+      "title": "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser",
+      "url": "https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html",
+      "summary": "LLMs are a wonderful technology that lets me turn dumb, difficult, but technically possible ideas into dumb but functional proofs of concept.",
+      "source": "jayd.ml",
+      "category": "blog",
+      "published": "2026-11-29",
+      "summary_zh": "Laserweb 探索在浏览器中解码并播放 4K UHD 蓝光碟片，尝试将原本需要专业软硬件支持的光盘处理流程移植到网页环境中。作者借助大语言模型完成这一技术难度较高但可行的概念验证，展示了 LLM 在辅助开发复杂工具方面的潜力。",
+      "why_matters": "这是一个兼具技术挑战性与实践启发性的项目，体现了 LLM 辅助实现复杂功能原型的能力。",
+      "tags": "浏览器播放,4K蓝光,LLM辅助开发",
+      "id": 2607,
+      "added_at": "2026-11-30 07:34:48"
+    },
+    {
+      "title": "Block designs as matrices",
+      "url": "https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/",
+      "summary": "Block designs are ways of grouping elements of a set into blocks that have some sort of specified pattern. More on the patterns below. I recently ran across quantum block designs and couldn&#8217;t imagine what that could mean. I saw Gerhard Zauner&#8217;s thesis &#8220;Quantum Designs: Foundations of a non-commutative Design Theory&#8221; and wondered what, in this [&#8230;]\nThe post Block designs as matrices first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-11-29",
+      "summary_zh": "Foundations》，尝试梳理这一概念的理论背景。",
+      "why_matters": "文章以矩阵为切入点连接经典区组设计与量子设计，适合希望了解组合设计数学基础及其扩展的读者。",
+      "tags": "区组设计,矩阵表示,量子设计",
+      "id": 2605,
+      "added_at": "2026-11-30 07:34:48"
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "summary": "\"Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx\"  Despite not being a parent, a surprising number of my imaginary children have suffered phone-related calamities recently. If you're unfamiliar with the scam, that's not my child. It's someone enslaved in a call-centre who will impersonate a relative and gradually extract your money, banking details, or personal…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-11-29",
+      "summary_zh": "文章指出，一种冒充子女、诱导家人保存“新号码”的电话诈骗，可能进一步诱骗受害者提供双重验证代码，从而接管账号。作者建议家庭成员共享预设的双重验证代码，避免骗子利用验证码实施账户接管。",
+      "why_matters": "揭示了围绕换号和双重验证展开的新型社工诈骗，并提供更安全的家庭账户保护思路。",
+      "tags": "双重验证, 身份诈骗, 账户安全",
+      "id": 2603,
+      "added_at": "2026-11-30 07:34:48"
+    },
+    {
+      "title": "Ladybird Is Now in Alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "summary": "Andreas Kling:\n\n\n  Hello friends! Ladybird is now in alpha. You can download it for\nmacOS and Linux.\n\nI’ve been looking forward to writing this post for a long\ntime. :^)\n\nLadybird is a browser with a new engine. The engine is our own,\nbuilt from the ground up, and not a fork. The browser around it is\nmodest, but functional.\n\nThis is an alpha, so some websites won’t work, and it will crash\nsometimes. When that happens, tell us! You can report a broken\nsite from inside the browser. After a crash, ",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-11-29",
+      "summary_zh": "Ladybird 浏览器已进入 Alpha 阶段，支持 macOS 和 Linux 下载。该项目采用完全自主、从零构建的新浏览器引擎，并非基于现有浏览器代码分叉，显示其在独立引擎和跨平台发展上的重要进展。",
+      "why_matters": "值得关注其作为一款全新架构、非分叉浏览器在独立性方面的探索与进展。",
+      "tags": "Ladybird, 浏览器引擎, 开源软件",
+      "id": 2601,
+      "added_at": "2026-11-30 07:34:48"
+    },
+    {
+      "title": "Just pick the smarter model",
+      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+      "summary": "Every time a new model comes out, the same group of people say something like “I don’t see the point, existing models1 are already smart enough for any task you might want.” Choosing the smallest possible model for the task is sometimes seen as a core AI skill. I think all this is nonsense. In almost2 all cases, you should just pick the smartest model you can afford.\nMore expensive models are often cheaper. There are two ways you can solve a problem: you can painstakingly grind away at it over t",
+      "source": "seangoedecke.com",
+      "category": "blog",
+      "published": "2026-11-29",
+      "summary_zh": "文章反驳“新模型再聪明也用不上”和“始终选择最小、最便宜的模型”这一观点，主张面对新模型时应根据实际需求选择更聪明、更强力的版本，而非一味追求低成本和轻量化。核心在于区分真正的工程效率与因能力不足而造成的限制。",
+      "why_matters": "它能帮助AI用户摆脱对模型规模与成本的单一执念，更理性地评估任务需求和模型能力。",
+      "tags": "AI模型选择,大语言模型,工程实践",
+      "id": 2599,
+      "added_at": "2026-11-30 07:34:48"
+    },
+    {
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "summary": "Release: sqlite-utils 4.2.2\n        A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n    \n    \n        Tags: sqlite-utils, sqlite",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-11-29",
+      "summary_zh": "sqlite-utils 4.2.2 是一次规模较大的错误修复版本更新，包含多位社区贡献者提交的改进。文章主要介绍了该版本的发布信息，暂未披露具体修复项或功能变化。",
+      "why_matters": "适合关注 sqlite-utils 工具链、版本更新及社区开发动态的开发者与用户。",
+      "tags": "sqlite-utils,版本发布,错误修复",
+      "id": 2597,
+      "added_at": "2026-11-30 07:34:48"
+    },
+    {
       "title": "openclaw 2026.11.12",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
       "source": "openclaw",
@@ -33470,5 +33561,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-11-29 18:01:24"
+  "last_updated": "2026-11-30 07:34:48"
 }
