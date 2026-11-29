@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.11.12",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
+      "source": "openclaw",
+      "published": "2026-11-29",
+      "category": "openclaw",
+      "summary": "- 支持 GPT-6.1 Terra，并使用原生 OpenAI 路由\n- Git 安装可通过更新器切换回 npm 软件包\n\n🐛 Bug 修复：- 连续发送消息时，前序请求仍能正常获得应答\n- Codex 复用工作者后可跨轮持续回复\n- 旧轮延迟通知不会提前结束新轮回答\n- 网关重启后 Matrix 可发送首条加密消息\n- WhatsApp 附件解密失败时仍可继续运行\n- Tailscale Serve 或 Funnel 下更新检查正常\n- 更新前移交状态存储，避免网关重启卡锁\n- Git 更新会备份旧数据库并拒绝不完整备份\n- Doctor 可完成旧网关崩溃后的 Linux 升级\n- 定时任务未执行工具时不再误报成功\n- 强化 IMAP、媒体请求、IPv6 和设备配对边界\n- 嵌套代理保留 CA 信任并正确拦截 Slack 事件\n- Swabble 配置损坏时不再被默认值覆盖\n- 会话恢复、清理及跨代理删除不再残留异常\n- 无投影的任务可回退处理并保留对话记录\n- 取消或重试排队消息会返回真实处理结果\n- 网关崩溃后父任务可获知子任务终止\n- Doctor 可恢复中断的多代理心跳任务\n- 后台命令、Cron 与 MCP Events 投递恢复正常\n- 正确处理 NO_REPLY 并抑制无效最终回复\n- 更新后保留既有命令审批\n- 轮次结束会取消待处理提问和密钥请求\n- 持久命令根进程退出后正确标记完成",
+      "features": "- 支持 GPT-6.1 Terra，并使用原生 OpenAI 路由\n- Git 安装可通过更新器切换回 npm 软件包",
+      "bug_fixes": "- 连续发送消息时，前序请求仍能正常获得应答\n- Codex 复用工作者后可跨轮持续回复\n- 旧轮延迟通知不会提前结束新轮回答\n- 网关重启后 Matrix 可发送首条加密消息\n- WhatsApp 附件解密失败时仍可继续运行\n- Tailscale Serve 或 Funnel 下更新检查正常\n- 更新前移交状态存储，避免网关重启卡锁\n- Git 更新会备份旧数据库并拒绝不完整备份\n- Doctor 可完成旧网关崩溃后的 Linux 升级\n- 定时任务未执行工具时不再误报成功\n- 强化 IMAP、媒体请求、IPv6 和设备配对边界\n- 嵌套代理保留 CA 信任并正确拦截 Slack 事件\n- Swabble 配置损坏时不再被默认值覆盖\n- 会话恢复、清理及跨代理删除不再残留异常\n- 无投影的任务可回退处理并保留对话记录\n- 取消或重试排队消息会返回真实处理结果\n- 网关崩溃后父任务可获知子任务终止\n- Doctor 可恢复中断的多代理心跳任务\n- 后台命令、Cron 与 MCP Events 投递恢复正常\n- 正确处理 NO_REPLY 并抑制无效最终回复\n- 更新后保留既有命令审批\n- 轮次结束会取消待处理提问和密钥请求\n- 持久命令根进程退出后正确标记完成",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
+      "title": "openclaw 2026.11.11",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.11",
+      "source": "openclaw",
+      "published": "2026-11-29",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "How to easily measure temperature with a Raspberry Pi",
       "url": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/",
       "summary": "For a long time I wanted to do something simple - measure room temperature affordably using a Raspberry Pi or something like that. But for some reason, I could never find the right solution. I&rsquo;m not an electronics person, and I&rsquo;ve long made a policy decision that I&rsquo;m not going to solder anything. However, I could apparently not reasonably spend myself out of this problem by buying some kind of USB thermometer.",
@@ -33446,5 +33470,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-11-29 07:11:34"
+  "last_updated": "2026-11-29 18:01:24"
 }
