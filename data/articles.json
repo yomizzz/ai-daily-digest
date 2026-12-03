@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v0.23.6",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+      "source": "hermes-agent",
+      "published": "2026-12-02",
+      "category": "hermes",
+      "summary_zh": "- v0.23.6 是补丁版本，汇总了自 v0.23.5 以来合并的约 586 个 PR，并同步发布 CLI、安装器、Microsoft Store 应用、Docker 与 Hermes Cloud 版本。\n- 飞书/Lark、QQ Bot、钉钉和微信的适配从核心代码迁移为插件；现有环境会自动安装对应插件，其中飞书插件默认安装，但完成配置前保持空闲。\n- 移除 ByteRover 和 RetainDB 内存提供商。\n- Desktop 与 Web 新增定时任务结果收件箱（cron Inbox），支持在原位置继续处理任务结果。\n- `/loop` 新增 `--forever` 与 `--later` 选项，可持续运行或延迟启动循环任务。\n- `/mute` 改为按聊天切换的静音控制，便于针对单个会话管理通知。\n- 状态栏和 `/usage` 新增提示缓存状态，显示缓存是否生效及剩余有效时间。\n- 在 Nous Portal 登录即将过期前，主频道会提前发出警告。\n- Matrix 新增可选的消息补拉功能，可获取网关离线期间发送的消息。\n- Agent CLI 支持在同一配置文件中合并多个提供商登录。\n- 窗口计划中的模型选择器新增成本乘数设置。\n- WhatsApp Web 构建版本可在 `config.yaml` 中固定。\n- 统一斜杠命令体系，`/verbose` 成为统一的详细命令，多项子命令被合并到上级命令。\n- `llm-wiki` 技能新增可选的类型化图谱模式，插件扫描与包管理器扫描速度也得到提升。\n- 插件目录新增大量条目。\n- Microsoft Store 应用通过商店更新；桌面安装版（`.exe`/`.dmg`）本次无需更新，将随下一版捆绑发布；CLI 可使用 `hermes update` 或重新运行安装命令更新；Docker 与 Hermes Cloud 可使用 `nousresearch/hermes-agent:stable` 或 `:latest` 镜像。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
+      "title": "openclaw 2026.12.1",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1",
+      "source": "openclaw",
+      "published": "2026-12-02",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - elk ridge mobile home park",
       "url": "https://computer.rip/2026-12-01-advent-1.html",
       "summary": "Here is a concept, or at least an idea: an advent calendar of places. These will\nbe short, minimally researched, and I will probably miss at least one day and\ncatch up the next one. But I think it will be fun, and perhaps compensate for\nthe limited time I have to write full articles around the holidays. Out of\nrespect for everyone's inboxes, I will not email these out each day - instead,\nI will email out a digest once or twice. And without further ado...\nThere are two ways to drive into the town",
@@ -34002,5 +34024,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-02 22:46:31"
+  "last_updated": "2026-12-03 08:06:25"
 }
