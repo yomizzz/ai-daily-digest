@@ -309,7 +309,7 @@
     <header>
         <h1>🦄 OpenClaw 更新记录</h1>
         <p class="subtitle">自动追踪 openclaw/openclaw 正式版本发布</p>
-        <p class="last-updated">最后更新：2026-12-04 10:58:26</p>
+        <p class="last-updated">最后更新：2026-12-05 18:24:23</p>
     </header>
 
     <main>
@@ -319,17 +319,17 @@
 <div class="release">
     <div class="release-header">
         <div style="display:flex;align-items:center;flex-wrap:wrap;">
-            <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.2" target="_blank" class="release-title">openclaw 2026.12.2</a>
-            <span class="release-tag">v2026.12.2</span>
+            <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3" target="_blank" class="release-title">openclaw 2026.12.3</a>
+            <span class="release-tag">v2026.12.3</span>
         </div>
-        <span class="release-date">2026-12-03</span>
+        <span class="release-date">2026-12-05</span>
     </div>
 <div class="release-section">
     <div class="release-section-title">🆕 新增功能</div>
-    <div class="release-card"><ul class="summary-list"><li>- 支持 MiniMax H3 V2 视频、Music 3.0 音乐及 H3 图片生成</li><li>- ClawRouter 支持 MiniMax H3 与 Google 图片服务路由</li><li>- 支持通过 ACPX 选择 Google Antigravity 原生聊天模型</li><li>- 控制界面显示连接账户、完整模型名及推荐模型</li><li>- 首次运行无模型配置时自动进入模型设置模式</li></ul></div>
+    <div class="release-card"><ul class="summary-list"><li>- 中断安装的插件需审批能力后才可加载</li><li>- WhatsApp与Matrix白名单无可用项时拒绝消息</li><li>- 模型工具调用失败时支持回退并避免重复执行命令</li><li>- 停止操作可精准终止当前运行轮次并保留待处理消息</li><li>- ACP会话重开后可恢复完整历史消息</li><li>- 长对话支持上下文恢复与关键信息检查点</li><li>- Slack与飞书话题保持会话连续性</li><li>- Windows升级及重装时可恢复网关登录项</li><li>- Talk新增Gemini 4 Live及实时翻译模式</li><li>- 部分重置需显式启用--allow-partial参数</li><li>- 脚本自动化支持后台命令与暂停代理任务区分</li></ul></div>
 </div><div class="release-section">
     <div class="release-section-title">🐛 Bug 修复</div>
-    <div class="release-card"><ul class="summary-list"><li>- 修复磁盘空间不足时更新无法完成的问题</li><li>- 修复插件安全提示阻塞更新收尾的问题</li><li>- 修复长提供商错误信息导致网关无响应的问题</li><li>- 修复大目录文件读取和满工作树限制卡住网关</li><li>- 修复小上下文窗口压缩后聊天无法继续的问题</li><li>- 修复首次请求被误判为上下文溢出的问题</li><li>- 修复 Windows 网关重装、修复及重启失败的问题</li><li>- 修复设备登录账号邮箱验证及身份关联问题</li><li>- 修复托管更新后 1Password 凭据失效的问题</li><li>- 修复浏览器回调登录结果丢失及回调链接无法粘贴</li><li>- 修复 Gemini 4 Neon、Carbon 密钥与计费识别错误</li><li>- 修复 MiniMax 账户限额和思考默认值未生效</li><li>- 修复活跃时段内一次性提醒无法接收延迟事件</li><li>- 修复嵌套工具结果记录失败时真实结果丢失</li><li>- 修复排队回合结束时子代理结果未释放的问题</li><li>- 修复网关重载期间通道健康检查过早恢复</li><li>- 修复沙箱临时目录不可写时命令无法执行的问题</li></ul></div>
+    <div class="release-card"><ul class="summary-list"><li>- 修复一次性Codex MCP授权可被并行调用复用的问题</li><li>- 修复撤销MCP中继授权后仍可授权任务的问题</li><li>- 修复入站连接恢复时未沿用原Webhook准入结果的问题</li><li>- 修复Nextcloud Talk未遵守房间白名单的问题</li><li>- 修复Telegram交互未按触发者权限执行的问题</li><li>- 修复附件、本地文件及导入历史的所有者识别错误</li><li>- 修复工作树会话后续轮次中图片丢失的问题</li><li>- 修复只读用户仍可看到可编辑设置的问题</li><li>- 修复无模型权限时未给出明确拒绝提示的问题</li><li>- 修复本地代理头像未按沙箱图片提供的问题</li><li>- 修复设备权限升级后无法重新连接的问题</li><li>- 修复临时路径含空格或哈希时节点无法工作的问题</li></ul></div>
 </div>
 </div>
         </div>

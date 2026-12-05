@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
+      "source": "openclaw",
+      "published": "2026-12-05",
+      "category": "openclaw",
+      "summary": "- 中断安装的插件需审批能力后才可加载\n- WhatsApp与Matrix白名单无可用项时拒绝消息\n- 模型工具调用失败时支持回退并避免重复执行命令\n- 停止操作可精准终止当前运行轮次并保留待处理消息\n- ACP会话重开后可恢复完整历史消息\n- 长对话支持上下文恢复与关键信息检查点\n- Slack与飞书话题保持会话连续性\n- Windows升级及重装时可恢复网关登录项\n- Talk新增Gemini 4 Live及实时翻译模式\n- 部分重置需显式启用--allow-partial参数\n- 脚本自动化支持后台命令与暂停代理任务区分\n\n🐛 Bug 修复：- 修复一次性Codex MCP授权可被并行调用复用的问题\n- 修复撤销MCP中继授权后仍可授权任务的问题\n- 修复入站连接恢复时未沿用原Webhook准入结果的问题\n- 修复Nextcloud Talk未遵守房间白名单的问题\n- 修复Telegram交互未按触发者权限执行的问题\n- 修复附件、本地文件及导入历史的所有者识别错误\n- 修复工作树会话后续轮次中图片丢失的问题\n- 修复只读用户仍可看到可编辑设置的问题\n- 修复无模型权限时未给出明确拒绝提示的问题\n- 修复本地代理头像未按沙箱图片提供的问题\n- 修复设备权限升级后无法重新连接的问题\n- 修复临时路径含空格或哈希时节点无法工作的问题",
+      "features": "- 中断安装的插件需审批能力后才可加载\n- WhatsApp与Matrix白名单无可用项时拒绝消息\n- 模型工具调用失败时支持回退并避免重复执行命令\n- 停止操作可精准终止当前运行轮次并保留待处理消息\n- ACP会话重开后可恢复完整历史消息\n- 长对话支持上下文恢复与关键信息检查点\n- Slack与飞书话题保持会话连续性\n- Windows升级及重装时可恢复网关登录项\n- Talk新增Gemini 4 Live及实时翻译模式\n- 部分重置需显式启用--allow-partial参数\n- 脚本自动化支持后台命令与暂停代理任务区分",
+      "bug_fixes": "- 修复一次性Codex MCP授权可被并行调用复用的问题\n- 修复撤销MCP中继授权后仍可授权任务的问题\n- 修复入站连接恢复时未沿用原Webhook准入结果的问题\n- 修复Nextcloud Talk未遵守房间白名单的问题\n- 修复Telegram交互未按触发者权限执行的问题\n- 修复附件、本地文件及导入历史的所有者识别错误\n- 修复工作树会话后续轮次中图片丢失的问题\n- 修复只读用户仍可看到可编辑设置的问题\n- 修复无模型权限时未给出明确拒绝提示的问题\n- 修复本地代理头像未按沙箱图片提供的问题\n- 修复设备权限升级后无法重新连接的问题\n- 修复临时路径含空格或哈希时节点无法工作的问题",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - kelly butte",
       "url": "https://computer.rip/2026-12-04-advent-4.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nMost readers will probably not readily associated Portland, Oregon with the Cold\nWar, but there's more of a connection than you might think. Boeing's plants in\nthe Seattle area made the Pacific Northwest a strategically important region,\nbut Portland's smaller size made it more nimble and responsive to various\nfe",
@@ -34374,5 +34386,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-05 08:26:39"
+  "last_updated": "2026-12-05 18:24:23"
 }
