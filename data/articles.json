@@ -1,6 +1,136 @@
 {
   "articles": [
     {
+      "title": "Tips for using cleaning floppies",
+      "url": "https://dfarq.homeip.net/tips-for-using-cleaning-floppies/?utm_source=rss&utm_medium=rss&utm_campaign=tips-for-using-cleaning-floppies",
+      "summary": "The best way to clean a floppy drive is to take the drive mechanism out of the system it&#8217;s in, disassemble it enough to get access to the read write heads, and scrub them with a cotton swab with alcohol.\nThe post Tips for using cleaning floppies appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "文章介绍清洁软盘驱动器的方法：先将其从设备中取出并适当拆解，以便接触读写磁头，再用蘸有酒精的棉签进行擦拭。相比直接使用清洁软盘，这种方式更便于针对关键部件进行清洁。",
+      "why_matters": "内容简短实用，能帮助用户掌握软盘驱动器读写磁头的清洁操作。",
+      "tags": "软盘驱动器, 清洁维护, 硬件维护",
+      "id": 2686,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "Reading List 12/05/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-12052026",
+      "summary": "BAAJA becoming law, a shrinking US population, China&#8217;s robot export controls, Taiwan&#8217;s return to nuclear power, and more.",
+      "source": "construction-physics.com",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "这期阅读清单聚焦“BAAJA”立法、美国人口收缩、中国机器人出口管制及台湾重启核能等科技与政策议题。文章通过汇总多项值得关注的 developments，帮助读者快速把握全球人口、产业监管与能源趋势。",
+      "why_matters": "内容横跨人口、机器人、核电与政策监管，适合作为了解全球科技趋势的速览入口。",
+      "tags": "全球科技趋势,政策观察,阅读清单",
+      "id": 2684,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "This Week in Package Management: 5 December 2026",
+      "url": "https://nesbitt.io/2026/12/05/this-week-in-package-management.html",
+      "summary": "Releases, advisories, and articles from across the package management world",
+      "source": "nesbitt.io",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "文章汇总了软件包管理领域本周的重要动态，涵盖版本发布、安全公告及相关行业文章。文章旨在帮助开发者与运维人员快速掌握依赖更新、潜在风险和生态趋势。",
+      "why_matters": "适合关注软件供应链安全、依赖管理与工具更新的技术从业者一站式了解本周要点。",
+      "tags": "软件包管理,供应链安全,技术动态",
+      "id": 2682,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "summary": "Over the last couple weeks rumors of cryptographic progress have been getting more specific. At first there were vague posts saying &#8220;encryption is broken&#8221;, then &#8220;RSA and ECC are broken&#8221;, and now something more particular and more believable. What I&#8217;m hearing now is speculation that a new algorithm reduces the security of an N-bit elliptic [&#8230;]\nThe post Cryptography rumors are getting more specific first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "文章关注近期关于密码学突破的传闻，并指出其说法正从笼统的“加密已被攻破”，逐步细化到“RSA 和 ECC 已被攻破”，如今出现了更具体、也更可信的技术主张。作者据此梳理并评估这些传闻的真实性与发展脉络。",
+      "why_matters": "文章揭示了密码学突破传闻如何从模糊传言走向具体指控，有助于读者辨别真正进展与夸大宣传。",
+      "tags": "密码学，RSA，ECC",
+      "id": 2680,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/",
+      "summary": "This is a thoroughly interesting book about the basic structure of comedy. It's a bit like a cook-book which goes into great chemical detail about how butter melts and why it tastes so good, what temperature to use it, and which risks there are if you over-indulge - but without teaching you how to fry an egg.  This isn't a book for someone who wants to learn the structure of writing a sitcom…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "文章评介了乔尔·莫里斯的《要么搞笑，要么去死》，认为本书深入而有趣地梳理了喜剧的基本结构与运作机制。作者将其比作一本“喜剧食谱”，既解释笑点为何奏效，也探讨创作中的技巧、风险与边界，但并不直接教人如何制造幽默。",
+      "why_matters": "如果你想理解喜剧背后的原理，而不只是学习几个段子，这本书值得一读。",
+      "tags": "喜剧理论,书评,幽默创作",
+      "id": 2678,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+      "summary": "Today's links Californians have the legal right to bypass customer service chatbots: AI is what you use if you don't care whether the job is done well. Hey look at this: Delights to delectate. Object permanence: Lesbian sheep; Krishnas x Beatle-ashes; Gingerbread TIE Fighter; \"Sun of Suns\"; Trump didn't win, Democrats lost. Upcoming appearances: Oxford, San Francisco, Alameda, Santa Barbara, Montreal. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. ",
+      "source": "pluralistic.net",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "文章称，加州居民依法有权绕过客户服务聊天机器人，直接与真人客服沟通，凸显AI应用不应以牺牲服务质量为代价。内容还汇集了“看不见的物体”等趣味链接与文化趣闻。",
+      "why_matters": "这一话题揭示了消费者面对AI客服时的权益边界，值得关注自动化服务与人工救济之间的平衡。",
+      "tags": "AI客服，消费者权益，趣味链接",
+      "id": 2676,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "Jensen Huang’s Week Before Congress Went Terribly",
+      "url": "https://x.com/Acyn/status/2128521225047790006",
+      "summary": "I’m linking here to a 76-second clip of Huang testifying before the Senate Banking Committee yesterday. From the transcript:\n\n\n  Sen. Mark Warner (D-VA): I think you’re probably aware of this\nin your many conversations with the president. I still remember\none of the times you were on TV and he called you directly on TV\nlive. You must have been aware that the president and his family,\nhis son, Secretary Lutnick, and I believe parts of his family were\nall major believers in your company and invest",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "文章聚焦黄仁勋在参议院银行委员会作证的短暂片段，认为其国会周表现“非常糟糕”。结合庭审文字，文章尤其关注其与总统团队的密切关系，以及议员在质询中对相关政治背景的追问。",
+      "why_matters": "76秒视频与庭审文字相互补充，呈现科技公司高管面对国会质询时的关键瞬间。",
+      "tags": "黄仁勋,美国国会,英伟达",
+      "id": 2674,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
+      "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
+      "summary": "Marcus Mendes, a month ago, at 9to5Mac:\n\n\n  And as much as it felt like the writing had been on the wall for\nits demise, now we have a date. According to a new message\ndisplayed to users when they open ChatGPT Classic, the app will\nofficially be retired on January 30, 2027. The banner reads:\n\n\n  “This app will retire on January 30, 2027. Get the latest\nfeatures in the new ChatGPT app. Your full chat history comes\nwith you, so you can pick up where you left off.”\n\n\nClicking on the banner leads us",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "OpenAI 宣布将于 2027 年 1 月 30 日彻底关闭 ChatGPT Classic 应用，官方应用内也已向用户显示停用提示。作者认为，这一决定虽早有迹象，但仍难找到令人满意的替代品，并对现有迁移方案感到失望。",
+      "why_matters": "文章关注热门 AI 应用退场后的迁移困境，折射出用户对产品连续性和替代体验的担忧。",
+      "tags": "ChatGPT,OpenAI,应用停用",
+      "id": 2672,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.\nSo why don’t ordinary people get the same privilege? [...]\nOr at least if we are, as a culture, going to start sha",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "文章引用劳伦斯·莱西格的观点，指出社会上的重要人物经常借助他人代写、准备演讲，而公众往往忽视署名者与实际创作者并非同一人。文章借此反思作者身份、署名与责任归属之间的关系。",
+      "why_matters": "以简洁而犀利的视角揭示了当代写作与演讲中普遍存在的“代笔”现象及其责任问题。",
+      "tags": "劳伦斯·莱西格，署名与代笔，作者身份",
+      "id": 2670,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math princ",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-05",
+      "summary_zh": "暂无摘要",
+      "why_matters": "值得一读",
+      "tags": "",
+      "id": 2668,
+      "added_at": "2026-12-06 07:40:25"
+    },
+    {
       "title": "openclaw 2026.12.3",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.3",
       "source": "openclaw",
@@ -34386,5 +34516,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-05 18:24:23"
+  "last_updated": "2026-12-06 07:40:25"
 }
