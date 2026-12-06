@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.10.35",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35",
+      "source": "openclaw",
+      "published": "2026-12-06",
+      "category": "openclaw",
+      "summary": "- 支持通过 `/model` 切换到已发现的原生模型\n- 新增 `/acp cancel` 命令以停止活动 ACP 任务\n- 支持目录刷新时自动续期 OpenAI 登录\n\n🐛 Bug 修复：- 修复更新过程中 Doctor 重启网关的问题\n- 修复协议变更后健康网关验证失败\n- 修复 Tailscale Serve 或 Funnel 下验证失败\n- 修复子代理结果到达时模型选择被覆盖\n- 修复 Codex 订阅路由中的后续请求丢失\n- 修复 ACP 断连后回复无法完整恢复\n- 修复旧版 WhatsApp 客户端退役后连接中断\n- 修复 Slack 线程回复无法送达运行中会话\n- 修复 Telegram 实时 ACP 回复无法恢复\n- 修复网关自动重启后不报告崩溃\n- 修复受限环境下托管节点无法启动\n- 修复子代理运行时无法使用已配置 MCP 工具\n- 修复网关退出后残留孤儿进程\n- 修复 Gemini 2.5 工具调用异常\n- 修复 Responses 流卡死及 Claude 长会话中断\n- 修复数据库锁定时消息丢失及飞书长消息卡顿\n- 修复 Mattermost 按钮点击和 Teams 媒体回复异常\n- 修复 WSL2 中 Chrome 下载失败\n- 修复大型导入时维基搜索无响应",
+      "features": "- 支持通过 `/model` 切换到已发现的原生模型\n- 新增 `/acp cancel` 命令以停止活动 ACP 任务\n- 支持目录刷新时自动续期 OpenAI 登录",
+      "bug_fixes": "- 修复更新过程中 Doctor 重启网关的问题\n- 修复协议变更后健康网关验证失败\n- 修复 Tailscale Serve 或 Funnel 下验证失败\n- 修复子代理结果到达时模型选择被覆盖\n- 修复 Codex 订阅路由中的后续请求丢失\n- 修复 ACP 断连后回复无法完整恢复\n- 修复旧版 WhatsApp 客户端退役后连接中断\n- 修复 Slack 线程回复无法送达运行中会话\n- 修复 Telegram 实时 ACP 回复无法恢复\n- 修复网关自动重启后不报告崩溃\n- 修复受限环境下托管节点无法启动\n- 修复子代理运行时无法使用已配置 MCP 工具\n- 修复网关退出后残留孤儿进程\n- 修复 Gemini 2.5 工具调用异常\n- 修复 Responses 流卡死及 Claude 长会话中断\n- 修复数据库锁定时消息丢失及飞书长消息卡顿\n- 修复 Mattermost 按钮点击和 Teams 媒体回复异常\n- 修复 WSL2 中 Chrome 下载失败\n- 修复大型导入时维基搜索无响应",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "Tips for using cleaning floppies",
       "url": "https://dfarq.homeip.net/tips-for-using-cleaning-floppies/?utm_source=rss&utm_medium=rss&utm_campaign=tips-for-using-cleaning-floppies",
       "summary": "The best way to clean a floppy drive is to take the drive mechanism out of the system it&#8217;s in, disassemble it enough to get access to the read write heads, and scrub them with a cotton swab with alcohol.\nThe post Tips for using cleaning floppies appeared first on The Silicon Underground.",
@@ -34516,5 +34528,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-06 07:40:25"
+  "last_updated": "2026-12-06 18:05:15"
 }

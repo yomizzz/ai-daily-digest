@@ -309,7 +309,7 @@
     <header>
         <h1>🦄 OpenClaw 更新记录</h1>
         <p class="subtitle">自动追踪 openclaw/openclaw 正式版本发布</p>
-        <p class="last-updated">最后更新：2026-12-05 18:24:23</p>
+        <p class="last-updated">最后更新：2026-12-06 18:05:15</p>
     </header>
 
     <main>
@@ -319,17 +319,17 @@
 <div class="release">
     <div class="release-header">
         <div style="display:flex;align-items:center;flex-wrap:wrap;">
-            <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3" target="_blank" class="release-title">openclaw 2026.12.3</a>
-            <span class="release-tag">v2026.12.3</span>
+            <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.10.35" target="_blank" class="release-title">openclaw 2026.10.35</a>
+            <span class="release-tag">v2026.10.35</span>
         </div>
-        <span class="release-date">2026-12-05</span>
+        <span class="release-date">2026-12-06</span>
     </div>
 <div class="release-section">
     <div class="release-section-title">🆕 新增功能</div>
-    <div class="release-card"><ul class="summary-list"><li>- 中断安装的插件需审批能力后才可加载</li><li>- WhatsApp与Matrix白名单无可用项时拒绝消息</li><li>- 模型工具调用失败时支持回退并避免重复执行命令</li><li>- 停止操作可精准终止当前运行轮次并保留待处理消息</li><li>- ACP会话重开后可恢复完整历史消息</li><li>- 长对话支持上下文恢复与关键信息检查点</li><li>- Slack与飞书话题保持会话连续性</li><li>- Windows升级及重装时可恢复网关登录项</li><li>- Talk新增Gemini 4 Live及实时翻译模式</li><li>- 部分重置需显式启用--allow-partial参数</li><li>- 脚本自动化支持后台命令与暂停代理任务区分</li></ul></div>
+    <div class="release-card"><ul class="summary-list"><li>- 支持通过 `/model` 切换到已发现的原生模型</li><li>- 新增 `/acp cancel` 命令以停止活动 ACP 任务</li><li>- 支持目录刷新时自动续期 OpenAI 登录</li></ul></div>
 </div><div class="release-section">
     <div class="release-section-title">🐛 Bug 修复</div>
-    <div class="release-card"><ul class="summary-list"><li>- 修复一次性Codex MCP授权可被并行调用复用的问题</li><li>- 修复撤销MCP中继授权后仍可授权任务的问题</li><li>- 修复入站连接恢复时未沿用原Webhook准入结果的问题</li><li>- 修复Nextcloud Talk未遵守房间白名单的问题</li><li>- 修复Telegram交互未按触发者权限执行的问题</li><li>- 修复附件、本地文件及导入历史的所有者识别错误</li><li>- 修复工作树会话后续轮次中图片丢失的问题</li><li>- 修复只读用户仍可看到可编辑设置的问题</li><li>- 修复无模型权限时未给出明确拒绝提示的问题</li><li>- 修复本地代理头像未按沙箱图片提供的问题</li><li>- 修复设备权限升级后无法重新连接的问题</li><li>- 修复临时路径含空格或哈希时节点无法工作的问题</li></ul></div>
+    <div class="release-card"><ul class="summary-list"><li>- 修复更新过程中 Doctor 重启网关的问题</li><li>- 修复协议变更后健康网关验证失败</li><li>- 修复 Tailscale Serve 或 Funnel 下验证失败</li><li>- 修复子代理结果到达时模型选择被覆盖</li><li>- 修复 Codex 订阅路由中的后续请求丢失</li><li>- 修复 ACP 断连后回复无法完整恢复</li><li>- 修复旧版 WhatsApp 客户端退役后连接中断</li><li>- 修复 Slack 线程回复无法送达运行中会话</li><li>- 修复 Telegram 实时 ACP 回复无法恢复</li><li>- 修复网关自动重启后不报告崩溃</li><li>- 修复受限环境下托管节点无法启动</li><li>- 修复子代理运行时无法使用已配置 MCP 工具</li><li>- 修复网关退出后残留孤儿进程</li><li>- 修复 Gemini 2.5 工具调用异常</li><li>- 修复 Responses 流卡死及 Claude 长会话中断</li><li>- 修复数据库锁定时消息丢失及飞书长消息卡顿</li><li>- 修复 Mattermost 按钮点击和 Teams 媒体回复异常</li><li>- 修复 WSL2 中 Chrome 下载失败</li><li>- 修复大型导入时维基搜索无响应</li></ul></div>
 </div>
 </div>
         </div>
