@@ -1,6 +1,110 @@
 {
   "articles": [
     {
+      "title": "If Europe does not support the ICC, then what good is Europe?",
+      "url": "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/",
+      "summary": "The US threats against the International Crime Court are vile:\nWashington has denounced the court over arrest warrants issued for Israeli officials including Prime Minister Benjamin Netanyahu, and an investigation into actions of US soldiers in Afghanistan, which the ICC says is &ldquo;deprioritized.&rdquo; The US sanctions, designed to stifle the ICC’s ability to operate, ⁠will take ​effect in April 2027. Rubio suggested that if the court tried to enforce its rulings against Americans, Washingt",
+      "source": "berthub.eu",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "文章批评美国针对国际刑事法院（ICC）的威胁与施压，包括对以色列官员，包括总理内塔尼亚胡的逮捕令，以及对美军在阿富汗行为的调查。文章进一步追问：如果欧洲不支持ICC，那么欧洲的价值何在，并强调欧洲应捍卫国际司法体系。",
+      "why_matters": "文章揭示了美国与欧洲在ICC问题上的矛盾，并凸显欧洲支持国际法治的重要性。",
+      "tags": "国际刑事法院,欧美关系,国际司法",
+      "id": 2693,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
+      "title": "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+      "url": "https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/",
+      "summary": "Up-front disclosure: this post is going to discuss how I used an LLM to quickly slice through an extremely tedious reverse engineering project that would have otherwise been way too crazy to work on (even by my standards), and in the process discovered what I believe are two GPL violations. If you don&#8217;t enjoy reading [&#8230;]",
+      "source": "downtowndougbrown.com",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "作者借助大语言模型加速对廉价 Altera USB Blaster 克隆设备的逆向工程，重点追查其 CPLD 固件/比特流的来源。研究还发现其认为可能涉及两处 GPL 许可证违规行为，并披露了使用 LLM 协助分析的细节。",
+      "why_matters": "文章展示了如何用 LLM 应对繁琐的硬件逆向工程，同时涉及克隆设备、固件来源与开源许可合规等值得关注的问题。",
+      "tags": "硬件逆向工程，LLM辅助，CPLD/GPL合规",
+      "id": 2691,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
+      "title": "Running Tenable and Qualys agents together at the same time",
+      "url": "https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss&utm_medium=rss&utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time",
+      "summary": "The other day at work, someone asked me if I knew what happened if you try to run Tenable and Qualys agents at the same time on the same machine. Do they fight? Or do they play nice together? In\nThe post Running Tenable and Qualys agents together at the same time appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "文章探讨在同一台机器上同时运行 Tenable 与 Qualys 安全代理时，两者是否会相互冲突，以及能否实现兼容共存。作者通过实际测试考察两类代理同时运行时的表现及潜在问题。",
+      "why_matters": "适合同时使用多套漏洞扫描或安全代理的安全团队，参考其兼容性实测结果以避免部署冲突。",
+      "tags": "Tenable,Qualys,安全代理,兼容性测试",
+      "id": 2689,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
+      "title": "Seeing Red",
+      "url": "https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform",
+      "summary": "Why I built a custom stack, an Astro-based CMS, for my many random content websites. Including this one, which just got it today.",
+      "source": "tedium.co",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "作者分享了自己为何为多个内容型网站搭建一套基于 Astro 的定制技术栈，并开发相应的内容管理系统（CMS）。文章还介绍了该 CMS 如何应用于包括 Tedium 在内的网站，以及背后的设计考量。",
+      "why_matters": "适合想了解 Astro 建站、内容管理及个人网站定制开发思路的读者。",
+      "tags": "Astro,CMS,网站开发",
+      "id": 2687,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
+      "title": "Goldilocks and Elliptic Curve Cryptography",
+      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+      "summary": "Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most elliptic curves currently used [&#8230;]\nThe post Goldilocks and Elliptic Curve Cryptography first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "文章探讨椭圆曲线密码学（ECC）的实际安全强度，指出传统观点认为约 \\(2^n\\) 个元素的有限域可提供 \\(n/2\\) 位安全性，但近期传闻认为其安全水平可能只有 \\(n/3\\) 位。该变化意味着部分椭圆曲线及密钥长度可能比预期更容易遭到攻击，因此曲线参数选择与安全评估需更加谨慎。",
+      "why_matters": "文章揭示了ECC安全估算中一个被忽视的重要变化，对理解后量子背景下的密钥长度与算法部署很有帮助。",
+      "tags": "椭圆曲线密码学,密码安全,有限域",
+      "id": 2685,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
+      "title": "Every Book I Read in the Last Year",
+      "url": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/",
+      "summary": "I've read 74 books since this time last year. Someone once asked my how I read so much - the boring answer is that I prefer reading to most other things (other than blogging). My eReader can hold more books than I'll ever finish in my lifetime. That's equally comforting and terrifying.  Here's a pretty montage of all their covers, then we'll get on to the stats.     Fiction / Non-Fiction: 36:38…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "作者回顾了过去一年读过的74本书，并回应“为何能读这么多”这一问题：他坦言，相比多数其他活动，自己更享受阅读，而容量近乎无限的电子阅读器既带来安心感，也令他感到压力。文章或以清单形式盘点这一年的阅读记录。",
+      "why_matters": "适合想了解作者阅读书单、阅读习惯及高效阅读动机的读者。",
+      "tags": "阅读书单，电子书，阅读习惯",
+      "id": 2683,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
+      "title": "Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "summary": "Apple Newsroom:\n\n\n  The 2026 App Store Award winners reflect the breadth and quality\nof what’s offered on the App Store, showing the remarkable range\nof what developers are building across Apple platforms. (Not\nBoring) Camera helps iPhone users unlock their most creative\ntechniques through colorful design and delightful effects. With\nSiri AI, it’s even easier to capture images, switch cameras, set\ntimers, and more. Mockup empowers everyone to design the app or\nwebsite of their dreams on iPad, an",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "苹果公布了 2026 年 App Store Awards 获奖名单，获奖应用充分展现了开发者 across Apple 平台打造的多样化、高品质体验。Not Boring Camera 获评“年度 iPhone 应用”，通过丰富的创意拍摄功能帮助用户释放创作潜力。",
+      "why_matters": "这份获奖名单集中展示了 App Store 年度最具创新性和代表性的应用，值得开发者与苹果用户关注。",
+      "tags": "App Store Awards,年度应用,创意摄影",
+      "id": 2681,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\nRead more about the plugin in the datasette-apps README.\n \n\n\n    Tags: datasette, datasette-apps",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-06",
+      "summary_zh": "文章介绍 Datasette Apps：一类运行在 Datasette 内部的 HTML+JavaScript 应用，可在沙箱环境中通过受控权限查询已连接的数据库。文章通过视频演示如何利用这些应用，为数据构建定制化的交互式网页工具。",
+      "why_matters": "展示了如何借助 Datasette 快速构建可查询数据库数据的自定义应用，适合希望扩展 Datasette 功能的开发者。",
+      "tags": "Datasette, HTML+JavaScript, 数据应用开发",
+      "id": 2679,
+      "added_at": "2026-12-07 07:47:32"
+    },
+    {
       "title": "openclaw 2026.10.35",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.10.35",
       "source": "openclaw",
@@ -34528,5 +34632,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-06 18:05:15"
+  "last_updated": "2026-12-07 07:47:32"
 }
