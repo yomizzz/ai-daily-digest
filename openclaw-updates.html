@@ -309,7 +309,7 @@
     <header>
         <h1>🦄 OpenClaw 更新记录</h1>
         <p class="subtitle">自动追踪 openclaw/openclaw 正式版本发布</p>
-        <p class="last-updated">最后更新：2026-12-06 18:05:15</p>
+        <p class="last-updated">最后更新：2026-12-07 19:12:55</p>
     </header>
 
     <main>
@@ -319,17 +319,17 @@
 <div class="release">
     <div class="release-header">
         <div style="display:flex;align-items:center;flex-wrap:wrap;">
-            <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.10.35" target="_blank" class="release-title">openclaw 2026.10.35</a>
-            <span class="release-tag">v2026.10.35</span>
+            <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.4" target="_blank" class="release-title">openclaw 2026.12.4</a>
+            <span class="release-tag">v2026.12.4</span>
         </div>
-        <span class="release-date">2026-12-06</span>
+        <span class="release-date">2026-12-07</span>
     </div>
 <div class="release-section">
     <div class="release-section-title">🆕 新增功能</div>
-    <div class="release-card"><ul class="summary-list"><li>- 支持通过 `/model` 切换到已发现的原生模型</li><li>- 新增 `/acp cancel` 命令以停止活动 ACP 任务</li><li>- 支持目录刷新时自动续期 OpenAI 登录</li></ul></div>
+    <div class="release-card"><ul class="summary-list"><li>- 共享会话重启后按请求者权限恢复，避免越权</li><li>- 对话、转写和媒体生成统一遵守模型权限策略</li><li>- 重启保留已受理请求及子任务结果</li><li>- 代理可在配对设备和云工作器启动仓库任务</li><li>- 网关证书续期失败时保留可用证书链</li><li>- Claude 与 Codex ACP 会话启动及流式回复更可靠</li><li>- Ollama 可分别配置聊天与视觉模型服务器</li><li>- Linux 重装保留网关端口及停止状态</li><li>- WebChat 后台任务等待时可立即发送后续消息</li><li>- 媒体模型切换前先询问并展示类型示例</li><li>- OpenClaw 内置 Codex app-server 0.174.0</li></ul></div>
 </div><div class="release-section">
     <div class="release-section-title">🐛 Bug 修复</div>
-    <div class="release-card"><ul class="summary-list"><li>- 修复更新过程中 Doctor 重启网关的问题</li><li>- 修复协议变更后健康网关验证失败</li><li>- 修复 Tailscale Serve 或 Funnel 下验证失败</li><li>- 修复子代理结果到达时模型选择被覆盖</li><li>- 修复 Codex 订阅路由中的后续请求丢失</li><li>- 修复 ACP 断连后回复无法完整恢复</li><li>- 修复旧版 WhatsApp 客户端退役后连接中断</li><li>- 修复 Slack 线程回复无法送达运行中会话</li><li>- 修复 Telegram 实时 ACP 回复无法恢复</li><li>- 修复网关自动重启后不报告崩溃</li><li>- 修复受限环境下托管节点无法启动</li><li>- 修复子代理运行时无法使用已配置 MCP 工具</li><li>- 修复网关退出后残留孤儿进程</li><li>- 修复 Gemini 2.5 工具调用异常</li><li>- 修复 Responses 流卡死及 Claude 长会话中断</li><li>- 修复数据库锁定时消息丢失及飞书长消息卡顿</li><li>- 修复 Mattermost 按钮点击和 Teams 媒体回复异常</li><li>- 修复 WSL2 中 Chrome 下载失败</li><li>- 修复大型导入时维基搜索无响应</li></ul></div>
+    <div class="release-card"><ul class="summary-list"><li>- 修复旧更新器占用状态数据库导致升级失败</li><li>- 修复定时任务错误继承会话所有者工具权限</li><li>- 修复 Bash 未执行获批命令及占位 Shell 兼容问题</li><li>- 修复进程访问、回复附件和临时目录越界</li><li>- 修复工具权限检查及执行连接选择错误</li><li>- 修复 IRC、Slack、Mattermost 工具权限规则</li><li>- 修复长任务通知、CLI 结果及批量工具消息丢失</li><li>- 修复 WebChat 队友消息与提及状态异常</li></ul></div>
 </div>
 </div>
         </div>

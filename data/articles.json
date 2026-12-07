@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.4",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+      "source": "openclaw",
+      "published": "2026-12-07",
+      "category": "openclaw",
+      "summary": "- 共享会话重启后按请求者权限恢复，避免越权\n- 对话、转写和媒体生成统一遵守模型权限策略\n- 重启保留已受理请求及子任务结果\n- 代理可在配对设备和云工作器启动仓库任务\n- 网关证书续期失败时保留可用证书链\n- Claude 与 Codex ACP 会话启动及流式回复更可靠\n- Ollama 可分别配置聊天与视觉模型服务器\n- Linux 重装保留网关端口及停止状态\n- WebChat 后台任务等待时可立即发送后续消息\n- 媒体模型切换前先询问并展示类型示例\n- OpenClaw 内置 Codex app-server 0.174.0\n\n🐛 Bug 修复：- 修复旧更新器占用状态数据库导致升级失败\n- 修复定时任务错误继承会话所有者工具权限\n- 修复 Bash 未执行获批命令及占位 Shell 兼容问题\n- 修复进程访问、回复附件和临时目录越界\n- 修复工具权限检查及执行连接选择错误\n- 修复 IRC、Slack、Mattermost 工具权限规则\n- 修复长任务通知、CLI 结果及批量工具消息丢失\n- 修复 WebChat 队友消息与提及状态异常",
+      "features": "- 共享会话重启后按请求者权限恢复，避免越权\n- 对话、转写和媒体生成统一遵守模型权限策略\n- 重启保留已受理请求及子任务结果\n- 代理可在配对设备和云工作器启动仓库任务\n- 网关证书续期失败时保留可用证书链\n- Claude 与 Codex ACP 会话启动及流式回复更可靠\n- Ollama 可分别配置聊天与视觉模型服务器\n- Linux 重装保留网关端口及停止状态\n- WebChat 后台任务等待时可立即发送后续消息\n- 媒体模型切换前先询问并展示类型示例\n- OpenClaw 内置 Codex app-server 0.174.0",
+      "bug_fixes": "- 修复旧更新器占用状态数据库导致升级失败\n- 修复定时任务错误继承会话所有者工具权限\n- 修复 Bash 未执行获批命令及占位 Shell 兼容问题\n- 修复进程访问、回复附件和临时目录越界\n- 修复工具权限检查及执行连接选择错误\n- 修复 IRC、Slack、Mattermost 工具权限规则\n- 修复长任务通知、CLI 结果及批量工具消息丢失\n- 修复 WebChat 队友消息与提及状态异常",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "If Europe does not support the ICC, then what good is Europe?",
       "url": "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/",
       "summary": "The US threats against the International Crime Court are vile:\nWashington has denounced the court over arrest warrants issued for Israeli officials including Prime Minister Benjamin Netanyahu, and an investigation into actions of US soldiers in Afghanistan, which the ICC says is &ldquo;deprioritized.&rdquo; The US sanctions, designed to stifle the ICC’s ability to operate, ⁠will take ​effect in April 2027. Rubio suggested that if the court tried to enforce its rulings against Americans, Washingt",
@@ -34632,5 +34644,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-07 07:47:32"
+  "last_updated": "2026-12-07 19:12:55"
 }
