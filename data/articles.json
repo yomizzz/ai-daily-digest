@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.6",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6",
+      "source": "openclaw",
+      "published": "2026-12-09",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - the bdm rooftop solar array",
       "url": "https://computer.rip/2026-12-08-advent-8.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nAlbuquerque's inventory of vast repurposed commercial buildings extends beyond\nthe semiconductor fabs of the\nI-25 corridor. On the south side of the city, near the Sunport, there's a large\nstretch of office buildings and business parks that formed around the Air Force\nBase. The home of numerous defense contractor",
@@ -35147,5 +35159,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-09 11:07:59"
+  "last_updated": "2026-12-09 22:31:06"
 }
