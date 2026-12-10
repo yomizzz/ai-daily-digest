@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.7",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.7",
+      "source": "openclaw",
+      "published": "2026-12-10",
+      "category": "openclaw",
+      "summary": "## 新增功能\n无\n\n## Bug 修复\n无",
+      "features": "## 新增功能\n无\n\n## Bug 修复\n无",
+      "bug_fixes": "无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - the desert ship",
       "url": "https://computer.rip/2026-12-09-advent-9.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nRobert Goddard, the rocket scientist, spent much of his career in Roswell, New\nMexico. While remote, it was, well, it was remote. He was launching rockets,\nthe open space was an important part of the setup. He started a tradition of\nrocket testing in New Mexico that lives on today at the White Sands Missile\nRange",
@@ -35393,5 +35405,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-10 15:17:03"
+  "last_updated": "2026-12-11 00:36:03"
 }
