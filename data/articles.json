@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.0.2",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "source": "hermes-agent",
+      "published": "2026-12-11",
+      "category": "hermes",
+      "summary_zh": "- v1.0.2 是补丁版本，完整包含 v1.0.1 的功能及后续合并的修复，并补齐此前缺失的各平台桌面构建。\n- 新增并统一 macOS（.dmg/.zip）、Windows（x64、arm64 和 Universal 安装包）、Linux AppImage（x64、arm64）、Microsoft Store、Docker 与 CLI 发布版本，使桌面应用与 CLI 等组件保持同一版本。\n- 桌面应用支持自动更新：通过 .dmg、.exe 或 AppImage 安装的版本可直接更新至 v1.0.2。\n- 修复桌面端切换聊天时界面闪烁、输入框卸载及滚动位置跳动的问题。\n- 改进实时听写界面，转写文本现在会显示在波形图上方；同时恢复 Portal Simple 控件，并修复 Webapp 登出后登录页下方仍显示消息框的问题。\n- 增强 `hermes import` 的备份与导入能力：仅恢复记忆服务提供商声明的外部文件路径，说明导入为何需要执行两次，并为 `--keep-host` 替换的每个文件保留精确撤销点。\n- 调整 NixOS 模块的 home 目录处理逻辑，改由 root 所有的容器模式文件进行路由，确保按启动时的 `HERMES_HOME` 状态进行判断。\n- 更新方式保持多样：桌面应用支持自更新，Microsoft Store 应用通过商店更新，CLI 可使用 `hermes update` 或重新运行安装命令，Docker/Hermes Cloud 可使用 `nousresearch/hermes-agent:stable` 或 `:latest` 镜像。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
+      "title": "Hermes Agent v1.0.1",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+      "source": "hermes-agent",
+      "published": "2026-12-11",
+      "category": "hermes",
+      "summary_zh": "- v1.0.1 是一次补丁汇总版本，将 v1.0.0 之后合并的约 311 个 PR 整理为稳定发行版。\n- 本次更新窗口共包含 1,481 个非合并提交，涉及 3,044 个文件（新增 143,078 行、删除 41,776 行），并关闭 179 个问题。\n- Desktop、TUI 与经典 CLI 统一支持普通 MCP 应用的安装状态查看、禁用和移除。\n- Webapp 与远程主机新增 Stable、Canary、Main 更新通道选择器。\n- Desktop 源码安装版支持原地迁移至 Stable 打包版本。\n- 插件安装器新增权限与能力同意审核流程。\n- 统一“设置 › 模型”页面，并加入智能体选择器；Connections 页面新增 ChatGPT 连接。\n- 重新设计聊天侧边栏，提供精简视图与行式视图，并可在外观设置中选择侧边栏样式。\n- Desktop 聊天新增更准确的等待状态指示器，并支持无需重启即可接管已预启动的托管实例。\n- 新增 `gateway.api_port` 配置，可固定私有监听器端口。\n- 优化 TUI 网关的会话列表与恢复读取速度。\n- llama.cpp 引擎改为按需安装，不再随 Desktop 安装包分发。\n- 文档站基于 Fumadocs 与 Next.js 完成重构，并升级 dompurify 以修复安全漏洞（GHSA-hrxw-jjj6-2g2j）。\n- Microsoft Store 应用继续通过商店更新；通过 `.exe` 或 `.dmg` 安装器安装的 Desktop 版本本次不变，将随下一次打包发行版更新。\n- CLI 可通过 `hermes update` 或重新运行安装器命令更新；Docker 与 Hermes Cloud 可使用 `nousresearch/hermes-agent:stable` 或 `:latest` 镜像。\n- 完整的功能亮点、详细变更及贡献者名单将在 v1.1.0 的汇总发行说明中发布。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
+      "title": "openclaw 2026.12.8",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.8",
+      "source": "openclaw",
+      "published": "2026-12-11",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - AT&T; searchlight",
       "url": "https://computer.rip/2026-12-10-advent-10.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nI've written about searchlights,\nbut not so much about Searchlight: Searchlight, Nevada. Perhaps most famous as\nthe hometown of long-serving Senator Harry Reid, Searchlight is said to have\ngotten its name when a prospector said that you'd need to look around with a\nsearchlight to find gold there. Well, someone mu",
@@ -35652,5 +35684,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-11 16:50:45"
+  "last_updated": "2026-12-12 01:52:11"
 }
