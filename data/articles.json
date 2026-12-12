@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.10",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
+      "source": "openclaw",
+      "published": "2026-12-12",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
+      "title": "openclaw 2026.12.9",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.9",
+      "source": "openclaw",
+      "published": "2026-12-12",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - the monarch pass tram",
       "url": "https://computer.rip/2026-12-11-advent-11.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nUS Route 50 spans the entire country, nearly coast to coast, a 3,019 mile drive\nfrom Sacramento to Ocean City, Maryland. Further north than Route 66, Route 50\nis more of a mountain trek in this area than a desert adventure. It passes\nthrough the Rocky Mountains at Monarch Pass, an 11,300' saddle that is \"widely\nc",
@@ -35957,5 +35981,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-12 17:01:58"
+  "last_updated": "2026-12-13 00:42:38"
 }
