@@ -1,6 +1,162 @@
 {
   "articles": [
     {
+      "title": "advent of places - the vermilion plains",
+      "url": "https://computer.rip/2026-12-12-advent-12.html",
+      "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nCanada's Kootenay National Park has an odd history in which it was founded as an\nexcuse to build a road. Well, it's not just Canada, Shenandoah National Park in\nthe US is a bit like that. Kootenay is especially road-centric, though, in that\nthe plan for the road predated the plan for the park. The park just becam",
+      "source": "computer.rip",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "“ Advent of Places”是面向节日的系列短文，每天介绍一个对作者具有特殊意义的地方。本文聚焦加拿大库特奈国家公园，讲述它最初以修筑道路为名义而建立的特殊历史，并呈现朱红平原及相关自然景观的魅力。",
+      "why_matters": "文章将旅行风景与人文历史交织，适合在节日期间了解加拿大国家公园的独特来历。",
+      "tags": "加拿大国家公园，库特奈，历史，人文地理",
+      "id": 2814,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "Rebuilding Dallas DS1287 and similar RTC modules",
+      "url": "https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/?utm_source=rss&utm_medium=rss&utm_campaign=rebuilding-dallas-ds1287-and-similar-rtc-modules",
+      "summary": "Dallas RTC modules like the DS1287 and clones like the Benchmarq BQ3287 don&#8217;t get much love these days. They were a single-use module that integrated a real-time clock, CMOS, and a battery in a single unit. They were intended to\nThe post Rebuilding Dallas DS1287 and similar RTC modules appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "[文章介绍了 DS1287 及其仿制型号 BQ3287 等 RTC 模块的结构与现状，并探讨如何对这类集成了实时时钟、CMOS 和电池的一次性模块进行重建或修复。内容聚焦于老式硬件维护与再利用，为保存和修复相关设备提供思路。]",
+      "why_matters": "[适合关注复古电脑、老式硬件维修以及 RTC 模块拆解与复刻的读者。]",
+      "tags": "[RTC模块, 硬件修复, 复古计算]",
+      "id": 2812,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "Reading List 12/12/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121226",
+      "summary": "Single stair opposition, the cost of maintaining old houses, the US&#8217;s compute advantage over China, Blue Origin&#8217;s fundraising, and more.",
+      "source": "construction-physics.com",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "这期阅读清单汇集了多篇值得关注的文章，话题涵盖楼梯受力分析、维护老旧住宅的成本、美国相较中国的算力优势，以及蓝色起源公司的融资进展。文章以短篇导读形式串联建筑物理、科技竞争与商业动态。",
+      "why_matters": "适合快速浏览跨领域优质内容，在技术原理、产业趋势与商业案例之间获得启发。",
+      "tags": "阅读清单,建筑物理,科技商业",
+      "id": 2810,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "This Week in Package Management: 12 December 2026",
+      "url": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
+      "summary": "Releases, advisories, and articles from across the package management world",
+      "source": "nesbitt.io",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "本周包管理领域资讯汇总，整理了软件包管理生态中的版本发布、安全公告及相关行业文章。文章旨在帮助读者快速掌握近期工具更新、漏洞动态与社区动向。",
+      "why_matters": "适合关注包管理工具、供应链安全及开发者生态的读者，一站式了解本周行业变化。",
+      "tags": "包管理,版本发布,安全公告",
+      "id": 2808,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "ERH and abc",
+      "url": "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/",
+      "summary": "OpenAI has published papers that claim to prove the Extended Riemann Hypothesis (ERH) and the abc conjecture. I wrote a couple weeks ago about partial results toward EHR. If the paper from OpenAI is correct, we&#8217;ve climbed to the third rung and are now trying to reach for the fourth rung in the diagram above. [&#8230;]\nThe post ERH and abc first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "文章关注 OpenAI 声称证明扩展黎曼猜想（ERH）和 abc 猜想的论文，并结合此前取得的局部成果评估其突破程度。作者以“攀登阶梯”作比喻，认为相关研究已推进至更高层级，但最终结论仍需进一步审视与验证。",
+      "why_matters": "了解这一备受关注的人工智能数学研究及其可信度争议的简要入口。",
+      "tags": "扩展黎曼猜想, abc猜想, 数学证明, OpenAI",
+      "id": 2806,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "Debugging Routers",
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "summary": "I have been using Pi quite excessively for things that are\nnot coding.  In particular, troubleshooting.  Because it runs in a terminal, you\ncan have it running on remote servers trivially and even in recovery consoles.\nModels for a while have also been really quite good at debugging networking\nequipment.  Except that when that is your actual internet, then having it mess\nwith the router often means that it loses connection to the token source, as it\nneeds an internet connection to work.\nLast nig",
+      "source": "lucumr.pocoo.org",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "作者将 Pi 广泛用于编程之外的故障排查，尤其借助大模型调试网络设备。其终端运行方式便于部署在远程服务器及恢复控制台中，让 AI 能直接协助定位和处理网络问题。",
+      "why_matters": "展示了 AI 辅助网络运维与设备故障排查的实用工作流。",
+      "tags": "AI调试，网络运维，终端工具",
+      "id": 2804,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/",
+      "summary": "If you visit the Museum of Contemporary Art in Zagreb, you can see an exhibition about early computer art. Artists leapt at a new medium for generating incredible images using the restricted power of early machines.  Rob Manuel has done much the same thing, only with a lot more fart jokes.  81 Jokes for the ZX-81 is our generation's version of Dogme 95 - a plea to eschew fripperies and…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "本文评介罗布·曼纽尔（Rob Manuel）的《81 Jokes for the ZX-81》，这是一部为 Sinclair ZX-81 电脑创作的双关语笑话集。作者将早期计算机有限的编程能力与幽默创作结合，既展示复古科技的趣味，也突出书中大量“放屁笑话”的荒诞风格。",
+      "why_matters": "这本书既能让读者了解 ZX-81 的编程与文化背景，也能体验复古电脑爱好者式的幽默创作。",
+      "tags": "ZX-81,复古计算,幽默书评",
+      "id": 2802,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/12/vaderism/",
+      "summary": "Today's links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dictators don't exist. Hey look at this: Delights to delectate. Object permanence: Cnet serves adware; HP calls cat hair a warranty-voiding \"biological hazard\"; SCOTUS on patents for practicing medicine; Google Groups rescues Usenet's early years; Blindsight; Tory MP x Nazi stag party; Ten types of people; Instacart takes a third off your bank balance. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montrea",
+      "source": "pluralistic.net",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "文章批评“Darth Vader式MBA”式的商业思维如何让原本简洁的 Windows 纸牌游戏变得复杂、烦人甚至被“劣化”，并指出所谓替用户着想的“仁 benevolent dictator”并不存在。内容还延伸到数字产品中的对象 permanence、广告软件、宠物毛发保修争议、专利边界及 Google Groups 救援等话题。",
+      "why_matters": "文章以游戏设计为切口，揭示商业逐利和产品“劣化”如何损害用户体验。",
+      "tags": "科技批评,产品设计,商业化",
+      "id": 2800,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "Original 2007 iPhone OS 1.0, Emulated on the Web",
+      "url": "https://2007.mobile/",
+      "summary": "It’s a twinge in your heart far more powerful than memory alone. This device isn’t a spaceship, it’s a time machine. It goes backwards, and forwards. It takes us to a place where we ache to go again.\n\n\n ★",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "文章介绍了一个可在网页中运行的原版 iPhone OS 1.0 模拟器，让用户重温 2007 年 iPhone 初代操作系统的界面与交互。它将尘封的科技史重新带到浏览器中，带来类似驾驶“时光机”的怀旧体验。",
+      "why_matters": "这是体验初代 iPhone OS 原貌与移动交互发展史的难得机会，兼具怀旧价值和科技史料意义。",
+      "tags": "iPhone OS 1.0，网页模拟器，数字怀旧",
+      "id": 2798,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings",
+      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+      "summary": "Paul Kafasis, at the Rogue Amoeba blog:\n\n\n  Apple isn’t wrong to suggest users should be cautious when\ngranting powerful permissions. But as the company has increasingly\nlocked MacOS down, it has failed to provide alternate methods for\nlegitimate applications to offer functionality users want. [...]\n\nOur users will benefit from updates we’ve made in SoundSource 6.3,\nparticularly when it comes to Super Volume Keys. But there’s a\ndownside: we had to drop everything to accommodate Apple’s sudden\nre",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "SoundSource 6.3 发布后触发了新版 macOS 27.3 的应用权限警告：用户需谨慎授予麦克风等高权限。文章指出，苹果加强系统管控的同时，未为 legitimate applications 提供可行的替代方案，可能限制 SoundSource 等工具正常使用既有功能。",
+      "why_matters": "揭示新版 macOS 权限机制对专业音频软件及用户实际体验的影响。",
+      "tags": "macOS, SoundSource, 权限管理",
+      "id": 2796,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "summary": "Release: datasette-auth-atproto 0.1\n        A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.\nMy favorite thing about sign in with Bluesky/AT Protocol though is ",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "datasette-auth-atproto 0.1 是一款新的 Datasette 认证插件，支持用户通过 Bluesky 账户或其他兼容 AT Protocol 的标识登录任意 Datasette 实例。作者还录制了 Advent 视频介绍该插件，并提到其使用体验与 OpenAI 非常相似。",
+      "why_matters": "了解如何用 AT Protocol 身份认证为 Datasette 扩展登录能力。",
+      "tags": "Datasette, AT Protocol, Bluesky",
+      "id": 2794,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\nHere's full document",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-12",
+      "summary_zh": "文章介绍了全新的 Datasette 插件 datasette-auth-atproto，它允许用户通过 Bluesky 或其他 AT Protocol 身份登录 Datasette 实例。视频同时初步讲解 Datasette 的权限机制，涵盖身份验证与访问控制的配置和使用。",
+      "why_matters": "适合想了解 Datasette 登录方案、AT Protocol 集成及权限管理的开发者。",
+      "tags": "Datasette,AT Protocol,权限管理",
+      "id": 2792,
+      "added_at": "2026-12-13 15:14:38"
+    },
+    {
       "title": "openclaw 2026.12.10",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.10",
       "source": "openclaw",
@@ -35981,5 +36137,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-13 00:42:38"
+  "last_updated": "2026-12-13 15:14:38"
 }
