@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.0.3",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "source": "hermes-agent",
+      "published": "2026-12-13",
+      "category": "hermes",
+      "summary_zh": "- v1.0.3 是稳定补丁版本，汇总了自 v1.0.2 以来的约 372 个合并 PR，覆盖 macOS、Windows、Linux 桌面端、Microsoft Store、CLI、Docker 与 Hermes Cloud。\n- 新增 Gemini Transcribe 1 内置语音转文字服务，并支持在 CLI/TUI 语音交互中选择麦克风与说话人。\n- 实时语音能力扩展至 ElevenLabs Realtime 和 Grok，并支持使用 ChatGPT 订阅账户登录 GPT-Live。\n- Voice Chat 新增语音播报进度、语音回答审批请求，以及默认提前生成下一轮压缩摘要并供 `/compress` 复用。\n- 目标管理得到增强：可重新检查阻塞项并在解除阻塞后自动恢复执行。\n- 插件平台适配器支持热更新；桌面端模型选择面板新增模型搜索框，代码高亮器及侧边栏、输入区等界面性能进一步提升。\n- OpenRouter 与 Nous Portal 模型选择器新增 `openai/gpt-6.3-astra`。\n- 修复旧版 Microsoft Store/App Installer 应用在后台 Hermes 网关运行时更新失败的问题（0x80073D02）；从本版本起，应用内更新可自动停止网关后再完成安装。\n- 桌面端支持通过应用内更新或手动下载 `.dmg`、`.exe`、`.zip`、AppImage；CLI 可使用 `hermes update` 或重新运行安装命令；Docker 与 Hermes Cloud 可使用 `nousresearch/hermes-agent:stable` 或 `:latest` 镜像。\n- 本次发布包含 1,660 个非合并提交，涉及 2,366 个文件；发布时自动豁免了一个失败的桌面端核心端到端 Linux 测试，完整精选说明与贡献者名单将在 v1.1.0 提供。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
       "title": "advent of places - the vermilion plains",
       "url": "https://computer.rip/2026-12-12-advent-12.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nCanada's Kootenay National Park has an odd history in which it was founded as an\nexcuse to build a road. Well, it's not just Canada, Shenandoah National Park in\nthe US is a bit like that. Kootenay is especially road-centric, though, in that\nthe plan for the road predated the plan for the park. The park just becam",
@@ -36137,5 +36147,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-13 15:14:38"
+  "last_updated": "2026-12-13 23:44:48"
 }
