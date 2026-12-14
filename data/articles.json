@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.0.4",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+      "source": "hermes-agent",
+      "published": "2026-12-14",
+      "category": "hermes",
+      "summary_zh": "- v1.0.4 于 2026 年 12 月 13 日发布，是一次整合性补丁版本，汇总了自 v1.0.3 以来的约 146 个已合并 PR，为所有发布渠道提供稳定版本。\n- 支持 macOS（`.dmg`/`.zip`）、Windows 安装程序、Linux AppImage、Microsoft Store、CLI、Docker 镜像及 Hermes Cloud；Docker 与云端可通过 `nousresearch/hermes-agent:stable` 或 `:latest` 获取。\n- 新增基于历史提示词的 Composer 自动补全，行为与 CLI 类似，并支持在模型列表打开时即时刷新，而非按定时器轮询。\n- 语音通话、Voice Chat 和听写功能新增实时转写文本及波形显示；听写可统一通过一个开关启用，并提供实时文字反馈。\n- 优化语音通话交互文案，更明确地说明通话按钮将启动哪一路语音通话。\n- “关于与更新”页面现可按设备分别列出所有已连接机器，展示各机器自身的版本，并提供独立更新按钮。\n- 桌面应用新增为 CLI 支持的提供商登录及管理更多账号的能力。\n- 新增将本机作为远程执行目标的开关，可直接启用或停用。\n- 插件自动更新默认开启，并会说明自动更新执行的具体操作。\n- 新增免费试用倒计时及更清晰的登录引导文案。\n- Responses API 支持 `compaction_trigger`，可在符合条件的路由上手动执行 `/compress`。\n- 配置写入引入跨进程锁与 compare-and-set 机制，以提升并发写入安全性和一致性。\n- 新增 `security.require_https_downloads` 安全配置，允许选择不使用明文 HTTP 的 npm 镜像。\n- 目标过期后可一键忽略或关闭，减少桌面应用中对失效目标的持续提示。\n- 降低桌面应用子代理面板和 worktree 面板的空闲轮询频率，减少不必要的资源消耗。\n- 修复 Windows v1.0.3 的更新流程：更新完成后需从开始菜单重新打开 Hermes；从 v1.0.4 起，桌面应用更新完成后可自动重新启动。\n- 本次更新包含 480 个非合并提交，涉及 1,353 个文件（新增 59,788 行、删除 14,989 行），并处理了 49 个已关闭问题。\n- 完整、经过整理的版本说明及贡献者名单将在 v1.1.0 发布；本次窗口中的变更未被省略。\n- 发布时豁免了两个 Linux 桌面核心端到端测试失败项：第 1/10 项和第 9/10 项；相关失败发生在发布流水线中，但经接受后完成发布。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
+      "title": "openclaw 2026.12.11",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11",
+      "source": "openclaw",
+      "published": "2026-12-14",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
+      "title": "openclaw 2026.11.33",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.33",
+      "source": "openclaw",
+      "published": "2026-12-14",
+      "category": "openclaw",
+      "summary": "- 支持定时自动更新、升级预演及中断后恢复\n- 网关重启后可恢复初始回复、子代理结果及排队跟进\n- 网关启动失败恢复期间支持 Webhook 提供商重试\n- 支持从可信 ClawHub 包添加代理模板及技能\n- 支持通过 OpenClaw ID 绑定设备、连接节点和审批\n- 控制界面可接管代理浏览器且不中断工作\n- 支持引导运行中会话、编辑排队消息及保存草稿\n- Linux 支持自定义 XDG 配置目录安装网关\n- Windows 重装时保留已配置的网关端口\n\n🐛 Bug 修复：- 修复空许可名单导致 Matrix、WhatsApp 权限放宽\n- 修复沙箱路径替换为符号链接时误删宿主文件\n- 修复深层 HTML 阻塞消息投递及代理误发图片\n- 修复账号重连后频道会话中断及 Discord 私信失败\n- 修复 IRC 连接失败后套接字未正确关闭\n- 修复 Windows WebChat 配置重载时客户端断连\n- 修复更新过程损坏 CLI、私有 Node 及托管网关\n- 修复托管更新后 1Password 凭据失效\n- 修复启动时文件密钥读取超时及服务状态误报\n- 修复超长消息导致会话历史和无痕记录不可读\n- 修复删除或重置后冷历史及关联文件未清理\n- 修复后台任务结果无法送达及自动重置失效",
+      "features": "- 支持定时自动更新、升级预演及中断后恢复\n- 网关重启后可恢复初始回复、子代理结果及排队跟进\n- 网关启动失败恢复期间支持 Webhook 提供商重试\n- 支持从可信 ClawHub 包添加代理模板及技能\n- 支持通过 OpenClaw ID 绑定设备、连接节点和审批\n- 控制界面可接管代理浏览器且不中断工作\n- 支持引导运行中会话、编辑排队消息及保存草稿\n- Linux 支持自定义 XDG 配置目录安装网关\n- Windows 重装时保留已配置的网关端口",
+      "bug_fixes": "- 修复空许可名单导致 Matrix、WhatsApp 权限放宽\n- 修复沙箱路径替换为符号链接时误删宿主文件\n- 修复深层 HTML 阻塞消息投递及代理误发图片\n- 修复账号重连后频道会话中断及 Discord 私信失败\n- 修复 IRC 连接失败后套接字未正确关闭\n- 修复 Windows WebChat 配置重载时客户端断连\n- 修复更新过程损坏 CLI、私有 Node 及托管网关\n- 修复托管更新后 1Password 凭据失效\n- 修复启动时文件密钥读取超时及服务状态误报\n- 修复超长消息导致会话历史和无痕记录不可读\n- 修复删除或重置后冷历史及关联文件未清理\n- 修复后台任务结果无法送达及自动重置失效",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - sun sites",
       "url": "https://computer.rip/2026-12-13-advent-13.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nCochise County, Arizona has suffered through two proverbial gold rushes. First,\nit was silver: the Commonwealth Mine produced a million tons of ore in the first\nhalf of the 20th century. Second, as the mine wound down, it was real estate.\nThe Horizon Land Company purchased 47,000 acres southeast of Tucson in the ",
@@ -36264,5 +36298,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-14 15:23:29"
+  "last_updated": "2026-12-15 01:02:57"
 }
