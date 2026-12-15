@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.12",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
+      "source": "openclaw",
+      "published": "2026-12-15",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - la merced del pueblo de chilili",
       "url": "https://computer.rip/2026-12-14-advent-14.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nAs the Spanish colonized New Spain, land was managed mainly through royal\ngrants. Such land grants have a long precedent in European governments, and the\nUnited States adopted a similar, but more tightly regulated, approach through\nthe various Homestead Acts. In Spanish New Mexico, things were not so strict.\nLand",
@@ -36558,5 +36570,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-15 21:37:44"
+  "last_updated": "2026-12-16 05:24:04"
 }
