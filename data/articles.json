@@ -1,6 +1,175 @@
 {
   "articles": [
     {
+      "title": "Anthropic has a new remote browser in Claude",
+      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+      "summary": "Claude can now drive a remote browser and sign in with your credentials. Agent browsing is about to collide with bot protection and IP-based security.",
+      "source": "martinalderson.com",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "Anthropic 为 Claude 引入了可操作远程浏览器的新功能，用户可授权 Claude 登录网站并使用其凭据完成任务。文章指出，这类智能体浏览能力将与企业现有的验证码、机器人防护及基于 IP 的安全机制正面碰撞。",
+      "why_matters": "了解 AI 智能体浏览器带来的自动化能力及其对网络安全与反机器人机制的挑战。",
+      "tags": "Claude，AI 智能体，浏览器自动化，网络安全",
+      "id": 2885,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
+      "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/",
+      "summary": "Deze week lag DigiD er weer hele dagdelen uit, en het is niet eens bijzonder. Vannacht was de email van negen ministeries uit de lucht, en niemand heeft het erover.\nIedereen wordt linksom en rechtsom gehacked zelfs al door nog niet eens zulke hele goede AI. Want de AI-hacker heeft ontzettend veel tijd om te hacken, en vindt altijd wel een gaatje. Alle (oude) software moet zeer dringend gescanned worden, of uitgezet, of gemoderniseerd.",
+      "source": "berthub.eu",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "文章指出，荷兰政府数字身份系统 DigiD 再次全天无法服务，九个部委的邮箱也同时中断，但事件几乎未引起公众关注。文章认为，随着人工智能黑客能力不断提升，政府和公共机构的网络安全正面临更加严峻且容易被忽视的威胁。",
+      "why_matters": "文章揭示了政府数字化服务频繁中断与 AI 黑客攻击之间的现实风险，值得关注网络安全和公共数字基础设施的治理问题。",
+      "tags": "网络安全，AI攻击，政府数字化，数字身份",
+      "id": 2883,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "What happened to 3dfx",
+      "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss&utm_medium=rss&utm_campaign=why-3dfx-failed-in-the-year-2000",
+      "summary": "On October 15, 2002, 3dfx went out of business. It was really a technicality, however. 3dfx hadn&#8217;t been a viable company for about 2 years, having sold the majority of its intellectual property to rival Nvidia on December 15, 2000\nThe post What happened to 3dfx appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "3dfx 于 2002 年 10 月 15 日正式停业，但公司在此之前约两年就已失去 viable 的经营能力。2000 年 12 月 15 日，3dfx 将大部分知识产权出售给竞争对手英伟达，退出市场只是既成事实的最终确认。",
+      "why_matters": "文章回顾了 3dfx 的衰落与资产出售经过，有助于理解早期显卡市场竞争及英伟达崛起的历史。",
+      "tags": "3dfx,英伟达,显卡历史",
+      "id": 2881,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "This Week in Source Control: 16 December 2026",
+      "url": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
+      "summary": "Releases, advisories, and articles from across version control and forges",
+      "source": "nesbitt.io",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "文章汇总了2026年12月16日当周版本控制系统及代码托管平台领域的重要动态，包括软件发布、安全公告和相关技术文章。文章旨在帮助开发者与维护者快速掌握项目更新、漏洞修复及行业趋势。",
+      "why_matters": "适合关注版本控制、DevOps工具链与开源安全的读者，用一篇文章掌握当周关键动态。",
+      "tags": "版本控制, 安全公告, 开源工具",
+      "id": 2879,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "New discrete logarithm algorithm for elliptic curves",
+      "url": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
+      "summary": "Tis the season for discrete logarithm algorithms. Yesterday there was an announcement of a new algorithm for finite fields of characteristic 2, and this morning there was an announcement for finite fields of odd characteristic. Now there&#8217;s a new algorithm for discrete algorithms over elliptic curves. Unlike the two algorithms mentioned above, this one may [&#8230;]\nThe post New discrete logarithm algorithm for elliptic curves first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "文章介绍了椭圆曲线离散对数算法领域的一项新进展，延续了近期针对有限域离散对数问题的新算法研究。文章重点关注椭圆曲线上的离散对数计算方法及其相关理论意义，但原文摘要未提供具体算法细节或性能数据。",
+      "why_matters": "有助于了解离散对数算法研究的最新进展及其在椭圆曲线密码学中的影响。",
+      "tags": "椭圆曲线,离散对数,密码学算法",
+      "id": 2877,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "Variable Tab Widths in Pure CSS",
+      "url": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
+      "summary": "All real programmers use tabs to indent their code. Holding down the spacebar until things look right is a mug's game. The joy of tabs is that you can set their width to match your mood, screen size, or style-guide.  CSS has a tab-size property - you'll never guess what it does!  This block of pseudo-code has a manually set tab-size of 3.  function example() { \tif ( a == b ) { \t\treturn true; \t} } …",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "文章介绍如何使用纯 CSS 的 `tab-size` 属性控制代码中制表符的显示宽度，并可设置固定数值或不同单位，以适应个人习惯、屏幕尺寸和代码规范。该方法无需 JavaScript，让代码缩进更灵活，也便于统一编辑器或网页代码展示的视觉效果。",
+      "why_matters": "用一个简单 CSS 属性解决制表符宽度不统一的问题，适合关注代码展示与前端排版的开发者。",
+      "tags": "CSS, tab-size, 代码缩进",
+      "id": 2875,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "Pluralistic: More of something worse (16 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+      "summary": "Today's links More of something worse: Market power plus automation equals enshittification. Hey look at this: Delights to delectate. Object permanence: Moorcock on subversive sf; Tolkein on South Africa; London cops say Occupy is as bad as Al Qaeda; UMG and Google have a secret takedown deal; \"Folding Beijing\"; America's collapsing consumption. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You keep readin' em, I'l",
+      "source": "pluralistic.net",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "文章汇总了“市场力量叠加自动化将导致产品与服务日益劣化（enshittification）”等科技与文化议题，并链接讨论科幻反叛传统、监控执法、音乐平台与谷歌的秘密下架协议等内容。文章以短链接和评论形式呈现多个值得关注的案例。",
+      "why_matters": "适合快速了解平台权力、自动化与数字产品退化之间的关联，同时拓展对科技文化和版权治理议题的视野。",
+      "tags": "平台权力, 自动化, 科技文化",
+      "id": 2873,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "Apple + Micron, Sitting in a Tree",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "summary": "Micron press release:\n\n\n  Micron Technology, Inc. and Apple today announced a set of\nstrategic agreements that expand their long-standing partnership.\nAt the center of the collaboration is the development of a memory\nsolution to be integrated into Apple’s in-house 5G cellular\nmodems. This partnership encompasses approximately $8.5 billion in\ndirect financial commitments, which provide for memory product\npurchases from Micron’s Manassas, Virginia, facility.\n\nThis memory solution for cellular mode",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "Apple 与美光科技宣布达成多项战略协议，进一步深化双方长期合作。合作重点是为苹果自研的 5G 蜂窝调制解调器开发并整合内存解决方案，强化其自研芯片供应链。",
+      "why_matters": "苹果自研 5G 基带将采用美光内存，显示双方合作正从零部件供应向芯片级协同深入。",
+      "tags": "苹果,美光科技,5G基带芯片",
+      "id": 2871,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+      "source": "krebsonsecurity.com",
+      "category": "security",
+      "published": "2026-12-16",
+      "summary_zh": "近期，易于使用的 AI 网络攻击平台大量涌现，并已引发美国企业和政府部门的数据泄露与技术中断。安全专家警告，这些工具正显著加快入侵流程、降低攻击门槛，使长期积累的技术债务和潜在漏洞更容易被利用。",
+      "why_matters": "文章揭示了 AI 攻击工具对企业技术债务和网络安全风险的放大效应，具有重要的安全警示意义。",
+      "tags": "AI安全，网络攻击，技术债务，数据泄露",
+      "id": 2869,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+      "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+      "summary": "Over the weekend, I noticed a few new 'macOS on Raspberry Pi' projects in my feeds, most notably MacOS-on-Raspberry-Pi and ProjectMalum.\nI've seen plenty of emulator-based approaches to running one OS on a device it doesn't support, so even though it is technically interesting, I didn't pursue testing the former project, as it is based on iDroid and runs macOS within a stripped-down HLE (High-Level Emulation) layer.\n\n\n\nInstead, I spent a couple days tinkering with ProjectMalum, and at the end, h",
+      "source": "jeffgeerling.com",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "作者关注到多个在树莓派 5 上运行 macOS 的新项目，并重点测试了基于裸机 XNU 内核的方案，而非传统的模拟器路线。文章展示了 macOS 27 在树莓派 5 上成功运行的可能性，揭示了这类非官方移植的技术进展。",
+      "why_matters": "了解树莓派运行 macOS 的新路径，以及裸机 XNU 移植背后的技术意义。",
+      "tags": "树莓派,macOS 27,XNU,裸机移植",
+      "id": 2867,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "summary": "Release: datasette 1.0a49\n        I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.\nThe release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks.\nDatasette tracks the 200 most recent permission checks that were performed, so users wit",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "Datasette 1.0a49 版本正式发布，核心新增功能是“列提取”，可从表格中选择一个或多个列，并将其提取到通过外键关联的新表中。此外，该版本还加入了新的 API，为数据查询和集成提供了更多能力。",
+      "why_matters": "列提取功能增强了 Datasette 对表格数据重组和规范化管理的支持，新 API 也进一步扩展了可编程性。",
+      "tags": "Datasette，列提取，API",
+      "id": 2865,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, USIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.\nInternational Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds. They have a large number of pelican patients right now, and would appreciate your financial",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "文章记录了美国加利福尼亚州皮勒角港附近出现的加州褐鹈鹕。恶劣的海洋条件导致食物匮乏，这些本应南迁繁殖的鹈鹕仍滞留在当地海滩，折射出其面临的生存挑战。",
+      "why_matters": "通过一幅自然观察，呈现气候变化和海洋条件对候鸟迁徙与生存的影响。",
+      "tags": "加州褐鹈鹕，鸟类保护，气候变化",
+      "id": 2863,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "summary": "xkcd 3338: Internet Friends\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    Via Lobste.rs\n\n\n    Tags: internet-history, xkcd, ai, generative-ai, llms",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-16",
+      "summary_zh": "文章推荐xkcd第3338《Internet Friends》，这是一部篇幅较长的漫画，通过互联网交流的历史演变，探讨网络社群、人际关系以及人与人工智能互动方式的変化。作品将早期互联网文化与生成式AI、LLM等新兴技术联系起来。",
+      "why_matters": "这是一幅信息量丰富、构思巧妙的xkcd长漫画，适合直观理解互联网社区与人机关系的发展脉络。",
+      "tags": "xkcd, 人工智能, 互联网历史",
+      "id": 2861,
+      "added_at": "2026-12-17 07:41:04"
+    },
+    {
       "title": "openclaw 2026.12.13",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
       "source": "openclaw",
@@ -36868,5 +37037,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-16 21:18:22"
+  "last_updated": "2026-12-17 07:41:04"
 }
