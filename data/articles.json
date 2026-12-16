@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.13",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.13",
+      "source": "openclaw",
+      "published": "2026-12-16",
+      "category": "openclaw",
+      "summary": "- 自定义日志脱敏可与内置凭据遮罩同时生效\n- 主会话提醒在新私聊启动后仍发送给所有者\n- 投递检查支持重试且避免重复发送回复\n- Doctor 修复旧条目前备份 PostgreSQL 会话数据\n- 其他 Gateway 使用安装时更新会安全中止\n- Android 配对前校验 Gateway 指纹\n- Mistral 支持为 GLM 5.4 和 DeepSeek 选择推理等级\n- Gateway 模型列表可展示受支持的音频输入能力\n- OpenAI 拒答及不支持的服务层级会明确标记\n\n🐛 Bug 修复：- 强制启动仅检查必要地址，避免无关检查阻断启动\n- Nix 模式可从只读存储加载他人拥有的插件\n- MCP 登录信息缺少签发方时提示重新登录\n- ACP 会话遵循工具策略，授权变更需审批\n- 工作看板及伴侣会话遵循可见性和访问规则\n- 相对路径附件遵循发送者的文件权限\n- 转发的手机通知被标记为不可信内容\n- 配置视图及写入错误会隐藏凭据和认证标签\n- 设备配对可应对状态数据库的并发更新\n- 已失效、替换或回答的问题不再触发过期提醒\n- 子代理完成后一次性运行可继续执行后续命令\n- 状态卸载保留工作区，移除时保留嵌套状态\n- 只读托管技能在编辑及委派会话中保持只读\n- 命名会话自动化将结果发回创建聊天且回复互不覆盖\n- 命令审查不再包含对话记录或反复升级权限",
+      "features": "- 自定义日志脱敏可与内置凭据遮罩同时生效\n- 主会话提醒在新私聊启动后仍发送给所有者\n- 投递检查支持重试且避免重复发送回复\n- Doctor 修复旧条目前备份 PostgreSQL 会话数据\n- 其他 Gateway 使用安装时更新会安全中止\n- Android 配对前校验 Gateway 指纹\n- Mistral 支持为 GLM 5.4 和 DeepSeek 选择推理等级\n- Gateway 模型列表可展示受支持的音频输入能力\n- OpenAI 拒答及不支持的服务层级会明确标记",
+      "bug_fixes": "- 强制启动仅检查必要地址，避免无关检查阻断启动\n- Nix 模式可从只读存储加载他人拥有的插件\n- MCP 登录信息缺少签发方时提示重新登录\n- ACP 会话遵循工具策略，授权变更需审批\n- 工作看板及伴侣会话遵循可见性和访问规则\n- 相对路径附件遵循发送者的文件权限\n- 转发的手机通知被标记为不可信内容\n- 配置视图及写入错误会隐藏凭据和认证标签\n- 设备配对可应对状态数据库的并发更新\n- 已失效、替换或回答的问题不再触发过期提醒\n- 子代理完成后一次性运行可继续执行后续命令\n- 状态卸载保留工作区，移除时保留嵌套状态\n- 只读托管技能在编辑及委派会话中保持只读\n- 命名会话自动化将结果发回创建聊天且回复互不覆盖\n- 命令审查不再包含对话记录或反复升级权限",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - the glass beach",
       "url": "https://computer.rip/2026-12-15-advent-15.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nYou can tell a lot about a city by where it keeps its garbage. At least, that's\nwhat I tell people before a half hour ramble about historic dumps. Here in\nAlbuquerque, for example, the first place we put our garbage was just anywhere\nit fit outside. This created a big enough problem that the city asked residents\n",
@@ -36856,5 +36868,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-16 16:18:56"
+  "last_updated": "2026-12-16 21:18:22"
 }
