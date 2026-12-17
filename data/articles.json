@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.0.6",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6",
+      "source": "hermes-agent",
+      "published": "2026-12-17",
+      "category": "hermes",
+      "summary_zh": "- v1.0.6 修复 Hermes Cloud 移动端推送通知偶发断开的问题：在中继模式下持续保持发送推送通知可用，并在网关进程重启或被新进程接管后保留重启结果。\n- 如果此前移动端配置中途失败，建议在云端网关升级至 v1.0.6 后重新执行一次配置。\n- 桌面端新增崩溃恢复提示，用户可以及时获知 Hermes 已从崩溃中恢复。\n- 聊天功能支持自动缩小内嵌图片；当模型提供商因请求内容过大而拒绝请求时，可避免会话被意外重置。\n- 终端网关超时提示进行了改进，现会说明具体未响应的组件或服务，而不再仅显示内部方法名称。\n- 提供桌面端安装包，支持 macOS Apple Silicon、Windows x64/ARM64/通用版本，以及 Linux x64/ARM64。\n- 支持通过应用内更新器升级桌面端；Microsoft Store 安装的版本将自动通过 Store 更新。\n- CLI 可运行 `hermes update` 更新；Docker 用户可拉取 `nousresearch/hermes-agent:stable` 镜像并重新创建容器。\n- 相比 v1.0.5，本补丁包含 511 个文件、246 个非合并提交；完整变更可查看 [v1.0.5 至 v1.0.6 的更新日志](https://github.com/NousResearch/hermes-agent/compare/v1.0.5...v1.0.6)。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
+      "title": "openclaw 2026.12.14",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.14",
+      "source": "openclaw",
+      "published": "2026-12-17",
+      "category": "openclaw",
+      "summary": "- 按会话键精确删除，避免误删仅大小写不同的会话\n- 运行时不可用时明确提示，不再静默切换\n- 优化大会话历史网关启动，避免逐页全量扫描\n- Discord 文件上传至指定线程，自动线程继承父频道规则\n- WhatsApp 媒体发送失败时支持定时任务重试并告警\n- 更新时保留运行进程仍需的上一版本\n- Ultrafast 不可用时降级至 Fast 或 Standard 并提示\n- Qwen GLM-5 默认启用高推理并遵循配置限制\n- Doctor 可迁移旧版 X 搜索配置且保留已有设置\n\n🐛 Bug 修复：- 修复 Teams 令牌发送范围过宽及附件请求越权问题\n- 阻止审批按钮放宽用户命令权限限制\n- 阻止沙箱代理通过工作区配置执行宿主机命令\n- 工具审批改为检查插件重写后的最终参数\n- 修复 Gemini CLI 未严格执行指定工具列表的问题\n- 修复 macOS 节点审批误查 SQLite 而非 PostgreSQL\n- 修复转录索引或导出失败导致聊天回复中断\n- 修复 CLI 新分叉会话丢失父级历史及待处理回复\n- 修复子代理恢复后未沿用原请求者权限\n- 修复 Windows 会话 ID 含冒号时无法导出\n- 修复 MCP 频道筛选后未继续检索后续分页\n- 修复 Telegram 媒体下载断线后未切换备用路由\n- 修复日志清理误删明确指定的文件\n- 修复工作区仍依赖时丢失缺失检出的会话记录",
+      "features": "- 按会话键精确删除，避免误删仅大小写不同的会话\n- 运行时不可用时明确提示，不再静默切换\n- 优化大会话历史网关启动，避免逐页全量扫描\n- Discord 文件上传至指定线程，自动线程继承父频道规则\n- WhatsApp 媒体发送失败时支持定时任务重试并告警\n- 更新时保留运行进程仍需的上一版本\n- Ultrafast 不可用时降级至 Fast 或 Standard 并提示\n- Qwen GLM-5 默认启用高推理并遵循配置限制\n- Doctor 可迁移旧版 X 搜索配置且保留已有设置",
+      "bug_fixes": "- 修复 Teams 令牌发送范围过宽及附件请求越权问题\n- 阻止审批按钮放宽用户命令权限限制\n- 阻止沙箱代理通过工作区配置执行宿主机命令\n- 工具审批改为检查插件重写后的最终参数\n- 修复 Gemini CLI 未严格执行指定工具列表的问题\n- 修复 macOS 节点审批误查 SQLite 而非 PostgreSQL\n- 修复转录索引或导出失败导致聊天回复中断\n- 修复 CLI 新分叉会话丢失父级历史及待处理回复\n- 修复子代理恢复后未沿用原请求者权限\n- 修复 Windows 会话 ID 含冒号时无法导出\n- 修复 MCP 频道筛选后未继续检索后续分页\n- 修复 Telegram 媒体下载断线后未切换备用路由\n- 修复日志清理误删明确指定的文件\n- 修复工作区仍依赖时丢失缺失检出的会话记录",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "Anthropic has a new remote browser in Claude",
       "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
       "summary": "Claude can now drive a remote browser and sign in with your credentials. Agent browsing is about to collide with bot protection and IP-based security.",
@@ -180,6 +202,16 @@
       "bug_fixes": "- 强制启动仅检查必要地址，避免无关检查阻断启动\n- Nix 模式可从只读存储加载他人拥有的插件\n- MCP 登录信息缺少签发方时提示重新登录\n- ACP 会话遵循工具策略，授权变更需审批\n- 工作看板及伴侣会话遵循可见性和访问规则\n- 相对路径附件遵循发送者的文件权限\n- 转发的手机通知被标记为不可信内容\n- 配置视图及写入错误会隐藏凭据和认证标签\n- 设备配对可应对状态数据库的并发更新\n- 已失效、替换或回答的问题不再触发过期提醒\n- 子代理完成后一次性运行可继续执行后续命令\n- 状态卸载保留工作区，移除时保留嵌套状态\n- 只读托管技能在编辑及委派会话中保持只读\n- 命名会话自动化将结果发回创建聊天且回复互不覆盖\n- 命令审查不再包含对话记录或反复升级权限",
       "why_matters": "查看新增功能与 Bug 修复详情",
       "tags": "OpenClaw"
+    },
+    {
+      "title": "Hermes Agent v1.0.5",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5",
+      "source": "hermes-agent",
+      "published": "2026-12-16",
+      "category": "hermes",
+      "summary_zh": "- v1.0.5 汇总了自 v1.0.4 以来的 358 个合并 PR、1,413 个非合并提交和 44 个已关闭问题；完整精选说明将在 v1.1.0 提供。\n- 桌面端优化长对话体验：窗口尺寸变化时自动保持最新回复可见，同时支持向上滚动并记住阅读位置。\n- 插件现可配置为不将技能（Skill）编辑自动纳入后台审查。\n- 新增将已命名 SSH 机器作为智能体设备使用的能力，并提供 `hermes machines` 命令。\n- Hermes Cloud 机器标签支持悬停查看，信息展示更便捷。\n- 新增可调节的补全提示音音量，并支持禁用侧边栏悬停自动展开。\n- 新增 Codex 配额重置时间展示，方便查看额度恢复时间。\n- 接入 Kling 4.5 Preview、HappyWan 参考音频、视频尾帧和摄像头控制等能力。\n- 扩展插件目录，新增更多可用插件条目。\n- 桌面端继续支持 macOS Apple Silicon、Windows x64/ARM64/通用版本以及 Linux x64/ARM64。\n- 桌面端可通过内置更新器升级；Microsoft Store 用户可直接通过商店更新。\n- CLI 可运行 `hermes update` 或重新执行安装程序完成升级。\n- Docker 与 Hermes Cloud 可继续使用 `nousresearch/hermes-agent:stable` 或 `nousresearch/hermes-agent:latest` 镜像。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
     },
     {
       "title": "advent of places - the glass beach",
@@ -37037,5 +37069,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-17 07:41:04"
+  "last_updated": "2026-12-17 16:13:19"
 }

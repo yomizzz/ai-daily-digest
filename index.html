@@ -293,18 +293,36 @@
     <header>
         <h1>🤖 每日 AI 资讯精选</h1>
         <p class="subtitle">自动聚合优质内容，AI 生成中文摘要</p>
-        <p class="last-updated">最后更新：2026-12-17 07:41:04</p>
+        <p class="last-updated">最后更新：2026-12-17 16:13:19</p>
     </header>
 
     <main>
         <div class="filter-bar">
             <button class="filter-btn active" data-filter="all">全部</button>
 <button class="filter-btn" data-filter="blog">blog</button><button class="filter-btn" data-filter="hermes">hermes</button><button class="filter-btn" data-filter="openclaw">openclaw</button><button class="filter-btn" data-filter="security">security</button>
-            <span class="article-count">共 2873 篇</span>
+            <span class="article-count">共 2876 篇</span>
         </div>
 
         <div class="articles" id="articles">
-<div class="article" data-category="blog">
+<div class="article" data-category="hermes">
+    <div class="article-header">
+        <a href="detail/7a9c00ece665.html" class="article-title">Hermes Agent v1.0.6</a>
+        <span class="category-tag">hermes</span>
+    </div>
+    <div class="article-meta">hermes-agent · 2026-12-17</div>
+    <p class="article-summary"><ul class="summary-list"><li>v1.0.6 修复 Hermes Cloud 移动端推送通知偶发断开的问题：在中继模式下持续保持发送推送通知可用，并在网关进程重启或被新进程接管后保留重启结果。</li><li>如果此前移动端配置中途失败，建议在云端网关升级至 v1.0.6 后重新执行一次配置。</li><li>桌面端新增崩溃恢复提示，用户可以及时获知 Hermes 已从崩溃中恢复。</li><li>聊天功能支持自动缩小内嵌图片；当模型提供商因请求内容过大而拒绝请求时，可避免会话被意外重置。</li></ul></p>
+    <div class="article-why">💡 <a href="detail/7a9c00ece665.html" style="color:var(--color-link);text-decoration:none;">查看中文摘要与详情 →</a></div>
+<div class="tags">标签：Hermes Agent</div>
+</div><div class="article" data-category="openclaw">
+    <div class="article-header">
+        <a href="detail/caf26ad5db3f.html" class="article-title">openclaw 2026.12.14</a>
+        <span class="category-tag">openclaw</span>
+    </div>
+    <div class="article-meta">openclaw · 2026-12-17</div>
+    <p class="article-summary"><ul class="summary-list"><li>按会话键精确删除，避免误删仅大小写不同的会话</li><li>运行时不可用时明确提示，不再静默切换</li><li>优化大会话历史网关启动，避免逐页全量扫描</li><li>Discord 文件上传至指定线程，自动线程继承父频道规则</li><li>WhatsApp 媒体发送失败时支持定时任务重试并告警</li><li>更新时保留运行进程仍需的上一版本</li><li>Ultrafast 不可用时降级至 Fast 或 Standard 并提示</li><li>Qwen GLM-5 默认启用高推理并遵循配置限制</li></ul></p>
+    <div class="article-why">💡 <a href="detail/caf26ad5db3f.html" style="color:var(--color-link);text-decoration:none;">查看新增功能与 Bug 修复详情 →</a></div>
+<div class="tags">标签：OpenClaw</div>
+</div><div class="article" data-category="blog">
     <div class="article-header">
         <a href="detail/b8fbee3c9abd.html" class="article-title">Anthropic has a new remote browser in Claude</a>
         <span class="category-tag">blog</span>
@@ -430,6 +448,15 @@
     <p class="article-summary"><ul class="summary-list"><li>自定义日志脱敏可与内置凭据遮罩同时生效</li><li>主会话提醒在新私聊启动后仍发送给所有者</li><li>投递检查支持重试且避免重复发送回复</li><li>Doctor 修复旧条目前备份 PostgreSQL 会话数据</li><li>其他 Gateway 使用安装时更新会安全中止</li><li>Android 配对前校验 Gateway 指纹</li><li>Mistral 支持为 GLM 5.4 和 DeepSeek 选择推理等级</li><li>Gateway 模型列表可展示受支持的音频输入能力</li></ul></p>
     <div class="article-why">💡 <a href="detail/f850843bbc2d.html" style="color:var(--color-link);text-decoration:none;">查看新增功能与 Bug 修复详情 →</a></div>
 <div class="tags">标签：OpenClaw</div>
+</div><div class="article" data-category="hermes">
+    <div class="article-header">
+        <a href="detail/2129f8ebb849.html" class="article-title">Hermes Agent v1.0.5</a>
+        <span class="category-tag">hermes</span>
+    </div>
+    <div class="article-meta">hermes-agent · 2026-12-16</div>
+    <p class="article-summary"><ul class="summary-list"><li>v1.0.5 汇总了自 v1.0.4 以来的 358 个合并 PR、1,413 个非合并提交和 44 个已关闭问题；完整精选说明将在 v1.1.0 提供。</li><li>桌面端优化长对话体验：窗口尺寸变化时自动保持最新回复可见，同时支持向上滚动并记住阅读位置。</li><li>插件现可配置为不将技能（Skill）编辑自动纳入后台审查。</li><li>新增将已命名 SSH 机器作为智能体设备使用的能力，并提供 `hermes machines` 命令。</li></ul></p>
+    <div class="article-why">💡 <a href="detail/2129f8ebb849.html" style="color:var(--color-link);text-decoration:none;">查看中文摘要与详情 →</a></div>
+<div class="tags">标签：Hermes Agent</div>
 </div><div class="article" data-category="blog">
     <div class="article-header">
         <a href="detail/9b9a4e6ebe3c.html" class="article-title">advent of places - the glass beach</a>
