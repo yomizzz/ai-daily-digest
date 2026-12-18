@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.0.7",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7",
+      "source": "hermes-agent",
+      "published": "2026-12-18",
+      "category": "hermes",
+      "summary_zh": "- v1.0.7 是补丁版本，汇总自 v1.0.6 以来的 148 个合并 PR，包含 398 个非合并提交，涉及 925 个文件（新增 34,855 行、删除 5,160 行），并关闭 32 个问题。\n- 发布范围覆盖 macOS、Windows、Microsoft Store、Linux、CLI、Docker 和 Hermes Cloud，修复与改进同步应用于所有发行渠道。\n- 桌面端新增下一条提示建议功能，以幽灵文本形式在输入框中展示，并提供关闭选项。\n- 桌面端优化聊天打开速度和会话切换性能，提升日常使用流畅度。\n- Portal 聊天标签页新增实时状态标记，便于快速识别当前会话状态。\n- 本地运行时新增 Inkling 2 Mini 选项，支持配备 16 GB 显存的 GPU 以及 32 GB 显存的 RTX Spark。\n- 插件现可通过带凭据的 provider 请求调用 Nous Portal，增强插件与平台服务的集成能力。\n- 客户端资源读取优先使用 hermes-assets，改善更新与资源分发效率。\n- 桌面端支持 macOS Apple Silicon、Windows x64/ARM64 通用安装包、Linux x64/ARM64 AppImage，并继续提供 Windows Microsoft Store 更新渠道。\n- CLI 可通过 `hermes update` 或重新运行安装脚本更新；Docker 与 Hermes Cloud 用户可拉取 `nousresearch/hermes-agent:stable` 或 `:latest` 镜像并重建容器。\n- 本版本以稳定补丁为主；自 v1.0.0 以来的完整功能说明、亮点和贡献者名单将在 v1.1.0 中统一发布。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
       "title": "A Lean introduction to dependent types",
       "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
       "summary": "This post is a brief introduction to dependent types,\nusing Lean 4. This topic is very deep, and the goal of the\npost is just to provide a brief taste with a bit of motivation for why such\ncapabilities are useful. I hope to elaborate on these subjects much more …",
@@ -37199,5 +37209,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-18 05:40:36"
+  "last_updated": "2026-12-18 15:54:28"
 }
