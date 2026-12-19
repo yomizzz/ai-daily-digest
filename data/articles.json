@@ -232,6 +232,18 @@
       "tags": "Hermes Agent"
     },
     {
+      "title": "openclaw 2026.12.15",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15",
+      "source": "openclaw",
+      "published": "2026-12-18",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "A Lean introduction to dependent types",
       "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
       "summary": "This post is a brief introduction to dependent types,\nusing Lean 4. This topic is very deep, and the goal of the\npost is just to provide a brief taste with a bit of motivation for why such\ncapabilities are useful. I hope to elaborate on these subjects much more …",
@@ -37430,5 +37442,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-19 05:29:27"
+  "last_updated": "2026-12-19 15:37:19"
 }
