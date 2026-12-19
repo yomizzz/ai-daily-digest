@@ -1,6 +1,123 @@
 {
   "articles": [
     {
+      "title": "Actiplaque: Options for discolored Activision labels",
+      "url": "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/?utm_source=rss&utm_medium=rss&utm_campaign=actiplaque-options-for-discolored-activision-labels",
+      "summary": "Actiplaque is a curious phenomenon affecting Activision cartridges for the Atari 2600. It is the name for the strange spotted discoloration on the labels of Activision cartridges. In this blog post, I will explain why every Activision cartridge looks like\nThe post Actiplaque: Options for discolored Activision labels appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "文章介绍 Atari 2600 版 Activision 卡带标签上特有的斑点状变色现象“Actiplaque”，并解释其成因。文章还探讨了面对这种自然老化痕迹时可采取的处理与修复选择。",
+      "why_matters": "为收藏 Atari 2600 游戏卡带、了解 Actiplaque 现象及其保存修复方法提供参考。",
+      "tags": "Atari 2600,Actiplaque,游戏收藏修复",
+      "id": 2922,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "Reading List 12/19/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121926",
+      "summary": "US housing recession, China&#8217;s car manufacturing capacity glut, future oil and gas demand, Fervo&#8217;s $4.8 billion in geothermal financing, and more",
+      "source": "construction-physics.com",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "本期阅读清单聚焦美国住房市场衰退、中国汽车制造产能过剩，以及未来油气需求变化等全球产业议题。文章还关注地热能源企业 Fervo 获得 48 亿美元融资，并汇总其他值得关注的行业动态。",
+      "why_matters": "适合快速了解住房、汽车、能源与地热融资等关键产业趋势。",
+      "tags": "产业趋势,住房市场,能源转型",
+      "id": 2920,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "This Week in Package Management: 19 December 2026",
+      "url": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+      "summary": "Releases, advisories, and articles from across the package management world",
+      "source": "nesbitt.io",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "本周包管理领域动态汇总，涵盖软件包发布、安全公告及相关行业文章。文章适合用于快速了解包管理生态的最新进展与安全提醒。",
+      "why_matters": "可在一篇文章中掌握包管理工具、版本更新与安全风险的近期动态。",
+      "tags": "包管理,软件安全,行业资讯",
+      "id": 2918,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "Connecting statistics and complex analysis",
+      "url": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+      "summary": "Teng Zhang just posted a paper [1] on Hexagon that connects basic statistics and new results in complex analysis. The paper begins by defining the r-variance of a polynomial p of degree n ≥ 2 by for 0 &#60; r &#60; ∞, and by for r = ∞. Here the zi are the zeros of p, [&#8230;]\nThe post Connecting statistics and complex analysis first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "数学家 Teng Zhang 在 arXiv/Hexagon 上发布了一篇论文，把基础统计学的概念与复分析的新结果联系起来。论文以多项式 p（次数 n ≥ 2）的零点 z_i 为对象，定义了针对 0 < r < ∞ 的“r-方差”（并单独讨论 r = ∞ 的情形），借此推广了经典方差的概念，并据此得到新的复分析结论。原文摘要显示不完整（含被截断的公式与引用），完整细节需查阅原论文。",
+      "why_matters": "它展示了统计量（如方差）如何被推广到复分析语境中并催生新定理，是统计学与数学交叉的一个 intriguing 案例。",
+      "tags": "复分析,统计学,多项式零点,数学论文",
+      "id": 2916,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "Fermat’s Latest Theorem",
+      "url": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+      "summary": "Pierre de Fermat stated sometime around 1637 that the equation xn + yn = zn has no positive integer solutions for n ≥ 3. This conjecture became known as Fermat&#8217;s Last Theorem (FLT). Andrew Wiles proved FLT around 1995. However, FLT was not Fermat&#8217;s last problem to be stated or proved. In 1641 Fermat posed the following [&#8230;]\nThe post Fermat’s Latest Theorem first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "文章回顾了费马大定理的提出与证明历程：费马约于1637年提出，当正整数 \\(n \\geq 3\\) 时，方程 \\(x^n+y^n=z^n\\) 无正整数解；这一猜想最终由安德鲁·怀尔斯在1995年前后证明。文章还指出，费马大定理并非费马提出或解决的最后一个问题。",
+      "why_matters": "文章以简洁的数学史视角串联费马大定理及其背后的数学家，适合快速了解这一重要定理的发展脉络。",
+      "tags": "费马大定理,数学史,安德鲁·怀尔斯",
+      "id": 2914,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "summary": "Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of\nsilicon chips, as well as more traditional designs.\nA fourth-generation weaver, Schultz started weaving when she was a child growing up on\na Navajo reservation in Arizona.\nConsidered a trailblazer of Navajo weaving, she was\ncommissioned by\nIntel in 1994 to make a weaving of the Pentium processor chip.\nSince then, she has made a variety of weavings inspired by technology.\nSchultz uses a traditional Navajo upright loom,\noften",
+      "source": "righto.com",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "纳瓦霍族（Diné）第四代织匠马里卢·舒尔茨（Marilou Schultz）自幼学习传统织造，如今将硅芯片等现代材料融入纳瓦霍编织，创作出兼具科技元素与传统图案的独特作品。文章介绍了她的成长经历、织造技艺及其在纳瓦霍织造传统中的先锋地位。",
+      "why_matters": "文章展现了科技材料与传统原住民艺术的创新融合，兼具文化传承与跨界创作启发。",
+      "tags": "纳瓦霍族,硅芯片编织,传统文化,科技艺术",
+      "id": 2912,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "Basic beep theory",
+      "url": "https://blog.coredump.cx/p/basic-beep-theory",
+      "summary": "Or, how to impress your robot overlords",
+      "source": "lcamtuf.substack.com",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "文章以“哔 beep”这一简单声音为切口，探讨计算机提示音及其在人机交互中的作用，并借“讨好机器人主宰”的夸张说法展开幽默的技术讨论。文章风格轻松，适合了解终端蜂鸣、系统音效与人机沟通等有趣话题。",
+      "why_matters": "用诙谐视角审视日常计算声音，能让读者在轻松阅读中重新注意到常被忽略的人机交互细节。",
+      "tags": "计算机音效,人机交互,趣味科技",
+      "id": 2910,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
+      "summary": "This is such a disappointing book. It feels like the work of someone who has vaguely heard of science fiction, decided to regurgitate some of its worst clichés, and wrap it in interminable prose.  It is staccato without being pacey, ponderous without asking any interesting questions, and tries desperately to be atmospheric without giving the audience anything to care about. There's casual …",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "书评认为《The End of Everything》令人失望，作品仿佛只是堆砌科幻小说中的陈词滥调，却没有提出真正有意思的问题。其文字冗长而句式零碎，既缺乏节奏感，也显得晦涩沉重，整体表现不佳。",
+      "why_matters": "文章以鲜明的负面评价分析了该书在创意、叙事与文风上的问题，适合对这本小说感兴趣的读者参考。",
+      "tags": "书评,科幻小说,负面评价",
+      "id": 2908,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
+      "title": "The Talk Show: ‘Scheme Theorists’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+      "summary": "Nilay Patel returns to the show and we look back at 2026, the year when absolutely nothing happened in tech.\n\n\n\nSponsored by:\n\n\nCoax - Defeat the tyranny of choice. Channel surf your Plex (or Jellyfin or Emby) server. Relax with Coax.\nFactor: Healthy eating, made easy. Get 50% off and one free breakfast item per box for one year, while supplies last, with code talkshow50off.\n\n\nEncoded by:\n\n\nFLAME, the world’s best and newest MP3 encoder.\n\n\n\n ★",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-19",
+      "summary_zh": "Nilay Patel 回归《The Talk Show》节目，与主持人一起回顾 2026 年科技界，并调侃这一年“几乎什么都没发生”。节目以轻松幽默的方式盘点年度科技话题，呈现科技发展相对平静的一年。",
+      "why_matters": "适合想快速了解 2026 年科技圈动态、同时享受轻松播客讨论的读者。",
+      "tags": "科技播客，年度回顾，观点评论",
+      "id": 2906,
+      "added_at": "2026-12-20 04:46:17"
+    },
+    {
       "title": "Biking through your feelings in Copenhagen",
       "url": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
       "summary": "One of the joys of living in Denmark is the ever-growing collection of things Danes firmly believe about themselves that aren&apos;t true. Danes will repeat to you endlessly how unfriendly they are, then sigh and stare at the ground in shame like you caught a small child",
@@ -37442,5 +37559,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-19 15:37:19"
+  "last_updated": "2026-12-20 04:46:17"
 }
