@@ -118,6 +118,18 @@
       "added_at": "2026-12-20 04:46:17"
     },
     {
+      "title": "openclaw 2026.12.16",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.16",
+      "source": "openclaw",
+      "published": "2026-12-19",
+      "category": "openclaw",
+      "summary": "## 新增功能\n无\n\n## Bug 修复\n无",
+      "features": "## 新增功能\n无\n\n## Bug 修复\n无",
+      "bug_fixes": "无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "Biking through your feelings in Copenhagen",
       "url": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
       "summary": "One of the joys of living in Denmark is the ever-growing collection of things Danes firmly believe about themselves that aren&apos;t true. Danes will repeat to you endlessly how unfriendly they are, then sigh and stare at the ground in shame like you caught a small child",
@@ -37559,5 +37571,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-20 04:46:17"
+  "last_updated": "2026-12-20 15:46:33"
 }
