@@ -1,6 +1,175 @@
 {
   "articles": [
     {
+      "title": "Weekly Update 535: Live From Oslo With Stefán",
+      "url": "https://www.troyhunt.com/weekly-update-535/",
+      "summary": "Every year - at least once - we spend some time with Stef&#xe1;n planning how to best run Have I Been Pwned. A really dominant theme throughout the official 2026 HIBP All Hands Offsite (ugh!) was how we&apos;re using AI to build code. That&apos;s the dominant",
+      "source": "troyhunt.com",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "Troy Hunt 与 Stefán 现场连线，回顾 Have I Been Pwned（HIBP）的年度规划及 2026 年全员线下会议。此次活动的核心议题是团队如何利用 AI 辅助开发和构建代码。",
+      "why_matters": "适合关注 HIBP 运营、AI 编程实践及安全社区发展的人了解项目最新动向。",
+      "tags": "HIBP,人工智能,开发实践",
+      "id": 2948,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "The NetBSD Underneath: Xen, NVMM and ZFS",
+      "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+      "summary": "In February 2021 a client called me. They'd changed their firewall and needed me to change something on a server I'd left there in 2010. By then I'd retired the VPN hub I'd used to reach the machine and hadn't heard anything about it for years. Well, a firewall change was one way of finding out it was alive.\nThe file shares worked, over NFS as well as SMB. The same machine was still answering the office's DNS queries, and the office's mail went out through it. The last restart had been in 2012, ",
+      "source": "it-notes.dragas.net",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章以作者维护多年后因防火墙变更而重新发现旧服务器为切入点，回顾 NetBSD 在虚拟化与存储环境中的实际应用，重点探讨 Xen、NVMM（bhyve）及 ZFS 的配置、协作与运维经验。内容兼具个人轶事和底层技术细节，揭示了这些组件在长期运行中的表现。",
+      "why_matters": "适合熟悉 BSD、虚拟化或 ZFS 的读者，了解 NetBSD 在异构虚拟化环境中的真实部署经验与技术取舍。",
+      "tags": "NetBSD，Xen，ZFS",
+      "id": 2946,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "The biggest CRT ever made: Sony’s PVM-4300",
+      "url": "https://dfarq.homeip.net/the-biggest-crt-ever-made-sonys-pvm-4300/?utm_source=rss&utm_medium=rss&utm_campaign=the-biggest-crt-ever-made-sonys-pvm-4300",
+      "summary": "Move over, GE Widescreen 1000. In 1989 in Japan, Sony introduced to the largest Trinitron CRT ever built, the KV-45ED1, also known as the PVM-4300. And in 1990, they imported 20 of them to the United States, just in time\nThe post The biggest CRT ever made: Sony&#8217;s PVM-4300 appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章介绍了索尼于1989年在日本推出的KV-45ED1（PVM-4300），这是史上最大的特丽珑（Trinitron）显像管电视。1990年，索尼还将其中20台进口到美国，开创了超大尺寸CRT电视的先河。",
+      "why_matters": "这篇文章带你了解电视显示技术史上极具象征意义的“最大CRT”及其背后的时代背景。",
+      "tags": "索尼, CRT电视, 显像管技术",
+      "id": 2944,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "A Link To Links About Links",
+      "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+      "summary": "I love links. They’re building blocks of the web.\nI’ve written about their effect on society. How they scare big companies because of their subversive and transformative power. How The White House has used them. How we all use them.\nI’ve written about how I personally use them. To link to others, to link to myself, to open native apps, and to forgo in-page interactions, to be transparent, and to have fun.\nI’ve written about their technical details, like fragments, and hrefs.\nI love links so much",
+      "source": "blog.jim-nielsen.com",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章汇总了作者此前关于“链接”的多篇思考 explores 链接作为 Web 基本构件的重要作用。文章从社会影响、颠覆大型公司的潜力、白宫对链接的使用，以及个人日常链接实践等角度，讨论链接如何连接信息、改变传播方式并塑造网络生态。",
+      "why_matters": "适合想深入理解链接在社会、技术与日常生活中的多重价值及其影响力的读者。",
+      "tags": "互联网, 链接文化, 网络生态",
+      "id": 2942,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "Human Knowledge and Misuse Risk",
+      "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
+      "summary": "After AI, states are incentivized to curtail education.",
+      "source": "borretti.me",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章探讨人类知识与技术滥用风险之间的张力，指出随着 AI 发展，国家可能出于防范滥用的考虑而限制教育与知识传播。文章可能警示，这种以安全为名的干预可能削弱人才培养与创新。",
+      "why_matters": "它提出了一个重要反差：当 AI 威胁受到重视时，教育本身却可能成为被牺牲的对象。",
+      "tags": "人工智能,教育治理,知识风险",
+      "id": 2940,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "Shape vs Position",
+      "url": "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
+      "summary": "Kepler&#8217;s first law of planetary motion says the orbit of a planet is an ellipse with the sun at one of the two foci. The emphasis is usually on the fact that the orbit is an ellipse, not a circle. But the emphasis should be on the fact that the sun is not at the [&#8230;]\nThe post Shape vs Position first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章从开普勒第一定律切入，指出人们常强调行星轨道是椭圆而非圆，却忽略了太阳位于椭圆焦点而非中心这一关键事实。文章借此区分轨道的“形状”与“位置”，说明描述椭圆时为何需要同时考虑中心、焦点及坐标系。",
+      "why_matters": "用一个直观几何问题纠正对开普勒第一定律的常见误解，兼具科学性与思考性。",
+      "tags": "开普勒定律,轨道几何,天文学",
+      "id": 2938,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/",
+      "summary": "Solving the problem in the correct coordinate space.\nThe post Before coming up with a solution to a problem, make sure it&#8217;s the right problem: Point clustering appeared first on The Old New Thing.",
+      "source": "devblogs.microsoft.com/oldnewthing",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章指出，解决“点聚类”问题前，应先确认所使用的坐标空间与距离度量是否真正对应业务需求。在不同空间中选择算法，可能得到截然不同的聚类结果，因此需先厘清问题本质，再设计解决方案。",
+      "why_matters": "提醒开发者在处理空间数据与聚类任务时，避免因坐标系或距离定义不当而从一开始就解决错误的问题。",
+      "tags": "点聚类,坐标空间,算法设计",
+      "id": 2936,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "Proposal for Anubis v2's configuration parser via HCL",
+      "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
+      "summary": "Sometimes if you really want to know what's wrong with a design, post it to your blog and let the angry tweets tell you what's wrong.",
+      "source": "xeiaso.net",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章提出为 Anubis v2 引入基于 HCL（HashiCorp Configuration Language）的配置解析器，以替代或改进现有配置方式。借助 HCL 的结构化语法、注释支持和类型校验，可提升复杂配置的易读性、可维护性及错误提示体验。",
+      "why_matters": "这是一次面向实际项目的配置系统设计提案，适合关注开发者体验、配置管理和工具链设计的读者。",
+      "tags": "Anubis,HCL,配置解析",
+      "id": 2934,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/",
+      "summary": "Technically this is the AOYAN AY-204Z - a passive infrared sensor - but you'll find this on AliExpress under a hundred different names. I got it on sale for £1.85, although it normally retails at a whopping £4. It is tiny.    It connected instantly to HomeAssistant using ZHA.    According to Zigbee2MQTT, there are a bunch of configurations you can set - including sensitivity and basic t…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章评测了一款采用 Zigbee 协议的被动红外人体存在传感器 AOYAN AY-204Z，该设备在 AliExpress 上以多个名称销售，促销价约 £1.85，平时售价约 £4。传感器体积小巧，无需复杂配置即可通过 ZHA 接入 HomeAssistant，适合用于低成本的家庭自动化方案。",
+      "why_matters": "价格低廉、接入 HomeAssistant 方便，适合想低成本扩展 Zigbee 自动化生态的用户。",
+      "tags": "Zigbee,人体存在检测,HomeAssistant,智能家居",
+      "id": 2932,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "A Two-Minute Taste of Newsmax",
+      "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
+      "summary": "Aaron Rupar:\n\n\n  Marc Beckman, Exclusive Senior Adviser to First Lady Melania\nTrump, is on Newsmax pushing Melania for the 2027 Nobel\nPeace Prize.\n\n\nIt’s not just that Melania’s “senior advisor” is pushing this. The Newsmax host is claiming that this is a thing that is actually being discussed in serious diplomatic circles around the globe. There are as many sane informed people discussing Melania Trump’s chances for a Nobel Peace Prize as there are discussing whether Earth is a flat disc.\n\nUsed",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "文章关注 Newsmax 的一段节目：主持人称，梅拉尼娅·特朗普的私人高级顾问正在推动她角逐2027年诺贝尔和平奖，并宣称相关事宜已获讨论。文章借此呈现保守派媒体将政治人物与诺贝尔奖话题相捆绑的荒诞一面。",
+      "why_matters": "短短两分钟即可观察美国右翼媒体的叙事方式与议题包装。",
+      "tags": "Newsmax, 美国媒体, 诺贝尔和平奖",
+      "id": 2930,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "[Sponsor] Queue: Your New Contacts App",
+      "url": "https://queue.community/?ref=df-post",
+      "summary": "Queue is the free, private contacts app that should have come with your iPhone, iPad, and Mac.\n\nIt syncs your iMessage and WhatsApp conversations, Mail threads, Phone calls, FaceTime chats, and Calendar events to provide a rich relationship timeline with everyone you know. Queue uses Apple Foundation Models on-device and in Private Cloud Compute to generate summaries of your conversations and make sure you never ghost anyone again.\n\nWith Queue Pro, you’ll get nudges to reach out to folks on birt",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "Queue 是一款面向 iPhone、iPad 和 Mac 的免费私人联系人应用，聚合 iMessage、WhatsApp 对话、邮件往来、电话、FaceTime 聊天及日历事件，为每位联系人建立丰富的互动时间线。它基于 Apple Foundation 构建，主打隐私保护与跨平台通信记录整合。",
+      "why_matters": "如果你希望在一个应用中统一查看与管理各种沟通记录，Queue 提供了便捷且注重隐私的解决方案。",
+      "tags": "联系人管理, 隐私应用, iOS工具",
+      "id": 2928,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+      "source": "krebsonsecurity.com",
+      "category": "security",
+      "published": "2026-12-21",
+      "summary_zh": "美国司法部今天解封了一份起诉书，指控两名法国公民涉嫌参与臭名昭著的勒索软件组织“ShinyHunters”，该组织以大规模数据窃取和网络勒索闻名。与此同时，该网络犯罪团伙的 alleged leader 在荷兰法院面临“雇凶杀人”指控，相关案情细节开始披露。",
+      "why_matters": "文章揭示了跨国网络犯罪团伙成员被控数据窃取、勒索及雇凶杀人的最新司法进展。",
+      "tags": "网络犯罪，ShinyHunters，司法起诉",
+      "id": 2926,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "summary": "Datasette Files (Datasette Advent Day 21)\ndatasette-files is a plugin that adds file storage and management to Datasette.\nFile content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.\nFiles can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.\nYou can preview it in your browser using Datasette Lite.\n \n\n\n    Tags: youtube, datasette, datasette-lite",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-21",
+      "summary_zh": "`datasette-files` 是 Datasette 的插件，为其增加文件存储与管理功能。文件内容可保存至数据库的 BLOB 表、文件系统或通过 `datasette-files-s3` 等插件接入对象存储，并能将文件关联到现有数据行中。",
+      "why_matters": "了解该插件可了解 Datasette 如何灵活扩展文件上传、存储和关联数据的能力。",
+      "tags": "Datasette，插件，文件存储",
+      "id": 2924,
+      "added_at": "2026-12-22 07:57:38"
+    },
+    {
       "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
       "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
       "summary": "(No AI was used in this article or this project's development.)\n\n\n\nWe didn't have much money to buy our first family computer, so my parents picked on price, meaning this one &mdash; the Tomy Tutor &mdash; would become my first computer ever. This is, in fact, that exact machine, and it still works. It was proudly 16-bit (whatever that meant), designed especially for children and available for cheap from Federated, and we got it for Christmas.\n\nUnfortunately, it all went downhill from there. To ",
@@ -37675,5 +37844,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-21 16:36:48"
+  "last_updated": "2026-12-22 07:57:38"
 }
