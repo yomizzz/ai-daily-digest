@@ -1,6 +1,110 @@
 {
   "articles": [
     {
+      "title": "What happened to Maxtor hard drives",
+      "url": "https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives",
+      "summary": "On December 21, 2005, Seagate announced a $1.8 billion agreement to acquire rival Maxtor. The deal closed May 22, 2006. Seagate then proceeded to RIF 6,000 former Maxtor employees, half the former company&#8217;s workforce. I hope someone brought Seagate CEO\nThe post What happened to Maxtor hard drives appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "文章回顾了希捷（Seagate）收购迈斯特（Maxtor）的全过程：2005年12月21日希捷宣布以18亿美元收购迈斯特，交易于2006年5月22日完成，随后希捷对约6000名前迈斯特员工（占原员工总数的一半）实施裁员。文章以此为线索，探讨当年硬盘行业整合浪潮下迈斯特品牌与员工命运的最终结局。",
+      "why_matters": "一段典型的科技行业并购亲历记录，用具体细节折射出2006年前后硬盘厂商洗牌、竞争格局巨变以及普通员工在裁员潮中的遭遇。",
+      "tags": "希捷,迈斯特,并购,硬盘行业",
+      "id": 2953,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "summary": "Watch now (71 mins) | The most important and neglected trend in AI.",
+      "source": "dwarkesh.com",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "Sergey Levine 探讨通用机器人能否在 2027 年迎来突破，并分析生成式 AI、机器人学习与具身智能等关键技术趋势。他强调，机器人领域的发展可能是当前 AI 浪潮中最重要却最容易被忽视的方向。",
+      "why_matters": "这是一场聚焦通用机器人未来时间表及其技术瓶颈的深度对谈，有助于理解 AI 从数字世界走向物理世界的关键进展。",
+      "tags": "具身智能,机器人,人工智能未来",
+      "id": 2951,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "summary": "Sir, another vibe-coded TLA+ model checker has appeared —Andrew Helwer, every three days now\n\nAt the beginning of 2026, there were two TLA+ model checkers: TLC (the official one bundled with the tools) and Apalache.\nAs of one week before the end of 2026, there are 22 TLA+ model checkers.\nMany of them are claiming to check specs 100x faster than TLC, with one claiming 4,500x.1 I'm not surprised by these numbers. TLC is a Java program from 1997, and while an enormous amount of work has been put in",
+      "source": "buttondown.com/hillelwayne",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "文章指出，TLA+ 模型检查器在 2026 年底前已从年初的两种（TLC 和 Apalache）激增至 22 种，且几乎每三天就有新的检查器出现，其中也包括 Andrew Helwer 开发的工具。作者借此向所有 TLA+ 模型检查器的开发者提出挑战，呼吁关注这一快速扩张的生态及其带来的问题。",
+      "why_matters": "了解 TLA+ 工具生态的最新变化，并思考模型检查器快速 proliferation 背后的机会与挑战。",
+      "tags": "TLA+,模型检查器,形式化验证",
+      "id": 2949,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
+      "title": "Post-quantum digital signatures",
+      "url": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
+      "summary": "Nearly all digital signatures in use today depend on the difficulty of one of two math problems: factoring large integers or finding discrete logarithms in large groups. Both problems would be practical to solve if and when a cryptographically relevant quantum computer (CRQC) appears. While few believe a CRQC is likely in the immediate future, [&#8230;]\nThe post Post-quantum digital signatures first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "当前广泛使用的数字签名大多依赖大整数分解或离散对数等数学难题，而具备实用破解能力的量子计算机出现后，这些签名体系可能不再安全。文章探讨后量子数字签名的发展与应用，为应对量子时代的安全风险提供方案参考。",
+      "why_matters": "帮助读者了解量子计算对现有数字签名体系的威胁及后量子密码迁移的重要性。",
+      "tags": "后量子密码,数字签名,量子计算安全",
+      "id": 2947,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
+      "title": "How bad might things get?",
+      "url": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+      "summary": "Answering a question from one of my heroes",
+      "source": "garymarcus.substack.com",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "文章回应一位“偶像”读者提出的问题，探讨技术与社会发展最坏可能走向会糟糕到什么程度。作者借具体情境推演潜在风险，提醒读者不要因当前进展顺利而低估未来演变中的不确定性。",
+      "why_matters": "以问答形式切入复杂风险议题，有助于理解技术乐观情绪之外常被忽视的极端后果。",
+      "tags": "人工智能, 风险评估, 科技未来",
+      "id": 2945,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+      "url": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "summary": "Whether Anthropic&#8217;s avowed intentions at AI safety were ever genuine, I do not know.",
+      "source": "garymarcus.substack.com",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "文章质疑 Anthropic 宣称的 AI 安全理念与实际投入是否名副其实，并批评其相关努力既未取得有效成果，也带有表演性质。作者指出，自己无法判断 Anthropic 最初的安全意图究竟是否真诚，但整体上对其安全承诺持强烈否定态度。",
+      "why_matters": "文章对头部 AI 公司安全承诺的可信度提出尖锐质疑，有助于理解 AI 治理与安全宣传背后的争议。",
+      "tags": "AI 安全，Anthropic，科技批评",
+      "id": 2943,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
+      "title": "What's that file on your computer?",
+      "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
+      "summary": "That's the last question Skydive will ask you before the swat team knocks on your door.\nWhile I can appreciate new technology, I also have to err on the side of caution. It's one thing to have your computer control itself and act on your behalf, like listening to your queries and performing tasks on your machine. But it's a whole other thing when the computer is tethered to a third party that has omniscient access to your machine. \t\t\tI was already shocked with how casual people were about OpenCl",
+      "source": "idiallo.com",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "文章以电脑中的可疑文件为切入点，讨论 Skydive 等能够监听指令并代替用户执行任务的自动化工具所带来的安全与隐私风险。作者提醒，一旦赋予软件过高的权限，它可能访问或处理非预期文件，甚至引发严重后果。",
+      "why_matters": "文章有助于读者重新审视电脑文件与软件权限，提升对潜在安全风险的警惕。",
+      "tags": "网络安全，数字隐私，权限管理",
+      "id": 2941,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
+      "title": "2026 was another great year for this blog",
+      "url": "https://seangoedecke.com/2026-wrapup/",
+      "summary": "In 2026, I published 121 posts, 47 of which were popular on Hacker News or similar aggregators. I had a relatively quiet first half of the year, with about six posts a month, but posted about twice as often in the second half. Traffic was up about thirty percent from last year — about 1.5 million unique visitors over the year — though the peaks were still the same (makes sense, since traffic peaks are dominated by how busy Hacker News is).\nWhat I wrote about\nHere’s my top five new posts this yea",
+      "source": "seangoedecke.com",
+      "category": "blog",
+      "published": "2026-12-22",
+      "summary_zh": "2026年，作者在博客上发布了121篇文章，其中47篇在Hacker News等聚合平台获得较高热度。下半年发帖频率约为上半年的两倍，网站流量同比增长约30%，达到约150万独立访客，全年内容产出与影响力均明显提升。",
+      "why_matters": "文章提供了博客年度运营数据和增长复盘，对内容创作者衡量创作节奏与流量提升很有参考价值。",
+      "tags": "博客运营, 年度回顾, 内容创作",
+      "id": 2939,
+      "added_at": "2026-12-23 06:41:39"
+    },
+    {
       "title": "openclaw 2026.11.34",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
       "source": "openclaw",
@@ -37868,5 +37972,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-22 16:38:25"
+  "last_updated": "2026-12-23 06:41:39"
 }
