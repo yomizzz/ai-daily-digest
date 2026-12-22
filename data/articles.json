@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.11.34",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.34",
+      "source": "openclaw",
+      "published": "2026-12-22",
+      "category": "openclaw",
+      "summary": "- 支持 Google AI Ultra 登录、额度查看及免密搜索\n- 新增 GPT-6.3 Astra 模型与 Persistent、Fast 模式\n- 新增 Gemini Helium 模型选择\n- 支持 Gemini 4 Live 语音对话与语音翻译\n- 支持 MiniMax Music 3.0 及 H3 音视频模型\n- 支持 Gemini 录音转写及 Omni 视频处理\n- 支持 Mistral 5 Flash 与 Nano 模型\n\n🐛 Bug 修复：- 重置配置或凭据时保护重叠的工作区文件和数据库\n- 修复排队回复目标错位及过早标记完成问题\n- 隔离原生 Muse 会话故障，避免影响同级会话\n- 修复未实际发送时错误消耗主模型重试次数\n- 修复 Gemini 搜索不支持日期过滤时被静默忽略\n- 修复语音模型回退未按配置顺序生效问题",
+      "features": "- 支持 Google AI Ultra 登录、额度查看及免密搜索\n- 新增 GPT-6.3 Astra 模型与 Persistent、Fast 模式\n- 新增 Gemini Helium 模型选择\n- 支持 Gemini 4 Live 语音对话与语音翻译\n- 支持 MiniMax Music 3.0 及 H3 音视频模型\n- 支持 Gemini 录音转写及 Omni 视频处理\n- 支持 Mistral 5 Flash 与 Nano 模型",
+      "bug_fixes": "- 重置配置或凭据时保护重叠的工作区文件和数据库\n- 修复排队回复目标错位及过早标记完成问题\n- 隔离原生 Muse 会话故障，避免影响同级会话\n- 修复未实际发送时错误消耗主模型重试次数\n- 修复 Gemini 搜索不支持日期过滤时被静默忽略\n- 修复语音模型回退未按配置顺序生效问题",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "Weekly Update 535: Live From Oslo With Stefán",
       "url": "https://www.troyhunt.com/weekly-update-535/",
       "summary": "Every year - at least once - we spend some time with Stef&#xe1;n planning how to best run Have I Been Pwned. A really dominant theme throughout the official 2026 HIBP All Hands Offsite (ugh!) was how we&apos;re using AI to build code. That&apos;s the dominant",
@@ -168,6 +180,18 @@
       "tags": "Datasette，插件，文件存储",
       "id": 2924,
       "added_at": "2026-12-22 07:57:38"
+    },
+    {
+      "title": "openclaw 2026.12.17",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.17",
+      "source": "openclaw",
+      "published": "2026-12-21",
+      "category": "openclaw",
+      "summary": "Better to state 无 for both.\n## 新增功能\n无\n\n## Bug 修复\n无",
+      "features": "Better to state 无 for both.\n## 新增功能\n无\n\n## Bug 修复\n无",
+      "bug_fixes": "无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
     },
     {
       "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
@@ -37844,5 +37868,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-22 07:57:38"
+  "last_updated": "2026-12-22 16:38:25"
 }
