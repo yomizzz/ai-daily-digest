@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.18",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18",
+      "source": "openclaw",
+      "published": "2026-12-23",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "What happened to Maxtor hard drives",
       "url": "https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives",
       "summary": "On December 21, 2005, Seagate announced a $1.8 billion agreement to acquire rival Maxtor. The deal closed May 22, 2006. Seagate then proceeded to RIF 6,000 former Maxtor employees, half the former company&#8217;s workforce. I hope someone brought Seagate CEO\nThe post What happened to Maxtor hard drives appeared first on The Silicon Underground.",
@@ -37972,5 +37984,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-23 06:41:39"
+  "last_updated": "2026-12-23 16:32:06"
 }
