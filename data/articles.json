@@ -1,6 +1,110 @@
 {
   "articles": [
     {
+      "title": "An overview of inference economics",
+      "url": "https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+      "summary": "What it actually costs to serve an LLM token, and why: hardware, active parameters, batching and utilisation.",
+      "source": "martinalderson.com",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "文章探讨了向用户提供大语言模型 token 服务的实际成本，重点分析硬件投入、模型活跃参数量、批处理方式与资源利用率等因素如何共同影响推理 economics。文章旨在揭示“调用一次模型”背后的成本结构，以及不同部署与运营策略对服务价格和效率的影响。",
+      "why_matters": "这篇文章适合希望理解 LLM 推理成本构成、优化部署效率及制定合理服务定价的读者。",
+      "tags": "LLM 推理, 成本分析, 大模型部署",
+      "id": 2962,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
+      "title": "The Egghead breach of 2000",
+      "url": "https://dfarq.homeip.net/the-egghead-breach-of-2000/?utm_source=rss&utm_medium=rss&utm_campaign=the-egghead-breach-of-2000",
+      "summary": "It was 26 years ago, December 22, 2000, that Egghead&#8217;s website, egghead.com, was hacked, exposing 3.5 million credit card numbers. This incident raised a question we&#8217;ve been asking ever since. How do we know that our payment information is safe?\nThe post The Egghead breach of 2000 appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "2000年12月22日，Egghead网站遭黑客攻击，导致350万张信用卡号泄露，暴露了电商支付系统的安全风险。此次事件提出了一个延续至今的问题：消费者如何确认自己的支付信息安全？",
+      "why_matters": "通过回顾这一重大数据泄露事件，文章探讨支付信息保护与网络安全意识的重要性。",
+      "tags": "数据泄露，网络安全，支付安全",
+      "id": 2960,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
+      "title": "The 2026 Hater's Guide To The AI Bubble",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "summary": "Soundtrack: Mack Glocky and Anthony Vincent &#x2013; Party In The U.S.A.This has been an incredible year for the premium newsletter, and I&#x2019;m extending my &#x24;10 off annual (&#x24;60 a year) for life sale through the end of 2027 (click here for the deal!",
+      "source": "wheresyoured.at",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "文章以“看空者”的视角审视2026年的AI热潮，重点可能围绕AI行业的过度估值、炒作、现实回报与潜在泡沫展开。所给原文摘录主要包含文章开场及付费通讯订阅优惠，暂不足以确认其完整论证内容。",
+      "why_matters": "适合希望从质疑和批判角度理解AI行业热度与风险趋势的读者。",
+      "tags": "人工智能,AI泡沫,科技评论",
+      "id": 2958,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
+      "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "summary": "A claim you often see when construction&#8217;s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn&#8217;t seem to have changed much in decades.",
+      "source": "construction-physics.com",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "建筑业长期面临生产率增长乏力的问题，一种常见解释是施工技术长期停滞， decades 以来建筑工具和施工方法似乎变化有限。文章将审视这一观点是否足以解释建筑业糟糕的生产率表现，并探讨其中可能存在的技术与组织因素。",
+      "why_matters": "文章挑战了“技术停滞导致低生产率”这一常见归因，有助于更深入理解建筑业生产率问题。",
+      "tags": "建筑业,生产率,施工技术",
+      "id": 2956,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
+      "title": "This Week in Source Control: 23 December 2026",
+      "url": "https://nesbitt.io/2026/12/23/this-week-in-source-control.html",
+      "summary": "Releases, advisories, and articles from across version control and forges",
+      "source": "nesbitt.io",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "本文汇总了 2026 年 12 月 23 日当周版本控制领域的重要动态，涵盖各类版本控制系统与代码托管平台的软件发布、安全公告及相关文章。文章适合开发者、运维人员和开源维护者快速掌握近期工具更新与安全风险。",
+      "why_matters": "可在一篇文章中集中了解版本控制与开发协作平台的最新发布、公告和行业资讯。",
+      "tags": "版本控制, 开源协作, 安全公告",
+      "id": 2954,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
+      "title": "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
+      "url": "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/",
+      "summary": "⚠️  Warning! This blog post contains disgusting photos of sewage. ⚠️  So our toilet backed up the other day. This happens occasionally because the communal sewage pipe gets blocked. Is it because our neighbours flush wet wipes? Is it massive quantities of fat being dumped down sinks? Is it Thames Water refusing to upgrade their infrastructure? Either way, it is grim and disgusting.  We opened the …",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "作者因公共排污管堵塞导致马桶倒灌，尝试使用廉价的 Zigbee 水浸传感器（Z3-SJ / SNZB-05P）监测污水管道溢流，并通过智能家居系统及时告警。文章还分享了这类传感器在实际排污检测中的部署效果与使用体验。",
+      "why_matters": "展示了利用低成本智能家居传感器解决现实管道溢流问题的实用方案，具有较强的 DIY 参考价值。",
+      "tags": "Zigbee,污水溢流检测,智能家居",
+      "id": 2952,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
+      "title": "Clint Eastwood Dies at 96",
+      "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+      "summary": "Chris Kornelis, writing for The Wall Street Journal (gift link):\n\n\n  From the silhouette he cut as the poncho-wearing Man With No Name\nin “A Fistful of Dollars” to the words that came out of the mouth\nof his Magnum-wielding “Dirty Harry,” his movies transcended\ncinema and became part of the cultural lexicon. Hardly a day goes\nby that some situation isn’t unpacked under the rubric “The Good,\nthe Bad and the Ugly.” Ronald Reagan channeled Dirty Harry when\nwarning that he’d wield his veto pen again",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "影坛传奇克林特·伊斯特伍德去世，享年96岁。从《百万美元大宝箱》中戴斗篷的“无名氏”，到手持马格南左轮手枪的“ Dirty Harry”，他的银幕形象超越电影作品，成为流行文化史上的经典符号。",
+      "why_matters": "文章回顾伊斯特伍德塑造的标志性角色及其对电影和大众文化的持久影响，适合影迷了解这位影坛巨星的生平与遗产。",
+      "tags": "克林特·伊斯特伍德,电影界,影坛传奇",
+      "id": 2950,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadm",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-23",
+      "summary_zh": "文章援引 Claude Code 负责人 Boris Cherny 的说法：自 2025 年 2 月发布以来，Claude Code 在 Anthropic 内部合并代码中的占比从低个位数飙升至近 100%，开发者如今已超过一年没有手写代码。这一案例展示了 AI 编程代理在大型工程团队中从辅助工具走向核心工作流的变化。",
+      "why_matters": "通过真实团队的内部数据，直观呈现 AI 编程代理对软件开发效率与协作方式的深远影响。",
+      "tags": "AI编程,Claude Code,Anthropic",
+      "id": 2948,
+      "added_at": "2026-12-24 06:27:57"
+    },
+    {
       "title": "openclaw 2026.12.18",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18",
       "source": "openclaw",
@@ -37984,5 +38088,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-23 16:32:06"
+  "last_updated": "2026-12-24 06:27:57"
 }
