@@ -1,6 +1,58 @@
 {
   "articles": [
     {
+      "title": "Another Southern Hemisphere classic computer Christmas",
+      "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
+      "summary": "You know, I could get used to this down under business of Christmas in summer, even though much of Australia is currently experiencing its coolest Christmas in years (around 20 C/68 F, so basically Christmas in Southern California but more daylight hours). Here we are again with my wife's family in regional New South Wales, where once again there is visible, tangible Christmas proof I married well:\n\n\n\nAnd these new additions will get on famously with the new toys and old friends to be worked on ",
+      "source": "oldvcr.blogspot.com",
+      "category": "blog",
+      "published": "2026-12-24",
+      "summary_zh": "作者再次分享南半球家庭过圣诞节的经历，与妻子家人共度 holidays，感受到澳大利亚夏季圣诞与北半球截然不同的氛围。文章也延续了对经典电脑及相关怀旧内容的记录与分享。",
+      "why_matters": "文章将异国圣诞文化与经典电脑怀旧主题结合，既有生活气息，也适合复古 computing 爱好者阅读。",
+      "tags": "经典电脑, 圣诞, 澳大利亚, 复古计算",
+      "id": 2964,
+      "added_at": "2026-12-25 06:23:26"
+    },
+    {
+      "title": "The first web server",
+      "url": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
+      "summary": "Late December 1990 was a pivotal time, although none of us realized it for a few years. Tim Berners-Lee, A British computer scientist working in Switzerland, was working on what became the World Wide Web. Over the course of a\nThe post The first web server appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-24",
+      "summary_zh": "文章回溯了1990年末万维网诞生前的关键历史阶段，当时在瑞士工作的英国计算机科学家蒂姆·伯纳斯-李正推进后来成为WWW的项目。本文聚焦“第一个Web服务器”的诞生，揭示互联网早期技术发展背后的历史起点。",
+      "why_matters": "适合了解Web与第一台服务器鲜为人知的历史背景，增强对互联网起源的认识。",
+      "tags": "互联网史,Web服务器,蒂姆·伯纳斯-李",
+      "id": 2962,
+      "added_at": "2026-12-25 06:23:26"
+    },
+    {
+      "title": "Watch the watch!",
+      "url": "https://garymarcus.substack.com/p/watch-the-watch",
+      "summary": "New adventures in physics",
+      "source": "garymarcus.substack.com",
+      "category": "blog",
+      "published": "2026-12-24",
+      "summary_zh": "文章以“Watch the watch!”为题，探索物理学领域的新思路，并围绕时间、观测与现实认知之间的关系展开讨论。作者借富有趣味的双关表达，呈现新物理观点对理解世界运行方式提出的启发。",
+      "why_matters": "这是一篇兼具趣味性与启发性的物理学前沿科普短文，适合快速了解如何以新视角看待时间与观测。",
+      "tags": "",
+      "id": 2960,
+      "added_at": "2026-12-25 06:23:26"
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "summary": "This is a Mac.\nWell... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively. It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet1, and 128 lanes of PCIe.\nIn the video I published on my YouTube channel today, I show it and a Raspberry Pi 5 booting macOS with custom Metal drivers for a variety of discrete AMD GPUs2—as well as Metal for the Pi's ",
+      "source": "jeffgeerling.com",
+      "category": "blog",
+      "published": "2026-12-24",
+      "summary_zh": "文章介绍了一套由 Thelio Astra 搭配 128 核 Ampere Altra Max 处理器构建的 ARM64“黑苹果”，可原生启动 macOS 27，并支持 UEFI、插槽式 CPU、8 个 DDR4 内存槽、NVMe 扩展及双 25 Gbps SFP28 网口。项目还实现了面向 AMD RDNA3 GPU 的 Metal 驱动，使这套非苹果硬件具备图形加速能力。",
+      "why_matters": "这是一份罕见的 ARM macOS 硬件移植实录，重点展示了自建工作站与 AMD GPU 图形驱动适配的技术细节。",
+      "tags": "Hackintosh,AMD RDNA3,Metal驱动",
+      "id": 2958,
+      "added_at": "2026-12-25 06:23:26"
+    },
+    {
       "title": "Hermes Agent v1.1.0 — The Marquee Release",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
       "source": "hermes-agent",
@@ -38110,5 +38162,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-24 16:31:18"
+  "last_updated": "2026-12-25 06:23:26"
 }
