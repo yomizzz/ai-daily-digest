@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.1.0 — The Marquee Release",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "source": "hermes-agent",
+      "published": "2026-12-24",
+      "category": "hermes",
+      "summary_zh": "- 推出可由用户导演的视频生成功能，支持选择人物和对象作为视频主角。\n- 发布首个面向插件开发的 Python SDK 测试版（Beta）。\n- 改进 Computer Use，使其能够预先规划并连续执行多步操作，减少每次点击前的停顿。\n- 提升 Voice Chat 响应速度，答案通常可在一至两秒内返回。\n- 优化长对话处理，不再因自动压缩上下文而频繁暂停。\n- 增强连接稳定性，意外断线后不再丢失正在进行的工作。\n- 完整整合并补充 v1.0.1 至 v1.0.8 各补丁版本的发布记录与文档。\n- 桌面端支持范围更新：提供 macOS Apple Silicon、Windows Universal/x64/ARM64，以及 Linux x64/ARM64 安装包。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
+      "title": "openclaw 2026.12.19",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
+      "source": "openclaw",
+      "published": "2026-12-24",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "An overview of inference economics",
       "url": "https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
       "summary": "What it actually costs to serve an LLM token, and why: hardware, active parameters, batching and utilisation.",
@@ -38088,5 +38110,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-24 06:27:57"
+  "last_updated": "2026-12-24 16:31:18"
 }
