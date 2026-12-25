@@ -1,6 +1,97 @@
 {
   "articles": [
     {
+      "title": "advent of places - colmor cutoff",
+      "url": "https://computer.rip/2026-12-25-advent-25.html",
+      "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nIt's an interesting artifact of our local history that the Rocky Mountains were\nso thoroughly developed by railroad interests, considering that railroads do not\ntake very well to mountains. The challenging terrain of the mountain states lead\nto extensive narrow gauge railroads, the Santa Fe not actually serving S",
+      "source": "computer.rip",
+      "category": "blog",
+      "published": "2026-12-25",
+      "summary_zh": "“Advent of Places”是作者的节日专题，每日以短文分享一个对自己有特殊意义的地方，邮件订阅者会收到合集发送。文章从当地历史切入，探讨落基山脉因铁路建设而得到深入开发的有趣印记。",
+      "why_matters": "以铁路与落基山脉开发史为线索，兼具地理兴趣、地方历史和个人叙事。",
+      "tags": "地方历史,铁路,落基山脉",
+      "id": 2976,
+      "added_at": "2026-12-26 06:21:21"
+    },
+    {
+      "title": "My vibe-coded Go WiFi supplicant gets me online!",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "summary": "gokrazy is my Linux-based Go appliance platform for the\nRaspberry Pi and other computers (PCs, Cloud VMs, other single-board computers,\n…). On top of this platform, I have built and am running projects like\nrouter7, which runs my 25 Gbit/s FTTH\nconnection, or\nscan2drive to digitize my incoming\npaper mail, or regelwerk which\norchestrates my smart home automation devices with a few Go loops on top of\nMQTT. For a long time, WiFi support was a gap on gokrazy: because all software\n(except for the Lin",
+      "source": "michael.stapelberg.ch",
+      "category": "blog",
+      "published": "2026-12-25",
+      "summary_zh": "文章分享了作者使用 Go 开发 WiFi supplicant（无线网络认证客户端）的实践，通过“氛围编程”快速迭代并成功让设备接入网络。该项目基于作者的 gokrazy Linux/Go  appliance 平台，可应用于树莓派、个人电脑、云虚拟机及其他单板计算机。",
+      "why_matters": "展示了如何借助 Go 和 gokrazy 打造轻量、可定制的无线网络接入方案，适合对自托管、网络设备开发感兴趣的读者。",
+      "tags": "Go编程，WiFi，gokrazy",
+      "id": 2974,
+      "added_at": "2026-12-26 06:21:21"
+    },
+    {
+      "title": "Time names the computer its person of the year, 1982",
+      "url": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982",
+      "summary": "On December 26, 1982, Time magazine selected the computer as its person (or in this case, Machine) of the Year. It was the first time since its 1927 inception that Time&#8216;s editors selected a non-human recipient for the award. The\nThe post Time names the computer its person of the year, 1982 appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-25",
+      "summary_zh": "1982年12月26日，《时代》杂志将计算机评为年度人物，并戏称其为“年度机器”。这是该奖自1927年创办以来首次授予非人类对象，折射出计算机技术日益深入社会并重塑人类生活的影响。",
+      "why_matters": "文章记录了科技史上的标志性时刻，展现了计算机从工具走向社会主角的变迁。",
+      "tags": "科技史,计算机,时代人物",
+      "id": 2972,
+      "added_at": "2026-12-26 06:21:21"
+    },
+    {
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
+      "summary": "The Sonnets, Part 1 (127-154) I wish you happy holidays and a joyous new year! The next article will appear here in a fortnight, once I&#8217;ve recovered from far too much candy, cookies, beer, and schnapps. ;)",
+      "source": "filfre.net",
+      "category": "blog",
+      "published": "2026-12-25",
+      "summary_zh": "本期为 The Analog Antiquarian（filfre.net）的每周更新，介绍新连载文章《The Sonnets, Part 1 (127-154)》，延续其对早期计算机与技术历史的考证梳理。作者同时祝读者节日与新年快乐，并提醒因假期休整，下一篇文章将于两周后（fortnight）再与读者见面。",
+      "why_matters": "既提供早期计算技术史的深度考据，也带有作者个人札记的趣味，适合复古计算爱好者持续追更。",
+      "tags": "复古计算,计算机史,博客连载,技术史考据",
+      "id": 2970,
+      "added_at": "2026-12-26 06:21:21"
+    },
+    {
+      "title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+      "summary": "My friend Sal Kimmich recently handed me this delightful little volume. It is a beautifully illustrated book which takes an unhurried stroll through the idea of a gifting economy.  The serviceberry of the title is a fruiting tree common in the author's country. The tree grows an abundance of berries - bursting with sugars - and \"gifts\" them to the birds. The birds reciprocate by propagating the …",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-25",
+      "summary_zh": "文章评介罗宾·华尔街·金默的《服务莓：自然世界中的丰盛与互惠》，这是一本以优美插画带领读者放慢脚步、重新理解自然馈赠的小书。作者借由常见的结果树“服务莓”，探讨丰盛、互惠与赠礼经济如何启发人们与自然建立更具责任感的联系。",
+      "why_matters": "兼具自然知识、哲理思考与阅读之美，适合想反思人与自然关系的读者。",
+      "tags": "自然文学,互惠经济,书评",
+      "id": 2968,
+      "added_at": "2026-12-26 06:21:21"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25)\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\n \n\n\n    Tags: youtube, datasette",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-25",
+      "summary_zh": "文章详细介绍了作者构建和发布 Datasette 插件的完整流程，涵盖使用 datasette-plugin Cookiecutter 模板搭建项目、借助 GitHub Actions 自动化测试与发布，以及利用 Claude Code 辅助开发。文中以 datasette-sparklines 插件为示例，演示了从插件创建到最终上线的实践步骤。",
+      "why_matters": "适合希望规范化和自动化 Datasette 插件开发、测试与发布流程的开发者参考。",
+      "tags": "Datasette, 插件开发, GitHub Actions",
+      "id": 2966,
+      "added_at": "2026-12-26 06:21:21"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n    Tags: claude",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-25",
+      "summary_zh": "文章介绍了一个由 Claude（Opus 5.6）创作的圣诞动画场景，描绘鹈鹕铜管乐队为正在吃棒棒糖的海豹观众演奏经典圣诞颂歌。画面后方礼物盒中还藏着一只“歌剧女伶”鹈鹕，成为观看时的彩蛋。",
+      "why_matters": "这是一个融合圣诞音乐、动物趣味与 AI 动画创作的惊喜作品，适合寻找轻松娱乐和节日氛围的读者。",
+      "tags": "Claude, AI动画, 圣诞音乐",
+      "id": 2964,
+      "added_at": "2026-12-26 06:21:21"
+    },
+    {
       "title": "Hermes Agent v1.1.1",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
       "source": "hermes-agent",
@@ -38184,5 +38275,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-25 16:46:44"
+  "last_updated": "2026-12-26 06:21:21"
 }
