@@ -1,6 +1,16 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.1.1",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "source": "hermes-agent",
+      "published": "2026-12-25",
+      "category": "hermes",
+      "summary_zh": "- v1.1.1 于 2026 年 12 月 24 日发布，是补丁版本，汇总了 v1.1.0 以来合并的 45 个 PR。\n- 修复 Hermes Mobile 与 v1.1.0 网关搭配时的登录问题：Android 无法登录，iOS 在首次访问令牌过期后无法继续使用。\n- 登录 ID 调整为由响应头返回，兼容已发布的移动端；桌面端 v1.1.0 仍可保持登录状态。用户将网关升级至 v1.1.1 即可，无需更新移动应用。\n- 修复特定网关互操作边缘情况：若代理替换 User-Agent，预先登录的连接可能在刷新时丢失登录 ID，但现有访问仍有效；必要时需重新登录或手动退出远程会话。\n- 新增子代理并行调度能力，支持滚动窗口排队，并可设置消费上限。\n- 浏览器功能支持选择浏览器及用户配置文件，用于真实配置环境下的浏览。\n- 视频和音频文件可跨后续对话轮次持续使用。\n- Desktop 新增提示词缓存未命中原因说明，便于诊断和优化缓存效果。\n- 群聊代理管理新增按名称等条件筛选的能力。\n- 更新覆盖 macOS Apple Silicon、Windows Universal/x64/ARM64、Linux x64/ARM64，以及 Microsoft Store、CLI、Docker 和 Hermes Cloud 等发布渠道。\n- 本次更新共包含 275 个非合并提交、604 个变更文件（新增 46,447 行、删除 4,354 行），并关闭 30 个问题；完整整理版说明将在 v1.2.0 中提供。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
       "title": "Another Southern Hemisphere classic computer Christmas",
       "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
       "summary": "You know, I could get used to this down under business of Christmas in summer, even though much of Australia is currently experiencing its coolest Christmas in years (around 20 C/68 F, so basically Christmas in Southern California but more daylight hours). Here we are again with my wife's family in regional New South Wales, where once again there is visible, tangible Christmas proof I married well:\n\n\n\nAnd these new additions will get on famously with the new toys and old friends to be worked on ",
@@ -65,6 +75,18 @@
     {
       "title": "openclaw 2026.12.19",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.19",
+      "source": "openclaw",
+      "published": "2026-12-24",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
+      "title": "openclaw 2026.12.20",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.20",
       "source": "openclaw",
       "published": "2026-12-24",
       "category": "openclaw",
@@ -38162,5 +38184,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-25 06:23:26"
+  "last_updated": "2026-12-25 16:46:44"
 }
