@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.21",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.21",
+      "source": "openclaw",
+      "published": "2026-12-26",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "advent of places - colmor cutoff",
       "url": "https://computer.rip/2026-12-25-advent-25.html",
       "summary": "Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.\nIt's an interesting artifact of our local history that the Rocky Mountains were\nso thoroughly developed by railroad interests, considering that railroads do not\ntake very well to mountains. The challenging terrain of the mountain states lead\nto extensive narrow gauge railroads, the Santa Fe not actually serving S",
@@ -38275,5 +38287,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-26 06:21:21"
+  "last_updated": "2026-12-26 16:24:04"
 }
