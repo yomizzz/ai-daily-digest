@@ -1,6 +1,97 @@
 {
   "articles": [
     {
+      "title": "Should I take a pay cut for a new job?",
+      "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
+      "summary": "Usually when we take a new job, we do it to get a pay raise, or an opportunity we couldn&#8217;t get at our present job. But sometimes a job offer comes with a pay cut attached. Asking, &#8220;should I take\nThe post Should I take a pay cut for a new job? appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-27",
+      "summary_zh": "文章探讨是否应该为了新工作接受降薪。通常跳槽是为了加薪或获得更好的发展机会，但当新岗位附带薪资下调时，需要权衡经济压力、成长空间与长期职业收益，而不是仅看眼前收入。",
+      "why_matters": "帮助正面临降薪跳槽选择的人建立更全面的决策框架。",
+      "tags": "职业规划，跳槽决策，薪资谈判",
+      "id": 2993,
+      "added_at": "2026-12-28 05:45:13"
+    },
+    {
+      "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+      "url": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+      "summary": "It&#8217;s hard to make sense of their $2.1 trillion valuation",
+      "source": "garymarcus.substack.com",
+      "category": "blog",
+      "published": "2026-12-27",
+      "summary_zh": "文章认为，Anthropic近期的营收增长未能达到分析师此前预测的“火箭式”轨迹，因此其高达2.1万亿美元的估值缺乏充分支撑。作者将重点反思市场对该公司增长预期与估值合理性的判断。",
+      "why_matters": "文章提供了检验AI明星公司高估值是否与实际营收增长相匹配的重要视角。",
+      "tags": "Anthropic，AI估值，营收增长",
+      "id": 2991,
+      "added_at": "2026-12-28 05:45:13"
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "summary": "Looking back at this year, I was very wrong.  In January I was convinced that\nmodels had peaked and that we had already seen most of the change they would\nbring to software engineering.\nIt felt this way because the way we wrote software throughout most of 2026 was\nmore or less the same and the code we produced looked similar too.  But the\nshift in capabilities of the models has fundamentally changed my view of the\nworld.  If I look at what models do today versus what they did a year ago, it&#821",
+      "source": "lucumr.pocoo.org",
+      "category": "blog",
+      "published": "2026-12-27",
+      "summary_zh": "作者回顾年初对 AI 编程模型发展趋于顶峰的判断，意识到这一预测完全错误。随着模型持续改变软件编写方式，旧的开发模式正在走向终结，新的工程实践与工具链也由此开启。",
+      "why_matters": "适合关注 AI 编程、软件开发范式变革及未来技术趋势的读者。",
+      "tags": "AI编程, 软件工程, 技术趋势",
+      "id": 2989,
+      "added_at": "2026-12-28 05:45:13"
+    },
+    {
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "summary": "As a manager in a tech company, you must be wondering if it’s time yet. Can you roll out the software factories and get rid of all your expensive software engineers? As an engineer myself, I admit that I’m biased1, but the answer is no. It is not yet time to replace human engineers with LLMs.\nLLMs just aren’t good enough. This is a bit surprising — in a world where LLMs can prove the Riemann Hypothesis, why can’t they replace a senior software engineer? — but it’s true. You aren’t in a position ",
+      "source": "seangoedecke.com",
+      "category": "blog",
+      "published": "2026-12-27",
+      "summary_zh": "作者认为，尽管大语言模型和“软件工厂”正不断增强自动化开发能力，科技公司现阶段仍不应裁撤人类工程师，LLM 尚不足以全面取代工程师的角色。作者坦诚自己作为工程师可能存在立场偏向，并建议管理者理性评估 AI 的实际能力与局限。",
+      "why_matters": "文章为技术管理者提供了看待 AI 与工程师关系的务实视角，有助于避免因追逐自动化而仓促做出组织决策。",
+      "tags": "人工智能,软件工程,管理决策",
+      "id": 2987,
+      "added_at": "2026-12-28 05:45:13"
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News.Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\nNow, telling an agent to \"restructure that method into a new class, then update the t",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-27",
+      "summary_zh": "文章围绕“你无法强迫别人修复问题”展开，指出技术债往往源于时间、资源和激励限制，而非单纯缺乏意愿。随着 AI 编码代理降低了代码维护与重构的门槛，开发者对遗留问题的容忍度正在下降，并更容易主动推动技术债清理。",
+      "why_matters": "它将 AI 编程工具对工程文化、维护意愿和技术债治理的影响，概括成了一个直观而值得讨论的观点。",
+      "tags": "AI编程，技术债，软件维护",
+      "id": 2985,
+      "added_at": "2026-12-28 05:45:13"
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "summary": "Endings and Beginnings\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\n\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost th",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-27",
+      "summary_zh": "Armin Ronacher 在年终回顾中审视了当前智能体工程的发展现状，并思考这一新领域接下来需要解决的问题。他特别提醒，那些选择远离这一趋势的人，其声音与经验可能逐渐缺席，相关讨论不应只在技术圈内展开。",
+      "why_matters": "文章提供了对智能体工程未来方向的冷静思考，适合开发者和技术决策者了解行业中的潜在盲点。",
+      "tags": "智能体工程，人工智能，技术趋势",
+      "id": 2983,
+      "added_at": "2026-12-28 05:45:13"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "summary": "Publishing Git repos with a static site generator\nLovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n    Via Lobste.rs\n\n\n    Tags: git, open-source",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-27",
+      "summary_zh": "文章介绍了 Alex Chan 将公开 Git 项目从 GitHub 迁移到自建静态托管服务的方法。其核心是利用 Git 的“dumb protocol”，通过普通静态文件服务器以 HTTP 提供仓库的只读副本，实现简单、低成本的项目发布与托管。",
+      "why_matters": "了解如何借助 Git 的静态服务能力摆脱 GitHub 托管，搭建轻量、自主的代码仓库发布方案。",
+      "tags": "Git,静态站点,自托管",
+      "id": 2981,
+      "added_at": "2026-12-28 05:45:13"
+    },
+    {
       "title": "Convert PS/2 to USB",
       "url": "https://dfarq.homeip.net/convert-ps-2-to-usb/?utm_source=rss&utm_medium=rss&utm_campaign=convert-ps-2-to-usb",
       "summary": "Converting PS/2 to USB can be a little tricky due to compatibility problems with certain adapters. But if you know what to look for, it&#8217;s absolutely something you can do, and there may be several reasons you would want to\nThe post Convert PS/2 to USB appeared first on The Silicon Underground.",
@@ -38404,5 +38495,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-27 16:29:20"
+  "last_updated": "2026-12-28 05:45:13"
 }
