@@ -1,6 +1,28 @@
 {
   "articles": [
     {
+      "title": "Hermes Agent v1.1.2",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "source": "hermes-agent",
+      "published": "2026-12-28",
+      "category": "hermes",
+      "summary_zh": "- v1.1.2 是一次补丁版本发布，汇总了自 v1.1.1 以来的 343 个已合并 PR，并向 macOS、Windows、Linux、Microsoft Store、CLI、Docker 及 Hermes Cloud 提供稳定构建。\n- 新增“定时重复已完成任务”试验功能：Hermes 可提示用户按计划重复运行适合复用的任务；只有用户授权后才会保存，每个对话最多提示一次，继续输入消息即可关闭提示。\n- 定时重复任务目前仅面向启用使用指标共享的新安装用户，并以分组试验方式逐步开放；现有安装及即时通讯应用暂不支持。\n- Desktop 文件新增版本历史，支持预览、比较和恢复历史版本。\n- Desktop 可通过“在资源管理器中显示”直接定位 Agent 展示的文件。\n- 新增跨设备群聊，无需额外配置即可使用。\n- Windows 主机新增保存 SSH 机器信息的功能。\n- 新增待处理记忆变更的审阅对话框，便于用户确认或拒绝修改。\n- 受保护的文件写入审批卡现在会展示具体变更内容。\n- 文本和 Markdown 预览支持长行自动换行，改善可读性。\n- 跨机器运行的机器人会更快显示“已完成”状态。\n- 当 Nous 套餐达到用量上限时，新增可选的回退方案。\n- 优化了长对话、对话切换和繁忙网关场景下的性能。\n- 扩充插件目录，新增大量插件条目。\n- 桌面端继续提供 macOS Apple Silicon、Windows x64/ARM64/通用版及 Linux x64/ARM64 安装包。\n- 浏览器版仍存在一个已知问题：从另一台机器打开的对话被单独置于新窗口时会出现异常。",
+      "why_matters": "查看中文摘要与详情",
+      "tags": "Hermes Agent"
+    },
+    {
+      "title": "openclaw 2026.12.22",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
+      "source": "openclaw",
+      "published": "2026-12-28",
+      "category": "openclaw",
+      "summary": "- 安全审计与 Doctor 展示 Telegram 消息发送权限\n- 视频生成超时错误新增任务 ID，便于查询状态\n- 自动化所有者可在聊天中停止命令并删除自动化\n- 定时任务支持向 Webhook 报告超时与检查失败\n- 一次性提醒按指定时区触发\n- 多个命令在 JSON 模式下输出有效 JSON\n- 超大视频无法附加时，网页聊天可显示托管链接\n- fal 的 Seedance 2 支持分辨率、时长和音频等设置\n- 模型列表刷新会等待发现完成，别名变更支持 JSON\n- Doctor 可显示 Telegram 群组、话题及私聊权限\n\n🐛 Bug 修复：- 长对话摘要后保留首条消息，分叉保留改写历史\n- Codex 线程丢失后仍可继续对话\n- 单个对话被拒绝不再中断其他会话\n- Windows 短暂锁定文件时仍保留配对设备文件\n- Gateway 重启后运行中的子代理可恢复并交付结果\n- 重置长对话或保存辅助结果不再阻塞其他聊天\n- 周期自动化在 Gateway 启动期间不再漏跑\n- Node.js 升级导致重启失败时保留现有 Gateway\n- WhatsApp 撤回联系人后清除待回复中的姓名和号码\n- 迁移频道设置时保留 Zalo 群组屏蔽及 QQBot 限制\n- 保存单个代理密钥时不再覆盖共享密钥\n- 空选项不再导致技能、迁移或插件使用错误路径\n- 文件冲突后发送消息仍保留配对设备副本\n- 备份清理期间可完成，macOS 恢复后不再阻止启动\n- 摘要失败后长对话可继续，且不会每条消息重复摘要\n- 自动重置或打开长记录不再阻塞其他聊天保存任务\n- 语音操作缺失或拼写错误时不再发起通话",
+      "features": "- 安全审计与 Doctor 展示 Telegram 消息发送权限\n- 视频生成超时错误新增任务 ID，便于查询状态\n- 自动化所有者可在聊天中停止命令并删除自动化\n- 定时任务支持向 Webhook 报告超时与检查失败\n- 一次性提醒按指定时区触发\n- 多个命令在 JSON 模式下输出有效 JSON\n- 超大视频无法附加时，网页聊天可显示托管链接\n- fal 的 Seedance 2 支持分辨率、时长和音频等设置\n- 模型列表刷新会等待发现完成，别名变更支持 JSON\n- Doctor 可显示 Telegram 群组、话题及私聊权限",
+      "bug_fixes": "- 长对话摘要后保留首条消息，分叉保留改写历史\n- Codex 线程丢失后仍可继续对话\n- 单个对话被拒绝不再中断其他会话\n- Windows 短暂锁定文件时仍保留配对设备文件\n- Gateway 重启后运行中的子代理可恢复并交付结果\n- 重置长对话或保存辅助结果不再阻塞其他聊天\n- 周期自动化在 Gateway 启动期间不再漏跑\n- Node.js 升级导致重启失败时保留现有 Gateway\n- WhatsApp 撤回联系人后清除待回复中的姓名和号码\n- 迁移频道设置时保留 Zalo 群组屏蔽及 QQBot 限制\n- 保存单个代理密钥时不再覆盖共享密钥\n- 空选项不再导致技能、迁移或插件使用错误路径\n- 文件冲突后发送消息仍保留配对设备副本\n- 备份清理期间可完成，macOS 恢复后不再阻止启动\n- 摘要失败后长对话可继续，且不会每条消息重复摘要\n- 自动重置或打开长记录不再阻塞其他聊天保存任务\n- 语音操作缺失或拼写错误时不再发起通话",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "Should I take a pay cut for a new job?",
       "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
       "summary": "Usually when we take a new job, we do it to get a pay raise, or an opportunity we couldn&#8217;t get at our present job. But sometimes a job offer comes with a pay cut attached. Asking, &#8220;should I take\nThe post Should I take a pay cut for a new job? appeared first on The Silicon Underground.",
@@ -38495,5 +38517,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-28 05:45:13"
+  "last_updated": "2026-12-28 17:32:27"
 }

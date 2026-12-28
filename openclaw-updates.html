@@ -309,14 +309,29 @@
     <header>
         <h1>🦄 OpenClaw 更新记录</h1>
         <p class="subtitle">自动追踪 openclaw/openclaw 正式版本发布</p>
-        <p class="last-updated">最后更新：2026-12-27 16:29:26</p>
+        <p class="last-updated">最后更新：2026-12-28 17:32:27</p>
     </header>
 
     <main>
         <a href="index.html" class="back-link">← 返回日报</a>
-        <div class="release-count">共 0 个正式版本</div>
+        <div class="release-count">共 1 个正式版本</div>
         <div class="release-list" id="releases">
-<div class="no-updates">暂无更新记录</div>
+<div class="release">
+    <div class="release-header">
+        <div style="display:flex;align-items:center;flex-wrap:wrap;">
+            <a href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.22" target="_blank" class="release-title">openclaw 2026.12.22</a>
+            <span class="release-tag">v2026.12.22</span>
+        </div>
+        <span class="release-date">2026-12-28</span>
+    </div>
+<div class="release-section">
+    <div class="release-section-title">🆕 新增功能</div>
+    <div class="release-card"><ul class="summary-list"><li>- 安全审计与 Doctor 展示 Telegram 消息发送权限</li><li>- 视频生成超时错误新增任务 ID，便于查询状态</li><li>- 自动化所有者可在聊天中停止命令并删除自动化</li><li>- 定时任务支持向 Webhook 报告超时与检查失败</li><li>- 一次性提醒按指定时区触发</li><li>- 多个命令在 JSON 模式下输出有效 JSON</li><li>- 超大视频无法附加时，网页聊天可显示托管链接</li><li>- fal 的 Seedance 2 支持分辨率、时长和音频等设置</li><li>- 模型列表刷新会等待发现完成，别名变更支持 JSON</li><li>- Doctor 可显示 Telegram 群组、话题及私聊权限</li></ul></div>
+</div><div class="release-section">
+    <div class="release-section-title">🐛 Bug 修复</div>
+    <div class="release-card"><ul class="summary-list"><li>- 长对话摘要后保留首条消息，分叉保留改写历史</li><li>- Codex 线程丢失后仍可继续对话</li><li>- 单个对话被拒绝不再中断其他会话</li><li>- Windows 短暂锁定文件时仍保留配对设备文件</li><li>- Gateway 重启后运行中的子代理可恢复并交付结果</li><li>- 重置长对话或保存辅助结果不再阻塞其他聊天</li><li>- 周期自动化在 Gateway 启动期间不再漏跑</li><li>- Node.js 升级导致重启失败时保留现有 Gateway</li><li>- WhatsApp 撤回联系人后清除待回复中的姓名和号码</li><li>- 迁移频道设置时保留 Zalo 群组屏蔽及 QQBot 限制</li><li>- 保存单个代理密钥时不再覆盖共享密钥</li><li>- 空选项不再导致技能、迁移或插件使用错误路径</li><li>- 文件冲突后发送消息仍保留配对设备副本</li><li>- 备份清理期间可完成，macOS 恢复后不再阻止启动</li><li>- 摘要失败后长对话可继续，且不会每条消息重复摘要</li><li>- 自动重置或打开长记录不再阻塞其他聊天保存任务</li><li>- 语音操作缺失或拼写错误时不再发起通话</li></ul></div>
+</div>
+</div>
         </div>
     </main>
 
