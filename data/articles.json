@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.23",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "source": "openclaw",
+      "published": "2026-12-29",
+      "category": "openclaw",
+      "summary": "- 无\n\n🐛 Bug 修复：- 无",
+      "features": "- 无",
+      "bug_fixes": "- 无",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
+      "title": "openclaw 2026.11.35",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.35",
+      "source": "openclaw",
+      "published": "2026-12-29",
+      "category": "openclaw",
+      "summary": "- 支持 Anthropic Claude Opus 和 Sonnet 5.6 模型\n- Gemini API 会话可在长时间工具调用中流式传输参数\n- Kimi Code 支持 K3.2 Flash 模型\n- Kimi Code 默认模型启用完整上下文窗口与思考级别\n- Abliteration 新增 Arlen-1 和 Large Flash v2 模型\n- 支持在活跃回合中添加图片并保留分叉会话压缩内容\n- 插件热重载期间当前回合仍可继续使用插件工具\n\n🐛 Bug 修复：- 修复更新清理误删缺少导入历史的归档聊天\n- 修复子代理模型回退共享超时时间的问题\n- 修复插件热重载导致等待回复中断的问题\n- 修复 Vertex AI 凭据或元数据故障后无法自动恢复\n- 修复 Gemini Helium 模型 ID 被错误修改的问题\n- 修复 OpenAI 持久化回复在限流或请求丢失后无法恢复\n- 修复 Anthropic 首次聊天无法启动及重选模型重启的问题\n- 修复回退模型时放宽工作区安全限制的问题\n- 修复计划任务无法通过代理访问本地模型\n- 修复回滚更新后托管插件不可用的问题\n- 修复配置重载后子代理无法启动的问题\n- 修复并发回合互相关闭沙箱浏览器的问题\n- 修复 Ollama 连接失败后反复重试而未及时回退\n- 修复长聊天压缩耗尽调用栈的问题\n- 修复 Claude Code 冷却时间及 GPT-6.2 推理设置问题\n- 修复 Docker Desktop for Mac 绑定挂载使用 WAL 的数据安全问题\n- 修复 Doctor 维护中断后 Gateway 无法恢复的问题",
+      "features": "- 支持 Anthropic Claude Opus 和 Sonnet 5.6 模型\n- Gemini API 会话可在长时间工具调用中流式传输参数\n- Kimi Code 支持 K3.2 Flash 模型\n- Kimi Code 默认模型启用完整上下文窗口与思考级别\n- Abliteration 新增 Arlen-1 和 Large Flash v2 模型\n- 支持在活跃回合中添加图片并保留分叉会话压缩内容\n- 插件热重载期间当前回合仍可继续使用插件工具",
+      "bug_fixes": "- 修复更新清理误删缺少导入历史的归档聊天\n- 修复子代理模型回退共享超时时间的问题\n- 修复插件热重载导致等待回复中断的问题\n- 修复 Vertex AI 凭据或元数据故障后无法自动恢复\n- 修复 Gemini Helium 模型 ID 被错误修改的问题\n- 修复 OpenAI 持久化回复在限流或请求丢失后无法恢复\n- 修复 Anthropic 首次聊天无法启动及重选模型重启的问题\n- 修复回退模型时放宽工作区安全限制的问题\n- 修复计划任务无法通过代理访问本地模型\n- 修复回滚更新后托管插件不可用的问题\n- 修复配置重载后子代理无法启动的问题\n- 修复并发回合互相关闭沙箱浏览器的问题\n- 修复 Ollama 连接失败后反复重试而未及时回退\n- 修复长聊天压缩耗尽调用栈的问题\n- 修复 Claude Code 冷却时间及 GPT-6.2 推理设置问题\n- 修复 Docker Desktop for Mac 绑定挂载使用 WAL 的数据安全问题\n- 修复 Doctor 维护中断后 Gateway 无法恢复的问题",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "I Already Had tmux",
       "url": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
       "summary": "When FreeBSD became my daily system, I used to leave KDE compiling at night. The laptop was about a metre from where I slept. I wrote about this in I Solve Problems, though I don't think I gave the fan enough credit. It was, in its own way, a notification system.\nNowadays the machine doing the compilation can be in another country, and the laptop on my desk is only how I get to it. I can close the lid, go and do something else, and come back to the same terminal. This is how I tend to use tmux: ",
@@ -38621,5 +38645,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-29 09:24:42"
+  "last_updated": "2026-12-29 17:16:38"
 }
