@@ -1,6 +1,110 @@
 {
   "articles": [
     {
+      "title": "I Already Had tmux",
+      "url": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
+      "summary": "When FreeBSD became my daily system, I used to leave KDE compiling at night. The laptop was about a metre from where I slept. I wrote about this in I Solve Problems, though I don't think I gave the fan enough credit. It was, in its own way, a notification system.\nNowadays the machine doing the compilation can be in another country, and the laptop on my desk is only how I get to it. I can close the lid, go and do something else, and come back to the same terminal. This is how I tend to use tmux: ",
+      "source": "it-notes.dragas.net",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "作者回忆使用 FreeBSD 时，常在夜间通过 KDE 编译，并借助风扇转动和编译状态获得类似“通知”的反馈。如今，在处理编译任务时，他发现早已拥有 tmux 这一得力工具。文章从日常使用经历切入，探讨终端复用工具在构建、监控任务中的价值。",
+      "why_matters": "文章以轻松的个人经历展示 tmux 如何融入日常开发与编译工作流，适合对命令行效率工具感兴趣的人阅读。",
+      "tags": "tmux，FreeBSD，开发工具",
+      "id": 3004,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
+      "title": "How Stewart Cheifet introduced computers to the USA",
+      "url": "https://dfarq.homeip.net/how-stewart-cheifet-introduced-computers-to-the-usa/?utm_source=rss&utm_medium=rss&utm_campaign=how-stewart-cheifet-introduced-computers-to-the-usa",
+      "summary": "In the 1980s, the UK had its computer literacy project, a conscious effort by its government to not get left behind as the world computerized. The USA had no comparable initiative. At least not formally. But a few people did\nThe post How Stewart Cheifet introduced computers to the USA appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "20世纪80年代，英国政府推动计算机素养项目，以免在信息化浪潮中落后；美国虽无类似的正式举措，但斯图尔特·切菲特等人通过个人行动推动计算机在美国社会的普及。文章讲述了他如何将计算机知识与技术带入美国，并促成大众计算机教育与应用的早期发展。",
+      "why_matters": "文章呈现了美国计算机普及史上鲜为人知的关键人物与实践，补足了技术发展史中政府项目之外的另一面。",
+      "tags": "计算机史，斯图尔特·切菲特，美国教育科技",
+      "id": 3002,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
+      "title": "Top 10 posts of 2026",
+      "url": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+      "summary": "These have been the most popular posts on my site this year. sinh(arccosh(x)). Explains why Mathematica returns a more complicated form than expected for Sinh[ArcCosh[x]]. How would you know whether an ancient culture had zero?. Considers how one might distinguish a conventional base-b system from a bijective base-b system or other variants. The linear algebra [&#8230;]\nThe post Top 10 posts of 2026 first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "文章汇总了约翰·库克博客2026年最受关注的十篇文章，涵盖数学函数与计算工具、古代文化中的数字系统，以及不同进位制等主题。其中既有对Mathematica复杂化简结果的解析，也探讨了如何从历史证据判断某种计数方式是否以零为基础。",
+      "why_matters": "这份年度精选兼顾数学、软件应用与数字史，能快速了解年度热门内容及其背后的有趣问题。",
+      "tags": "数学科普，Mathematica，数字史",
+      "id": 3000,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
+      "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+      "summary": "It is a truth universally acknowledged that every device should charge via USB-C. From the tiniest sensor to the biggest laptop, USB-C is basically good enough for everything now. But, whether out of ignorance or cost cutting, lots of devices still require you to supply your own batteries.  The good folks at EBL have sent me their solution to the problem - a set of AA batteries which can be…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "文章评测了 EBL 配备 USB-C 接口的 AA 充电电池，重点考察其兼容性、充电效率与实际使用体验。尽管仍需为部分设备自备电池，但这类产品能直接通过 USB-C 补充电量，减少额外充电器和电池管理带来的麻烦。",
+      "why_matters": "如果你使用需要 AA 电池的设备，又希望统一采用 USB-C 充电，这篇评测能帮助你判断其是否值得购买。",
+      "tags": "USB-C，AA 充电电池，数码配件评测",
+      "id": 2998,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
+      "title": "Nobody Complains About Freedom of Speech",
+      "url": "https://idiallo.com/byte-size/free-speech-violation",
+      "summary": "You might feel the opposite of what the title suggests, but hear me out. Freedom of speech means the government cannot compel you to curb your speech.\nGovernment here means any entity that has a monopoly on violence over you, meaning that if it decides to punish you, there is nothing you can do. It can use its full power and authority to force you through the court system and judge you according to the laws it has written.\nIt’s about to be 2027, four years after Twitter was renamed X. I have yet",
+      "source": "idiallo.com",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "文章指出，言论自由的本质并非人人都能随意发表言论，而是政府不能强迫个人自我审查或限制表达。作者将“政府”界定为在特定范围内拥有暴力垄断、能够实施惩罚的实体，并借此强调言论自由的核心是免受权力强制。",
+      "why_matters": "文章以简洁而具有针对性的视角，重新审视言论自由与权力强制之间的关系。",
+      "tags": "言论自由,政府权力,政治哲学",
+      "id": 2996,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
+      "title": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction",
+      "summary": "The New York Times’s breaking-news update page for today’s U.S. attack on Cuba includes a section under the subheading “Here is what world leaders are saying about the U.S. strike on Cuba”. It includes links to statements from officials from, in the order in which they appear in the story, Brazil, Mexico, Canada, Colombia, France, and Austria.\n\nAll six of those statements were posted to X. The Times describes all but one of them as having been posted to “social media” generally, not X specifical",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "《纽约时报》的突发新闻页面追踪了美国对古巴发动袭击后各国领导人的最新表态，并附有多国官员声明的链接。Daring Fireball 转介这一实时汇总，便于集中了解国际社会对此次军事行动的回应。",
+      "why_matters": "适合快速掌握美国袭击古巴后各国领导人的外交立场与舆论反应。",
+      "tags": "美国,古巴,国际政治,外交动态",
+      "id": 2994,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
+      "title": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+      "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+      "summary": "Zack Nelson posted a good 10-minute video examining over a decade of Elon Musk’s and Tesla’s bullshit about full self-driving. He brings receipts.\n\nI always had the sense that Musk is a bullshitter. But I had no idea that Tesla has taken $20 billion from car buyers over the years for a feature they’ve not yet and possibly never will deliver. They’ve already admitted that most of the cars for which they’ve taken money for full self-driving will never get full self-driving. Almost certainly the bi",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "Zack Nelson（JerryRigEverything）用一段约10分钟的视频，梳理了特斯拉和埃隆·马斯克十多年来关于“完全自动驾驶”的宣传，并拿出证据指出其中存在大量夸大与不实表述。他表示为自己此前针对特斯拉的批评道歉，同时指出特斯拉多年来从购车者手中收取了约200亿美元，却未真正兑现其所承诺的功能。",
+      "why_matters": "视频以详实证据回顾特斯拉 Autopilot/FSD 的宣传历史，适合想了解相关争议与技术承诺落差的人观看。",
+      "tags": "特斯拉,自动驾驶,埃隆·马斯克",
+      "id": 2992,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
+      "title": "[Sponsor] Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING",
+      "summary": "Copilot Money, the Apple Editors’ Choice finance app, brings your entire financial life into one place: spending, budgets, investments, and net worth. Its built-in AI agent, Money Assistant, handles the busywork, flags what you might’ve missed, and answers any question about your money.\n\nReady to reset your finances for 2027? As soon as you connect your accounts, Money Assistant on iPhone will build your starting budget and surface insights from your real numbers.\n\nSharing finances? Add up to tw",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-28",
+      "summary_zh": "这是一篇关于 Copilot Money 的赞助内容。这款获 Apple 编辑推荐的财务管理应用将支出、预算、投资和净资产等信息集中展示，并通过内置 AI 助手 Money Assistant 自动处理琐事、提示可能遗漏的事项，解答资金管理问题。",
+      "why_matters": "适合想用 AI 统一管理个人财务并快速掌握资金状况的读者，但需注意文章带有商业推广性质。",
+      "tags": "财务管理，AI 助手，赞助内容",
+      "id": 2990,
+      "added_at": "2026-12-29 09:24:42"
+    },
+    {
       "title": "Hermes Agent v1.1.2",
       "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
       "source": "hermes-agent",
@@ -38517,5 +38621,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-28 17:32:27"
+  "last_updated": "2026-12-29 09:24:42"
 }
