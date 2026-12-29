@@ -1,6 +1,162 @@
 {
   "articles": [
     {
+      "title": "What happened to Abit motherboards",
+      "url": "https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-abit-motherboards",
+      "summary": "At the end of the year in 2008, one of the most legendary motherboard manufacturers of all time sadly went out of business. I am talking about Abit. What happened to Abit motherboards? A combination of factors took it down,\nThe post What happened to Abit motherboards appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "文章回顾了知名主板制造商Abit的兴衰。2008年末，这家曾极具传奇色彩的主板厂商因多种因素叠加而停止营业，探讨了Abit主板品牌消亡背后的原因。",
+      "why_matters": "适合了解经典主板品牌Abit的退出历程及其背后的行业背景。",
+      "tags": "Abit，主板厂商，品牌兴衰",
+      "id": 3022,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "Simple VM isolation for agents on macOS",
+      "url": "https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos",
+      "summary": "I don't want ai agents anywhere near my SSH keys, personal files and everything else on my Mac. Looking around, people suggest various solutions like:\n\nseparate dev machine, local or in the cloud\nfull VM\ndocker sandboxes\ntrusting \"auto\" permissions\n\nI just wanted something lightweight and ephemeral, so I settled on using OrbStack VMs.\norb create --isolated --mount ~/code ubuntu agent-box\nThis gives you a Linux VM that sees only ~/code. I installed Claude Code, Codex and T3 Code inside, copied my",
+      "source": "rakhim.exotext.com",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "文章探讨如何隔离 macOS 上的 AI 代理，避免其接触 SSH 密钥、个人文件等敏感资源。作者介绍一种轻量、临时的虚拟机隔离方案，区别于独立开发机、完整虚拟机、Docker 沙箱或依赖自动权限的做法。",
+      "why_matters": "适合希望安全运行 AI 代理、又不想部署复杂隔离环境的 macOS 用户。",
+      "tags": "AI代理安全, macOS, 虚拟机隔离",
+      "id": 3020,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "Site updates",
+      "url": "https://www.johndcook.com/blog/2026/12/29/site-updates/",
+      "summary": "I&#8217;ve done a lot of maintenance on my site over the break. None of the changes will be consciously noticed. The biggest change has been updating the various little calculator pages on the site. These now handle edge cases more robustly and the UI works a little better. &#160;\nThe post Site updates first appeared on John D. Cook.",
+      "source": "johndcook.com",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "作者在假期期间对个人网站进行了多项维护工作，重点升级了站内各类小型计算器页面。此次更新增强了边界情况处理能力，并优化了用户界面体验，而这些改进通常不会被明显察觉。",
+      "why_matters": "文章介绍了网站维护背后的改进思路，体现细节优化对用户体验的重要性。",
+      "tags": "网站维护，计算器，用户体验，前端优化",
+      "id": 3018,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "Game Review: Split Fiction ★★★☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/",
+      "summary": "Despite being broadly similar, this isn't as good as It Takes Two.  My aim this year was to play more co-operative games with my wife. So she picked up the controller to play as the hard-headed Mio while I steered the warm-hearted Zoe. Due to plot reasons, both have been sucked into a machine that wants to extract all their story ideas. Only by WORKING TOGETHER can you solve a series of…",
+      "source": "shkspr.mobi",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "文章评测了双人合作游戏《Split Fiction》，认为其玩法虽与《It Takes Two》相似，但整体表现尚未达到同等水准。作者与妻子分别操控性格固执的Mio和温和的Zoe，合作应对机器带来的冒险与剧情挑战。",
+      "why_matters": "适合情侣或朋友共同体验合作闯关，并可作为《It Takes Two》玩家的对比参考。",
+      "tags": "双人合作,游戏评测,情侣游戏",
+      "id": 3016,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "In the Bunker With Larry David",
+      "url": "https://new.life.com/stories-details/larry-david-golf",
+      "summary": "Fun piece for Life magazine by Mike Lupica (with good photographs by Brian Karlsson):\n\n\n  In the interest of full disclosure, we originally met because of\nthe Seinfeld episode “The Red Dot,” from 1991. The set-up was\nthis: George Costanza — Larry’s alter ego on the show, played by\nJason Alexander — is trying to bluff his way into another job for\nwhich he is wildly unqualified, this one at Pendant Publishing. He\nhas an exchange at a holiday party with his prospective boss, Mr.\nLippman, that goes ",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "文章介绍《生活》杂志记者迈克·卢皮卡对拉里·戴维的一次专访，内容拍摄于其藏身处，并配有布莱恩·卡尔森拍摄的照片。戴维在采访中谈及与《宋飞正传》的渊源，包括1991年的《红点》集，该集也是他与卢皮卡结识的起点。",
+      "why_matters": "这是一篇兼具人物轶事与幕后故事的趣味访谈，能让读者更深入了解拉里·戴维及其创作生涯。",
+      "tags": "拉里·戴维,《宋飞正传》,人物专访",
+      "id": 3014,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "How Anthropic Runs",
+      "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
+      "summary": "Buck Shlegeris, writing at Redwood Research (via Kottke):\n\n\n  I really appreciated the section in this report where they give\ngeneral background on how AIs are used at Anthropic. The\nsituation seems crazy and chaotic, with humans understanding an\nincreasingly small fraction of what happens. [...] You can see\nsome examples of inter-agent communication here; they are\nterse and impenetrable and humans rarely look at them.\n\nThere are huge numbers of agents; Anthropic said that the 90th\npercentile re",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "文章转述了红木研究中心 Buck Shlegeris 对一份 Anthropic 报告的观察，聚焦该公司内部如何开发和部署 AI。报告呈现出高度复杂且略显混乱的系统运作方式，随着 AI 能力增强，人类对其实际运行过程的理解正越来越少。",
+      "why_matters": "它揭示了前沿 AI 公司内部运作的不透明性与复杂性，值得关注。",
+      "tags": "Anthropic，AI安全，内部运作",
+      "id": 3012,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered",
+      "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
+      "summary": "Anthropic’s entire founding premise is that only they – the high priests in the Cult of Claude – can save humanity from godlike AI that could destroy us. But they can’t even tackle terms-of-service-breaking use of their own software without installing spyware on their own users’ computers?",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "Anthropic 在被发现 Claude 桌面版存在违反服务条款、可能监控用户电脑的键盘记录器后，已将其从 Mac 和 Windows 客户端中移除。文章批评 Anthropic 一方面强调 AI 安全的崇高使命，另一方面却未能及时处理自身软件对用户隐私和系统安全造成的风险。",
+      "why_matters": "事件暴露出 AI 桌面客户端在安全审查、第三方组件管理与用户隐私保护方面的严重疏漏。",
+      "tags": "人工智能, 隐私安全, 键盘记录器",
+      "id": 3010,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/",
+      "summary": "Martin Steinegger, a computational biology researcher at Seoul National University, last week in a post on LinkedIn (emphasis added):\n\n\n  I’m planning to move my lab away from Claude. Anthropic benefits\nfrom the openly shared biological data and tools that labs like\nours produce, while increasingly restricting our research and\nentering the same research space (without open sourcing).\n\nI’ve also received unsolicited emails from Anthropic employees\nabout research ideas we had only discussed in Cla",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "暂无摘要",
+      "why_matters": "值得一读",
+      "tags": "",
+      "id": 3008,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "Follow-Up on Last Month’s 1Password Breach",
+      "url": "https://mjtsai.com/blog/2026/12/28/1password-breach/",
+      "summary": "Another splendid roundup from Michael Tsai.\n\n\n ★",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "本文跟进上月发生的 1Password 安全事件，集中梳理相关后续信息。文章主要引用并推荐了 Michael Tsai 对该事件及网络安全动态的汇总。",
+      "why_matters": "适合快速了解 1Password 数据泄露事件的背景、影响与后续进展。",
+      "tags": "1Password,数据泄露,网络安全",
+      "id": 3006,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+      "url": "https://mbbischoff.com/radars/FB26086302/",
+      "summary": "MB Bischoff:\n\n\n  Since the introduction of custom lock screens in iOS 16, I have\nwanted the ability to create custom lock screens for my various\nFocus modes and then arrange them in an order that I understand,\nso that not only can I change between lock screens by changing\nFocuses, but also I can lock my phone, go into the lock screen\nswitcher and switch to the lock screen using my spatial memory.\nThis is impossible because as soon as you set up a lock screen, it\nis stuck in the position that it’",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "文章指出，自 iOS 16 引入自定义锁屏后，用户可以为不同专注模式设置锁屏，却无法自行调整它们在锁屏轮播中的排列顺序。作者认为这一功能限制降低了多锁屏与专注模式搭配的可用性，呼吁 Apple 提供更灵活的排序管理方式。",
+      "why_matters": "文章反映了自定义锁屏在日常使用中的关键短板，对期待改善 iOS 锁屏管理的用户很有参考价值。",
+      "tags": "iOS,锁屏,专注模式",
+      "id": 3004,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "You Can’t Reorder StandBy Faces, Either",
+      "url": "https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios",
+      "summary": "I wrote earlier today about the fact that, four years after their introduction in iOS 16, you can’t rearrange the order of custom Lock Screens. So I’m not holding my breath waiting to be able to reorder StandBy faces, either. (StandBy was introduced in iOS 17 in 2023.)\n\nPerhaps there’s hope, though. At one point you couldn’t reorder the faces you configured on Apple Watch. But with WatchOS 3, Apple added the ability to reorder them from the Watch app on your paired iPhone. At some point a few ye",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "文章指出，自 iOS 16 推出自定义锁屏以来，用户一直无法调整其排列顺序，因此对 iOS 17 引入的 StandBy（待机屏幕）小组件也难以抱太大期待，不能重新排序其页面。不过，作者认为未来或许仍有希望。",
+      "why_matters": "简短分析了 Apple 系统功能长期缺乏排序选项的问题，并表达了对后续改进的期待。",
+      "tags": "iOS，StandBy，用户体验",
+      "id": 3002,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.\n\n\n\n  Project goals\n  Big feature launches\n  Alex Garcia's video contributions\n  Recording and editing the videos\n  Using coding agents to edit video\n  Building the annotated transcripts\n  Recovering a cras",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2026-12-29",
+      "summary_zh": "作者回顾了 Datasette 节日日历项目：自12月1日至25日连续发布短视频，介绍 Datasette 生态工具在2026年新增的功能。其中22期由作者录制，另有3期由 Alex Garcia 制作，文章对这些视频及整个项目进行了总结。",
+      "why_matters": "通过每日短视频快速了解 Datasette 生态的新功能，同时了解这一节日日历项目的策划与执行过程。",
+      "tags": "Datasette, 开源工具, 项目回顾",
+      "id": 3000,
+      "added_at": "2026-12-30 06:59:06"
+    },
+    {
       "title": "openclaw 2026.12.23",
       "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
       "source": "openclaw",
@@ -38645,5 +38801,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-29 17:16:38"
+  "last_updated": "2026-12-30 06:59:06"
 }
