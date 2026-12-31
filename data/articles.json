@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "title": "openclaw 2026.12.24",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
+      "source": "openclaw",
+      "published": "2026-12-31",
+      "category": "openclaw",
+      "summary": "- 知识库支持比较历史版本并恢复旧标题和正文\n- 插件与技能安装前展示确认卡片供用户审核\n- 支持通过一次性链接连接 Telegram 新机器人\n- Telegram 机器人可配置普通群消息可见权限\n- iPhone 支持切换模型、推理档位和响应速度\n- iPhone 支持保留草稿并直接录制发送语音\n- 项目协调者可使用 projectId 启动工作代理\n- 新远程访问支持 OpenClaw ID v2 配置\n- 共享聊天中的参与者可分别保存 Code Mode 配置\n- 侧边聊天支持立即打开草稿并延迟复制父会话\n- Command-K 支持模糊搜索、按设备筛选及移动端回车打开\n- 终端可在代理运行时引导当前轮次或排队消息\n- 支持按代理开关工具搜索并使用中文搜索词\n- Anthropic Messages 路由可使用托管网页搜索\n- 插件支持按能力筛选并查看网站、隐私政策和条款\n- 新安装的插件可默认启用其提供的工具\n- Composer 插件可识别草稿中的附件\n- 实时语音通话可复用专用咨询会话\n- Reef 消息批准后可发送，好友仅需一次批准\n- Mac 上 Peekaboo 可临时显示点击位置且不移动指针\n- Kimi 模型推荐列表新增 K3.2 Flash\n\n🐛 Bug 修复：- 升级失败回滚时保留聊天记录并恢复 HEARTBEAT.md\n- 修复网页聊天刷新历史期间带文本执行 /new 无效\n- 撤销委托批准后会停止待处理的会话消息\n- 修复命名 QQBot 账号未遵守群组工具限制\n- 备份校验现在会拒绝不包含任何资产的归档\n- 未知代理 ID 不再回滚其他代理的记忆导入\n- 防止 path set 写入无法再次读取的超大文件\n- 添加 LINE 机器人不再退出主机器人登录状态\n- Google Chat 在覆盖配置前校验服务账号 JSON 格式\n- Gmail 空的监视账号不再错误选中已保存邮箱\n- 强制替换技能时保留本地 Git 检出内容\n- 强制替换前会停止删除被替换目录内的源文件或链接\n- 定时任务在模型重试后不再将拒绝命令报告为成功\n- Codex 启动取消时会等待替代进程完成关闭\n- 修改个人远程访问或代理登录列表不再中断他人会话\n- Git 备份检查和恢复会拒绝空白引用",
+      "features": "- 知识库支持比较历史版本并恢复旧标题和正文\n- 插件与技能安装前展示确认卡片供用户审核\n- 支持通过一次性链接连接 Telegram 新机器人\n- Telegram 机器人可配置普通群消息可见权限\n- iPhone 支持切换模型、推理档位和响应速度\n- iPhone 支持保留草稿并直接录制发送语音\n- 项目协调者可使用 projectId 启动工作代理\n- 新远程访问支持 OpenClaw ID v2 配置\n- 共享聊天中的参与者可分别保存 Code Mode 配置\n- 侧边聊天支持立即打开草稿并延迟复制父会话\n- Command-K 支持模糊搜索、按设备筛选及移动端回车打开\n- 终端可在代理运行时引导当前轮次或排队消息\n- 支持按代理开关工具搜索并使用中文搜索词\n- Anthropic Messages 路由可使用托管网页搜索\n- 插件支持按能力筛选并查看网站、隐私政策和条款\n- 新安装的插件可默认启用其提供的工具\n- Composer 插件可识别草稿中的附件\n- 实时语音通话可复用专用咨询会话\n- Reef 消息批准后可发送，好友仅需一次批准\n- Mac 上 Peekaboo 可临时显示点击位置且不移动指针\n- Kimi 模型推荐列表新增 K3.2 Flash",
+      "bug_fixes": "- 升级失败回滚时保留聊天记录并恢复 HEARTBEAT.md\n- 修复网页聊天刷新历史期间带文本执行 /new 无效\n- 撤销委托批准后会停止待处理的会话消息\n- 修复命名 QQBot 账号未遵守群组工具限制\n- 备份校验现在会拒绝不包含任何资产的归档\n- 未知代理 ID 不再回滚其他代理的记忆导入\n- 防止 path set 写入无法再次读取的超大文件\n- 添加 LINE 机器人不再退出主机器人登录状态\n- Google Chat 在覆盖配置前校验服务账号 JSON 格式\n- Gmail 空的监视账号不再错误选中已保存邮箱\n- 强制替换技能时保留本地 Git 检出内容\n- 强制替换前会停止删除被替换目录内的源文件或链接\n- 定时任务在模型重试后不再将拒绝命令报告为成功\n- Codex 启动取消时会等待替代进程完成关闭\n- 修改个人远程访问或代理登录列表不再中断他人会话\n- Git 备份检查和恢复会拒绝空白引用",
+      "why_matters": "查看新增功能与 Bug 修复详情",
+      "tags": "OpenClaw"
+    },
+    {
       "title": "Building a tiny proof checker",
       "url": "https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss",
       "summary": "Everyone is constantly talking about Lean these days.\nSomething about needing to generate large volumes of software and keep it\ncorrect.\n\nLean is a programming language that doubles as a proof checker. For example,\nhere is a proof that implication is transitive (if A implies B and B implies C,\nthen A implies C):\n\n B) (bc : B -> C)\n\nexample : A -> C := by\n  intro ha\n  apply bc\n  apply ab\n  exact ha\n-->\n\ntheorem imp_trans0 (A B C : Prop): (A -> B) -> (B -> C) -> (A -> C) := by\n  intro ab\n  intro b",
@@ -39035,5 +39047,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2026-12-31 07:09:51"
+  "last_updated": "2026-12-31 17:05:55"
 }
