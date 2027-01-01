@@ -1,6 +1,149 @@
 {
   "articles": [
     {
+      "title": "Flask in 2026",
+      "url": "https://blog.miguelgrinberg.com/post/flask-in-2026",
+      "summary": "Another year has passed, and that means it is time to do another check on Flask. This one is going to be a short one, because 2026 has been an extremely quiet year.",
+      "source": "miguelgrinberg.com",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章对 Flask 框架在 2026 年的发展状况进行简短回顾与检查。过去一年 Flask 社区非常平静，没有出现值得重点关注的重大变化，整体进展相对平稳。",
+      "why_matters": "适合 Flask 用户快速了解该框架近期动态，并确认当前生态是否发生重要变化。",
+      "tags": "Flask,Python,框架动态",
+      "id": 3061,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "Summary of reading: October - December 2026",
+      "url": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/",
+      "summary": "\"Ignition!: An Informal History of Liquid Rocket Propellants\" by John D.\nClark - a classical account of liquid rocket propellant development from\npre-WWII days until the early 1960s. The book is extremely dense - almost\ntextbook-level at times - and at the same time flowing and humorous.\nI'd guess this should be required …",
+      "source": "eli.thegreenplace.net",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章总结约翰·D.克拉克的《Ignition!：液体火箭推进剂非正式史》，梳理从二战前到20世纪60年代初液体火箭推进剂的发展历程。全书信息密度高，兼具教材式的技术深度、流畅的叙事与幽默表达。",
+      "why_matters": "适合想系统了解液体火箭技术史及推进剂演进脉络的读者。",
+      "tags": "火箭技术,推进剂,技术史",
+      "id": 3059,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "Al Alcorn born January 1, 1948",
+      "url": "https://dfarq.homeip.net/al-alcorn-born-january-1-1948/?utm_source=rss&utm_medium=rss&utm_campaign=al-alcorn-born-january-1-1948",
+      "summary": "Al Alcorn was a New Year&#8217;s baby, born January 1, 1948. He was Atari&#8217;s first full-time engineer and an early casualty of Ray Kassar&#8216;s management style after the Sock King took over as Atari CEO. Arguably, Alcorn is famous for\nThe post Al Alcorn born January 1, 1948 appeared first on The Silicon Underground.",
+      "source": "dfarq.homeip.net",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "阿尔·阿尔康于1948年1月1日出生，是 Atari 首位全职工程师，也是《Pong》游戏的重要开发者。Ray Kassar 出任 Atari CEO 后，其管理风格与公司走向使阿尔康成为早期离职者之一。",
+      "why_matters": "文章梳理了这位 Atari 早期工程师的生平及其与《Pong》开发史的关系。",
+      "tags": "Al Alcorn，Atari，电子游戏史",
+      "id": 3057,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "Books I Enjoyed In 2026H2",
+      "url": "https://borretti.me/article/books-i-enjoyed-in-2026h2",
+      "summary": "A list.",
+      "source": "borretti.me",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章整理了作者在2026年下半年阅读并喜欢的书籍，以清单形式分享个人阅读体验。由于原文仅注明“A list”，暂未提供具体书名或详细评论。",
+      "why_matters": "适合想快速了解作者近期阅读偏好、寻找下一本阅读目标的书友。",
+      "tags": "读书清单,书单,阅读推荐",
+      "id": 3055,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "summary": "&#8220;LLMs are bad at X&#8221; is a pretty common trope I see very often when it comes to\npeople talking about what LLMs can do.  I personally have adopted the view of\n&#8220;LLMs are good at everything that lends itself to in-context learning&#8221;, which\nturns out to be a ton.\nIn-context learning is the ability of a model to adapt its behavior based on\ninformation in its current input.  This can either come from the initial prompt\nor as a result of tool calls in the conversation history.  In",
+      "source": "lucumr.pocoo.org",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章反驳“智能体也会像大语言模型一样产生幻觉”的常见看法，指出智能体能够通过调用工具、检索资料和执行代码来验证答案、纠正错误。核心判断是：大语言模型擅长一切适合上下文学习的任务，而当任务被设计为可验证的智能体流程时，幻觉便不再是必然问题。",
+      "why_matters": "文章重新审视了大语言模型的真实能力边界，为理解智能体如何减少幻觉提供了清晰视角。",
+      "tags": "智能体,大语言模型,上下文学习",
+      "id": 3053,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "The rest is noise",
+      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
+      "summary": "Computation is deterministic: there&#8217;s no mathematical problem whose outcome depends on chance.",
+      "source": "lcamtuf.substack.com",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章探讨“噪声”在计算中的角色，指出计算本质上是确定性的，并不存在结果依赖数学机会的问题。核心在于辨析计算中的随机性与不可预测性，理解所谓“噪声”究竟从何而来。",
+      "why_matters": "它提供了理解计算确定性、随机性与噪声之间关系的关键视角。",
+      "tags": "计算理论,确定性,随机性",
+      "id": 3051,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "My 2026 Web Traffic",
+      "url": "https://idiallo.com/blog/my-2026-web-traffic",
+      "summary": "In 2026 I've written 101 blog posts and 38 daily posts. In my defense, I've renamed the daily posts to \"byte-size\" and stated \"daily as in some days I write.\"\t\t\tOn the 101 blog posts that I track, I've received 1,087,365 page views which is a third of what I received in 2025. (2,816,357) \nYet, I received more web traffic in 2026 than in 2025. Let me explain. In 2025, the total web traffic was 9,158,823. In 2026, the total was 18,703,423. That's a little more than double. WHile individual blog po",
+      "source": "idiallo.com",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "作者回顾了2026年的网站内容与流量表现：发布了101篇博客文章和38篇短篇内容，并将“daily posts”更名为“byte-size”。其博客文章共获得1,087,365次浏览量，约为2025年2,816,357次的三分之一，显示出流量明显下滑。",
+      "why_matters": "通过作者对写作产出和访问数据的变化复盘，可以直观了解内容创作与网站流量之间的关联。",
+      "tags": "网站流量,博客运营,内容创作",
+      "id": 3049,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "‘Will We All Go Together When We Go?’",
+      "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+      "summary": "If you’re concerned about this new year being the one where AI wipes out humanity, Steven Pinker published a long, thoughtful essay in Quillette back in November:\n\n\n  What should we make of these astonishing forecasts? Will an AI\nreally murder every last Papuan and Navajo, perhaps as early as a\nfew weeks from now? Let me put some numbers behind my own\nincredulity.\n\nFor AI to extinguish Homo sapiens, a long sequence of events\nmust come to pass. Superhuman AI (capable of inventing, among\nother thi",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章关注“AI将在何时终结人类”这一末日预言，并引用史蒂文·平克发表于《Quillette》的长文，审视人工智能对偏远地区居民乃至全人类造成致命威胁的预测。讨论的核心不是否认AI风险，而是质疑夸大、具体的灭绝时间表是否具备现实依据。",
+      "why_matters": "它为讨论AI生存风险提供了一个兼顾理性评估与技术乐观主义的视角，有助于避免盲目恐慌或盲目自满。",
+      "tags": "人工智能,生存风险,技术乐观主义",
+      "id": 3047,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
+      "url": "https://matthewbutterick.com/chron/domination.html",
+      "summary": "Good follow-up re: the prior item, this 2024 essay by Matthew Butterick:\n\n\n  I believe the catastrophes caused by AGI will be consequential\nbut not agentic. By that I mean that AGI will feel about humans\nwhat a tornado feels about houses it destroys: nothing at all. The\nharm to us will be an incidental effect of obstructing an\nirresistible force. So when AGI optimists say “These systems have\nno desires of their own; they’re not interested in taking over” — we shouldn’t be comforted. Both things ",
+      "source": "daringfireball.net",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章提出一种“反主流”的AI风险观：AGI可能带来灾难性后果，但并不会像人类或动物那样产生主观意图、怨恨或针对性行动，其危害更类似于龙卷风摧毁房屋，只是附带产生的损害。作者认为，讨论AI风险时应区分“后果的严重性”与“行为是否具有agentic（能动性）”，并据此重新审视关于AGI失控或反人类叙事的讨论。",
+      "why_matters": "这篇文章挑战了人们将AI拟人化并夸大人机对抗风险的主流叙事，为理解AGI安全讨论提供了不同的分析框架。",
+      "tags": "AI风险，AGI，人机关系，观点评论",
+      "id": 3045,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "Moral mazes in big tech companies",
+      "url": "https://seangoedecke.com/moral-mazes/",
+      "summary": "Robert Jackall’s book Moral Mazes is an attempt to describe how large companies actually work: the incentives and dynamics that cause managers to act, and the psychological effect that has on the people who work for those companies.\nThat should sound familiar to readers of this blog. There’s a reason for that! Moral Mazes is, by far, the book that has had the most influence on my public writing.\nSeeing the world as it is\nTo a reader in 2027, it can seem like Moral Mazes has nothing to do with mo",
+      "source": "seangoedecke.com",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "文章借社会学家罗伯特·杰克奥尔（Robert Jackall）的《道德迷宫》一书，探讨大型企业（尤其是科技公司）内部真实运作的逻辑：管理者的行为由何种激励机制和群体动力驱动，以及这种环境对员工心理与行为产生的塑造作用。作者认为，这套\"道德迷宫\"的框架同样适用于解释科技巨头的组织文化与决策过程。",
+      "why_matters": "为大公司 strange 而熟悉的管理行为提供了社会学解释框架，有助于理解科技公司中激励、压力与员工处境之间的深层关联。",
+      "tags": "科技公司,组织文化,职场行为",
+      "id": 3043,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. \nA lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. ",
+      "source": "simonwillison.net",
+      "category": "blog",
+      "published": "2027-01-01",
+      "summary_zh": "作者分享了自己曾经许下的新年愿望：凡是文章、音乐、笑话、绘画、影视作品等以新的方式触动自己，就主动联系创作者，告诉对方其作品如何改善了自己的生活。许多创作者都回复了作者，这让作者感到欣慰，也突出了表达真诚感谢与建立联系的意义。",
+      "why_matters": "文章倡导用直接、真诚的方式反馈那些触动自己的作品，展现了人与人之间简单而温暖的互动。",
+      "tags": "欣赏与反馈, 创作者, 人际交流",
+      "id": 3041,
+      "added_at": "2027-01-02 07:04:39"
+    },
+    {
       "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
       "url": "https://www.troyhunt.com/weekly-update-536/",
       "summary": "We&apos;re ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and I&apos;ll try and get one more video out from this end of the world with Scott so he can share the worst",
@@ -39177,5 +39320,5 @@
       "tags": "OpenClaw"
     }
   ],
-  "last_updated": "2027-01-01 17:29:39"
+  "last_updated": "2027-01-02 07:04:39"
 }
